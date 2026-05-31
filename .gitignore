@@ -6,6 +6,8 @@
 
 # Secrets and local machine state
 .env
+*.env
+*.model
 *.log
 __pycache__/
 *.pyc
@@ -38,6 +40,33 @@ _temp_audio/
 *.mov
 *.wav
 *.mp3
+*.avi
+*.mkv
+*.flv
+*.webm
+*.m4a
+*.aac
+*.ogg
+*.flac
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.webp
+*.tif
+*.tiff
+*.heic
+*.xlsx
+*.xls
+*.ppt
+*.pptx
+*.doc
+*.docx
+*.pdf
+*.psd
+*.ai
+*.sketch
 
 # Local generated/transient scripts and reports
 tmp_*
