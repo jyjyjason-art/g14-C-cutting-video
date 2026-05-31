@@ -1,0 +1,5 @@
+pyyaml
+tqdm
+websocket-client
+openai
+python-dotenv

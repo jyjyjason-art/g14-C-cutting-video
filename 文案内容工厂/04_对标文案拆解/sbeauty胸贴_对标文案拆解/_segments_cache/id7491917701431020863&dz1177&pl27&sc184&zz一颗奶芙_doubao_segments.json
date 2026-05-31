@@ -1,0 +1,32 @@
+[
+  {
+    "label": "钩子",
+    "start_id": 1,
+    "end_id": 1
+  },
+  {
+    "label": "优点1",
+    "start_id": 9,
+    "end_id": 10
+  },
+  {
+    "label": "优点2",
+    "start_id": 11,
+    "end_id": 11
+  },
+  {
+    "label": "优点3",
+    "start_id": 12,
+    "end_id": 12
+  },
+  {
+    "label": "督促购买",
+    "start_id": 6,
+    "end_id": 7
+  },
+  {
+    "label": "督促购买",
+    "start_id": 13,
+    "end_id": 14
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "1": {
+    "class_type": "SeedanceArkReferenceVideo",
+    "inputs": {
+      "reference_video_path": "C:\\cutting video\\seedance_2_0\\outputs\\seedance_downloads\\tos_test_result_cgt-20260512125207-v8mln.mp4",
+      "prompt": "Reference the motion rhythm and composition of the source clip. Generate a short realistic video with stable camera movement.",
+      "model": "doubao-seedance-2-0-260128",
+      "ratio": "16:9",
+      "resolution": "480p",
+      "duration": 4,
+      "generate_audio": false,
+      "watermark": false,
+      "poll_seconds": 15,
+      "timeout_seconds": 900
+    }
+  }
+}

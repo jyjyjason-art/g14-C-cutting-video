@@ -1,0 +1,839 @@
+{
+  "activity_video_type": 0,
+  "ad_aweme_source": 1,
+  "admire_auth": {
+    "admire_button": 1,
+    "author_can_admire": 0,
+    "exit_admire_in_aweme_post": 0,
+    "is_admire": 0,
+    "is_click_admire_icon_recently": 0,
+    "is_fifty_admire_author_stable_fans": 0,
+    "is_iron_fans_in_aweme_post": 1,
+    "is_show_admire_button": 0,
+    "is_show_admire_tab": 0
+  },
+  "anchor_info": {
+    "content": "{}",
+    "display_info": {
+      "after_play_ms": 0
+    },
+    "extra": "[{\"promotion_id\":\"3767172895697141765\",\"product_id\":\"3767171246253539509\",\"style_type\":6,\"title\":\"孕妇拖地微喇裤子不勒肚子春秋款瑜伽打底裤垂感托腹夏季薄款长裤\",\"price\":6980,\"sales\":15801,\"elastic_title\":\"孕妇显瘦高弹微喇裤\",\"promotion_source\":4,\"tags\":[\"已售1.6w\",\"评价1409\"],\"delay_time\":0,\"first_time\":16,\"second_time\":0,\"goods_source\":\"来自小店\",\"meta_param\":\"{\\\"is_star_atlas\\\":false}\",\"comment_area\":\"已售1.6w | 评价1409\",\"ies_category\":6,\"card_url\":\"https://aweme.snssdk.com/falcon/douyin_falcon/business/ad_card/\",\"platform\":1,\"elastic_images\":[{\"uri\":\"https://p9-aio.ecombdimg.com/img/ecom-shop-material/jpeg_m_e0446cc5db0b8b701ed0be6c588277e5_sx_1050976_www1500-1500~tplv-dy-shrink:750:750.webp\",\"url_list\":[\"https://p9-aio.ecombdimg.com/img/ecom-shop-material/jpeg_m_e0446cc5db0b8b701ed0be6c588277e5_sx_1050976_www1500-1500~tplv-dy-shrink:750:750.webp\"]}],\"show_internal_flow\":false,\"category\":{\"FirstCid\":20055,\"SecondCid\":20891,\"ThirdCid\":25910,\"FourthCid\":0,\"FirstCName\":\"孕产妇服纺/用品/营养\",\"SecondCName\":\"孕妇裤/托腹裤\",\"ThirdCName\":\"孕妇喇叭裤\",\"FourthCName\":\"\"},\"shop_id\":\"191662540\",\"internal_flow_schema\":\"sslocal://product_inner_feed/?author_id=1513357102824237&meta_params=%7B%22entrance_info%22%3A%22%7B%5C%22ecom_group_type%5C%22%3A%5C%22video%5C%22%2C%5C%22ecom_entrance_form%5C%22%3A%5C%22video_cart_tag%5C%22%7D%22%7D&promotion_id=3767172895697141765&v3_events_additions=%7B%22enter_method%22%3A%22click_video_tag%22%2C%22author_id%22%3A%221513357102824237%22%2C%22group_id%22%3A%227611824721386443953%22%7D&video_id=7611824721386443953\",\"product_detail_schema\":\"sslocal://ec_goods_detail/?fullscreen=0&item_id=7611824721386443953&kol_id=1513357102824237&meta_params=%7B%22entrance_info%22%3A%22%7B%5C%22ecom_group_type%5C%22%3A%5C%22video%5C%22%2C%5C%22ecom_entrance_form%5C%22%3A%5C%22video_cart_tag%5C%22%7D%22%7D&promotion_id=3767172895697141765&source_page=product_flow_page\",\"comment_count\":1409,\"scene\":2,\"inflow_recommend_type\":0,\"show_internal_list_style\":0,\"price_info\":{\"price\":6980,\"price_tracking_info\":\"{\\\"show_price\\\":6980,\\\"show_sku_id\\\":3642106014772994}\"},\"status\":1,\"jump_schema\":\"sslocal://ec_goods_detail/?fullscreen=0&item_id=7611824721386443953&kol_id=1513357102824237&meta_params=%7B%22entrance_info%22%3A%22%7B%5C%22ecom_group_type%5C%22%3A%5C%22video%5C%22%2C%5C%22ecom_entrance_form%5C%22%3A%5C%22video_cart_tag%5C%22%7D%22%7D&promotion_id=3767172895697141765&source_page=product_flow_page\",\"front_category_id\":9739,\"front_category_name\":\"孕产妇用品\",\"anchor_benefit_config\":{\"benefit_switch\":false},\"anchor_content\":\"{\\\"is_multi_promotion\\\":false,\\\"elastic_second_title\\\":\\\"\\\",\\\"promotion_id_list\\\":null,\\\"show_comment_tab\\\":true,\\\"presell_type\\\":1,\\\"tag_extra_list\\\":[{\\\"tag_text\\\":\\\"已售1.6w\\\",\\\"tag_sort\\\":\\\"product_sales\\\",\\\"highlight\\\":0},{\\\"tag_text\\\":\\\"评价1409\\\",\\\"tag_sort\\\":\\\"product_comment\\\",\\\"highlight\\\":0}],\\\"inner_landing_image_search\\\":null,\\\"anchor_suffix_ui_config\\\":{\\\"anchor_suffix_ui\\\":0,\\\"title_replace\\\":0},\\\"product_category_map\\\":[{\\\"product_id\\\":\\\"3767171246253539509\\\",\\\"category_ids\\\":[\\\"20055\\\",\\\"20891\\\",\\\"25910\\\"]}],\\\"shop_anchor_libra_tag\\\":\\\"\\\",\\\"shop_anchor_show_fix\\\":false,\\\"enable_list_inner_flow\\\":null}\"}]",
+    "icon": {
+      "height": 720,
+      "uri": "33026000f376a8c24d040",
+      "url_key": "https://p26-sign.douyinpic.com/obj/33026000f376a8c24d040?x-expires=1773219600&x-signature=1c2rBq3cRvKUn7UZ%2BiZDFaYbxDI%3D&from=2347263168",
+      "url_list": [
+        "https://p96-sign.douyinpic.com/obj/33026000f376a8c24d040?lk3s=138a59ce&x-expires=1774170000&x-signature=S363ng8VnD3bjTqa%2FPJAGeYztBk%3D&from=327834062",
+        "https://p3-sign.douyinpic.com/obj/33026000f376a8c24d040?lk3s=138a59ce&x-expires=1774170000&x-signature=tsczyOW2hCu1%2BTPeE%2FquMZsAszA%3D&from=327834062",
+        "https://p11-sign.douyinpic.com/obj/33026000f376a8c24d040?lk3s=138a59ce&x-expires=1774170000&x-signature=xBbtqmmNFFLPy2yZCtFHsKK1jEA%3D&from=327834062"
+      ],
+      "width": 720
+    },
+    "id": "",
+    "log_extra": "{\"anchor_second_text_type\":\"product_sales | product_comment\"}",
+    "mp_url": "",
+    "open_url": "",
+    "style_info": {
+      "default_icon": "https://p26-sign.douyinpic.com/obj/33026000f376a8c24d040?x-expires=1773219600&x-signature=1c2rBq3cRvKUn7UZ%2BiZDFaYbxDI%3D&from=2347263168",
+      "extra": "{}",
+      "scene_icon": "{\"feed\":\"https://p26-sign.douyinpic.com/obj/33026000f376a8c24d040?x-expires=1773219600&x-signature=1c2rBq3cRvKUn7UZ%2BiZDFaYbxDI%3D&from=2347263168\"}"
+    },
+    "title": "",
+    "title_tag": "购物",
+    "type": 3,
+    "web_url": ""
+  },
+  "anchors": null,
+  "authentication_token": "MS4wLjAAAAAAKNtmun1RIpBb_rJPRufQYgIecL12_o93RKtMN_kD3F_TRdECdqYphDmJTH2hVmRkIpg4nFwyvcx1zKmKeUY-QGiS_mA96p0tDQxnDyx8ojyEThQPYcdBlNGJnhIIl6NkEfMOMu2gatY4qDjsmwn5D8iH3-GdS-jgNNZy2vhRXbUnkCwssauEOM9xExbcye-UBrCwmzTkz7PrUoZVkglBO25-9Yz8P7ILrk_fcAB8VU_drEnZZUM2dp_fr9-ow1KVA4_P-ZQ6QyL1H_urVBUJ3A",
+  "author": {
+    "account_cert_info": "{}",
+    "avatar_thumb": {
+      "height": 720,
+      "uri": "100x100/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef",
+      "url_list": [
+        "https://p26.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef.jpeg?from=327834062",
+        "https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef.jpeg?from=327834062",
+        "https://p9.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef.jpeg?from=327834062"
+      ],
+      "width": 720
+    },
+    "awemehts_greet_info": "",
+    "cf_list": null,
+    "close_friend_type": 0,
+    "contacts_status": 2,
+    "contrail_list": null,
+    "cover_url": [
+      {
+        "height": 720,
+        "uri": "c8510002be9a3a61aad2",
+        "url_list": [
+          "https://p3-sign.douyinpic.com/obj/c8510002be9a3a61aad2?lk3s=138a59ce&x-expires=1774170000&x-signature=7p6o1llA%2BHecF9N2ikO7zxKEGgo%3D&from=327834062",
+          "https://p96-sign.douyinpic.com/obj/c8510002be9a3a61aad2?lk3s=138a59ce&x-expires=1774170000&x-signature=nsB%2B95URbbSy7ePKBu7TMK4ipig%3D&from=327834062",
+          "https://p26-sign.douyinpic.com/obj/c8510002be9a3a61aad2?lk3s=138a59ce&x-expires=1774170000&x-signature=FkJVD%2F4uuPPQhhzcI9yM6QszESw%3D&from=327834062"
+        ],
+        "width": 720
+      }
+    ],
+    "create_time": 0,
+    "custom_verify": "",
+    "data_label_list": null,
+    "endorsement_info_list": null,
+    "enterprise_verify_reason": "",
+    "favoriting_count": 10092,
+    "follow_status": 1,
+    "follower_count": 0,
+    "follower_list_secondary_information_struct": null,
+    "follower_status": 0,
+    "following_count": 0,
+    "im_role_ids": null,
+    "is_ad_fake": false,
+    "is_blocked_v2": false,
+    "is_blocking_v2": false,
+    "is_cf": 0,
+    "live_high_value": 0,
+    "mate_add_permission": 1,
+    "max_follower_count": 0,
+    "nickname": "安安🍬（孕期）",
+    "offline_info_list": null,
+    "personal_tag_list": null,
+    "prevent_download": false,
+    "risk_notice_text": "",
+    "sec_uid": "MS4wLjABAAAAI6qBM0w46Gi8iNdJffYaUtR95nkep31yW3PuScK3HiRh8ZKnO1o188G7d9m6BfHA",
+    "secret": 0,
+    "share_info": {
+      "share_desc": "",
+      "share_desc_info": "",
+      "share_qrcode_url": {
+        "height": 720,
+        "uri": "3195a000bb26d8e189698",
+        "url_list": [
+          "https://p26-sign.douyinpic.com/obj/3195a000bb26d8e189698?lk3s=138a59ce&x-expires=1772982000&x-signature=qQfyFzt9%2FVrqaQIrW4NkhiWyjtY%3D&from=327834062",
+          "https://p96-sign.douyinpic.com/obj/3195a000bb26d8e189698?lk3s=138a59ce&x-expires=1772982000&x-signature=ohh8lwRtolvSQpF9ei%2BD%2FiVqNik%3D&from=327834062",
+          "https://p11-sign.douyinpic.com/obj/3195a000bb26d8e189698?lk3s=138a59ce&x-expires=1772982000&x-signature=5GRRMOZn7vVs1gsDnEGjjVYKXhQ%3D&from=327834062"
+        ],
+        "width": 720
+      },
+      "share_title": "",
+      "share_title_myself": "",
+      "share_title_other": "",
+      "share_url": "",
+      "share_weibo_desc": ""
+    },
+    "short_id": "4148777188",
+    "signature": "分享孕期生活，做个美美的孕妈\n励志让每个孕妈妈都能美美哒\n平价 舒服又好看 不爱不分享 \n视频为原相机拍摄  \n记得关注我  ！嘿嘿\n朋友：",
+    "signature_extra": null,
+    "special_follow_status": 0,
+    "special_people_labels": null,
+    "status": 1,
+    "story25_comment": 0,
+    "story_interactive": 4,
+    "story_ttl": 7,
+    "text_extra": null,
+    "total_favorited": 153585,
+    "uid": "1513357102824237",
+    "unique_id": "63706528132",
+    "user_age": 26,
+    "user_canceled": false,
+    "user_permissions": null,
+    "verification_type": 1
+  },
+  "author_mask_tag": 0,
+  "author_user_id": 1513357102824237,
+  "aweme_acl": {
+    "download_mask_panel": {
+      "code": 1,
+      "show_type": 0
+    }
+  },
+  "aweme_control": {
+    "can_comment": true,
+    "can_forward": true,
+    "can_share": true,
+    "can_show_comment": true
+  },
+  "aweme_id": "7611824721386443953",
+  "aweme_listen_struct": {
+    "trace_info": "{\"copyright_not_speech\":\"false\",\"copyright_reason\":\"has_listen_cp_new\",\"copyright_tag_hit\":\"\",\"copyright_use_aed_default\":\"false\",\"copyright_use_tag_default\":\"false\",\"cp_ab\":\"true\",\"desc\":\"\",\"duration_over\":\"false\",\"hit_high_risk\":\"false\",\"media_type\":\"4\",\"reason\":\"hit_ab_0\",\"show\":\"false\"}"
+  },
+  "aweme_type": 0,
+  "aweme_type_tags": "",
+  "boost_status": 0,
+  "can_cache_to_local": false,
+  "caption": "孕妇显瘦高弹微喇裤，弹力大，百搭显瘦#孕期#孕妇装#孕妇裤#孕妇裤推荐",
+  "cf_assets_type": 0,
+  "cf_recheck_ts": 0,
+  "challenge_position": null,
+  "chapter_list": null,
+  "collect_stat": 0,
+  "collection_corner_mark": 0,
+  "comment_gid": 7611824721386443953,
+  "comment_list": null,
+  "comment_permission_info": {
+    "can_comment": true,
+    "comment_permission_status": 0,
+    "item_detail_entry": false,
+    "press_entry": false,
+    "toast_guide": false
+  },
+  "comment_words_recommend": {},
+  "commerce_config_data": null,
+  "component_control": {
+    "data_source_url": "/aweme/v1/web/aweme/detail/"
+  },
+  "component_info_v2": "{\"desc_lines_limit\":0,\"hide_marquee\":false}",
+  "cover_labels": null,
+  "create_time": 1772266050,
+  "desc": "孕妇显瘦高弹微喇裤，弹力大，百搭显瘦#孕期#孕妇装#孕妇裤#孕妇裤推荐",
+  "disable_relation_bar": 0,
+  "dislike_dimension_list": null,
+  "dislike_dimension_list_v2": null,
+  "distribute_circle": {
+    "campus_block_interaction": false,
+    "distribute_type": 0,
+    "is_campus": false
+  },
+  "douplus_user_type": 4,
+  "douyin_pc_video_extra_seo": "",
+  "duet_aggregate_in_music_tab": false,
+  "duration": 49767,
+  "ecom_comment_atmosphere_type": 0,
+  "enable_comment_sticker_rec": false,
+  "enable_decorated_emoji": true,
+  "ent_log_extra": {
+    "log_extra": "{\"global_log_extra\":null,\"page_log_extra\":null,\"aweme_log_extra\":{\"ce_current_group_id\":\"7611824721386443953\",\"author_id\":\"1513357102824237\"},\"extra_log_extra\":null}"
+  },
+  "entertainment_product_info": {
+    "market_info": {
+      "limit_free": {
+        "in_free": false
+      }
+    }
+  },
+  "entertainment_recommend_info": "{\"recommend_free_count\":0,\"test_info\":\"\",\"recommend_playlet_trigger_reqid\":\"\",\"recommend_playlet_trigger_cid\":\"\",\"recommend_playlet_trigger_reqid_type\":\"\",\"playlet_continue_play_config\":null,\"roi3_mode\":0,\"predict_identity\":\"\"}",
+  "entertainment_video_paid_way": {
+    "enable_use_new_ent_data": true,
+    "paid_type": 0,
+    "paid_ways": []
+  },
+  "entertainment_video_type": 3,
+  "fall_card_struct": {
+    "recommend_reason": "你的关注",
+    "recommend_reason_v2": "[]"
+  },
+  "feed_comment_config": {
+    "audio_comment_permission": 0,
+    "author_audit_status": 0,
+    "common_flags": "{\"hashtag\":\"[{\\\"name\\\":\\\"孕妇裤推荐\\\",\\\"id\\\":1712535973155855},{\\\"name\\\":\\\"孕期\\\",\\\"id\\\":1585223701885965},{\\\"name\\\":\\\"孕妇装\\\",\\\"id\\\":1591805742014472},{\\\"name\\\":\\\"孕妇裤\\\",\\\"id\\\":1595802516591619}]\",\"item_author_nickname\":\"安安🍬（孕期）\",\"need_personal_rec\":\"1\",\"video_labels_v2_tag1\":\"时尚\",\"video_labels_v2_tag2\":\"穿搭\"}",
+    "input_config_text": "有爱评论，说点儿好听的"
+  },
+  "flash_mob_trends": 0,
+  "follow_shoot_clip_info": {
+    "clip_from_user": 7611824693401963290,
+    "clip_video_all": 7611824693401963290
+  },
+  "friend_recommend_info": {
+    "disable_friend_recommend_guide_label": false,
+    "friend_recommend_source": 26
+  },
+  "game_tag_info": {
+    "is_game": false
+  },
+  "geofencing": [],
+  "geofencing_regions": null,
+  "group_id": "7611824721386443953",
+  "guide_scene_info": {},
+  "hybrid_label": null,
+  "image_album_music_info": {
+    "begin_time": -1,
+    "end_time": -1,
+    "volume": -1
+  },
+  "image_comment": {
+    "comment_highlight_text": ""
+  },
+  "image_crop_ctrl": 0,
+  "image_infos": null,
+  "image_list": null,
+  "images": null,
+  "img_bitrate": null,
+  "impression_data": {
+    "group_id_list_a": [],
+    "group_id_list_b": [],
+    "group_id_list_c": [],
+    "group_id_list_d": [],
+    "similar_id_list_a": null,
+    "similar_id_list_b": null
+  },
+  "incentive_item_type": 0,
+  "interaction_stickers": null,
+  "is_24_story": 0,
+  "is_25_story": 0,
+  "is_ads": false,
+  "is_collects_selected": 0,
+  "is_duet_sing": false,
+  "is_from_ad_auth": false,
+  "is_image_beat": false,
+  "is_life_item": false,
+  "is_moment_history": 0,
+  "is_moment_story": 0,
+  "is_new_text_mode": 0,
+  "is_share_post": false,
+  "is_story": 0,
+  "is_subtitled": 0,
+  "is_top": 0,
+  "is_use_music": false,
+  "item_aigc_follow_shot": 1,
+  "item_title": "",
+  "item_warn_notification": {
+    "content": "",
+    "show": false,
+    "type": 0
+  },
+  "label_top_text": null,
+  "libfinsert_task_id": "",
+  "long_video": null,
+  "mark_largely_following": false,
+  "media_type": 4,
+  "music": {
+    "album": "",
+    "artist_user_infos": null,
+    "artists": [],
+    "audition_duration": 49,
+    "author": "安安🍬（孕期）",
+    "author_deleted": false,
+    "author_position": null,
+    "author_status": 1,
+    "avatar_large": {
+      "height": 720,
+      "uri": "1080x1080/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef",
+      "url_list": [
+        "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef.jpeg?from=327834062",
+        "https://p26.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef.jpeg?from=327834062",
+        "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef.jpeg?from=327834062"
+      ],
+      "width": 720
+    },
+    "avatar_medium": {
+      "height": 720,
+      "uri": "720x720/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef",
+      "url_list": [
+        "https://p3.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef.jpeg?from=327834062",
+        "https://p11.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef.jpeg?from=327834062",
+        "https://p26.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef.jpeg?from=327834062"
+      ],
+      "width": 720
+    },
+    "avatar_thumb": {
+      "height": 720,
+      "uri": "100x100/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef",
+      "url_list": [
+        "https://p3.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef.jpeg?from=327834062",
+        "https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef.jpeg?from=327834062",
+        "https://p26.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef.jpeg?from=327834062"
+      ],
+      "width": 720
+    },
+    "binded_challenge_id": 0,
+    "can_background_play": true,
+    "collect_stat": 0,
+    "cover_hd": {
+      "height": 720,
+      "uri": "1080x1080/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef",
+      "url_list": [
+        "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef.jpeg?from=327834062",
+        "https://p26.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef.jpeg?from=327834062",
+        "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef.jpeg?from=327834062"
+      ],
+      "width": 720
+    },
+    "cover_large": {
+      "height": 720,
+      "uri": "1080x1080/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef",
+      "url_list": [
+        "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef.jpeg?from=327834062",
+        "https://p26.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef.jpeg?from=327834062",
+        "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef.jpeg?from=327834062"
+      ],
+      "width": 720
+    },
+    "cover_medium": {
+      "height": 720,
+      "uri": "720x720/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef",
+      "url_list": [
+        "https://p3.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef.jpeg?from=327834062",
+        "https://p11.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef.jpeg?from=327834062",
+        "https://p26.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef.jpeg?from=327834062"
+      ],
+      "width": 720
+    },
+    "cover_thumb": {
+      "height": 720,
+      "uri": "100x100/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef",
+      "url_list": [
+        "https://p3.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef.jpeg?from=327834062",
+        "https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef.jpeg?from=327834062",
+        "https://p26.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_d1d1290e082b06ea4c75c4130496ecef.jpeg?from=327834062"
+      ],
+      "width": 720
+    },
+    "dmv_auto_show": false,
+    "dsp_status": 10,
+    "duration": 49,
+    "end_time": 0,
+    "external_song_info": [],
+    "extra": "{\"aed_singing_score\":0.02,\"aggregate_exempt_conf\":[],\"beats\":{},\"cover_colors\":null,\"douyin_beats_info\":{},\"dsp_switch\":0,\"extract_item_id\":7611824721386443953,\"has_edited\":0,\"hotsoon_review_time\":-1,\"is_aed_music\":0,\"is_red\":0,\"is_subsidy_exp\":false,\"music_label_id\":null,\"music_tagging\":{\"AEDs\":null,\"Genres\":null,\"Instruments\":null,\"Languages\":null,\"Moods\":null,\"SingingVersions\":null,\"Themes\":null},\"review_unshelve_reason\":0,\"reviewed\":0,\"schedule_search_time\":0,\"with_aed_model\":0}",
+    "id": 7611824693401963290,
+    "id_str": "7611824693401963290",
+    "is_audio_url_with_cookie": false,
+    "is_commerce_music": false,
+    "is_del_video": false,
+    "is_matched_metadata": false,
+    "is_original": false,
+    "is_original_sound": true,
+    "is_pgc": false,
+    "is_restricted": false,
+    "is_video_self_see": false,
+    "lyric_short_position": null,
+    "mid": "7611824693401963290",
+    "music_chart_ranks": null,
+    "music_collect_count": 0,
+    "music_cover_atmosphere_color_value": "",
+    "music_status": 1,
+    "musician_user_infos": null,
+    "mute_share": false,
+    "offline_desc": "",
+    "owner_handle": "63706528132",
+    "owner_id": "1513357102824237",
+    "owner_nickname": "安安🍬（孕期）",
+    "pgc_music_type": 2,
+    "play_url": {
+      "height": 720,
+      "uri": "https://lf9-music-east.douyinstatic.com/obj/ies-music-hj/7611824703866604325.mp3",
+      "url_key": "7611824693401963290",
+      "url_list": [
+        "https://lf9-music-east.douyinstatic.com/obj/ies-music-hj/7611824703866604325.mp3",
+        "https://lf26-music-east.douyinstatic.com/obj/ies-music-hj/7611824703866604325.mp3"
+      ],
+      "width": 720
+    },
+    "position": null,
+    "prevent_download": false,
+    "prevent_item_download_status": 0,
+    "preview_end_time": 0,
+    "preview_start_time": 0,
+    "reason_type": 0,
+    "redirect": false,
+    "schema_url": "",
+    "search_impr": {
+      "entity_id": "7611824693401963290"
+    },
+    "sec_uid": "MS4wLjABAAAAI6qBM0w46Gi8iNdJffYaUtR95nkep31yW3PuScK3HiRh8ZKnO1o188G7d9m6BfHA",
+    "shoot_duration": 49,
+    "show_origin_clip": false,
+    "source_platform": 23,
+    "start_time": 0,
+    "status": 1,
+    "tag_list": null,
+    "title": "@安安🍬（孕期）创作的原声",
+    "unshelve_countries": null,
+    "user_count": 0,
+    "video_duration": 49
+  },
+  "nickname_position": null,
+  "origin_comment_ids": null,
+  "origin_duet_resource_uri": "",
+  "origin_text_extra": [],
+  "original": 0,
+  "original_anchor_type": 3,
+  "original_images": null,
+  "packed_clips": null,
+  "personal_page_botton_diagnose_style": 0,
+  "photo_search_entrance": {
+    "ecom_type": 1
+  },
+  "position": null,
+  "preview_title": "孕妇显瘦高弹微喇裤，弹力大，百搭显瘦#孕期#孕妇装#孕妇裤#孕妇裤推荐",
+  "preview_video_status": 1,
+  "product_genre_info": {
+    "material_genre_sub_type_set": [
+      4
+    ],
+    "product_genre_type": 2,
+    "special_info": {
+      "recommend_group_name": 0
+    }
+  },
+  "promotions": [],
+  "publish_plus_alienation": {
+    "alienation_type": 0
+  },
+  "rate": 12,
+  "region": "CN",
+  "relation_labels": null,
+  "risk_infos": {
+    "content": "",
+    "risk_sink": false,
+    "type": 0,
+    "vote": false,
+    "warn": false
+  },
+  "sec_item_id": "MS4wLjAAAAAAVMaL3E66aUkMMcYEOFjplbuT3hPgry54utszZl4cWPXlc5_wB2r_5q7nspeZ7hFm",
+  "series_basic_info": {},
+  "series_paid_info": {
+    "item_price": 0,
+    "series_paid_status": 0
+  },
+  "share_info": {
+    "share_desc": "在抖音，记录美好生活",
+    "share_desc_info": "#在抖音，记录美好生活#孕妇显瘦高弹微喇裤，弹力大，百搭显瘦#孕期#孕妇装#孕妇裤#孕妇裤推荐",
+    "share_link_desc": "7.92 复制打开抖音，看看【安安🍬（孕期）的作品】孕妇显瘦高弹微喇裤，弹力大，百搭显瘦# 孕期# 孕... %s 01/03 h@B.go hoq:/ ",
+    "share_url": "https://www.iesdouyin.com/share/video/7611824721386443953/?region=CN&mid=7611824693401963290&u_code=1589b7784&did=MS4wLjABAAAAy620s__JbcLiq-UukebYmYa_nIEv9B2jgTS0Utq0_PcG8D_thm78XG-poQRawiUl&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=3JBc8HWBoVJDoB4tXdo0yqH.kg4Wm6yOYeSBqfvQphw-&share_version=170400&ts=1772960778&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D"
+  },
+  "share_rec_extra": "",
+  "share_url": "https://www.iesdouyin.com/share/video/7611824721386443953/?region=CN&mid=7611824693401963290&u_code=1589b7784&did=MS4wLjABAAAAy620s__JbcLiq-UukebYmYa_nIEv9B2jgTS0Utq0_PcG8D_thm78XG-poQRawiUl&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=3JBc8HWBoVJDoB4tXdo0yqH.kg4Wm6yOYeSBqfvQphw-&share_version=170400&ts=1772960778&from_aid=1128&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D",
+  "shoot_way": "direct_shoot",
+  "should_open_ad_report": false,
+  "show_follow_button": {},
+  "social_tag_list": null,
+  "statistics": {
+    "admire_count": 0,
+    "aweme_id": "7611824721386443953",
+    "collect_count": 29,
+    "comment_count": 0,
+    "digg_count": 72,
+    "play_count": 0,
+    "share_count": 14
+  },
+  "status": {
+    "allow_share": true,
+    "aweme_id": "7611824721386443953",
+    "enable_soft_delete": 0,
+    "in_reviewing": false,
+    "is_delete": false,
+    "is_prohibited": false,
+    "listen_video_status": 2,
+    "not_allow_soft_del_reason": "ab",
+    "part_see": 0,
+    "private_status": 0,
+    "review_result": {
+      "review_status": 0
+    }
+  },
+  "text_extra": [
+    {
+      "caption_end": 21,
+      "caption_start": 18,
+      "end": 21,
+      "hashtag_id": "1585223701885965",
+      "hashtag_name": "孕期",
+      "is_commerce": false,
+      "start": 18,
+      "type": 1
+    },
+    {
+      "caption_end": 25,
+      "caption_start": 21,
+      "end": 25,
+      "hashtag_id": "1591805742014472",
+      "hashtag_name": "孕妇装",
+      "is_commerce": false,
+      "start": 21,
+      "type": 1
+    },
+    {
+      "caption_end": 29,
+      "caption_start": 25,
+      "end": 29,
+      "hashtag_id": "1595802516591619",
+      "hashtag_name": "孕妇裤",
+      "is_commerce": false,
+      "start": 25,
+      "type": 1
+    },
+    {
+      "caption_end": 35,
+      "caption_start": 29,
+      "end": 35,
+      "hashtag_id": "1712535973155855",
+      "hashtag_name": "孕妇裤推荐",
+      "is_commerce": false,
+      "start": 29,
+      "type": 1
+    }
+  ],
+  "trends_event_track": "{}",
+  "uniqid_position": null,
+  "user_digged": 0,
+  "user_recommend_status": 0,
+  "video": {
+    "audio": {},
+    "big_thumbs": [
+      {
+        "duration": 49.766666,
+        "fext": "jpg",
+        "img_num": 50,
+        "img_url": "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oET9OmFUPDwQUAL7lJfQLJAKQRBmgfelFHRGI4~tplv-noop.image?cquery=100b_104i_103Q_103R_103S&dy_q=1772960778&l=20260308170618A9DEE5FFD4DFD03E3AF1&x-expires=1772964427&x-signature=yyKMfeYGm5XIoAtmOMnft93VSfE%3D",
+        "img_urls": [],
+        "img_x_len": 10,
+        "img_x_size": 136,
+        "img_y_len": 5,
+        "img_y_size": 240,
+        "interval": 1,
+        "uri": "tos-cn-p-0015c000-ce/oET9OmFUPDwQUAL7lJfQLJAKQRBmgfelFHRGI4",
+        "uris": []
+      }
+    ],
+    "bit_rate": [
+      {
+        "FPS": 30,
+        "HDR_bit": "",
+        "HDR_type": "",
+        "bit_rate": 525199,
+        "format": "mp4",
+        "gear_name": "adapt_lowest_720_1",
+        "is_bytevc1": 1,
+        "is_h265": 1,
+        "play_addr": {
+          "data_size": 3267201,
+          "file_cs": "c:0-42584-23e6|d:0-1633599-02cf,1633600-3267200-973d",
+          "file_hash": "a13f9f00715877a2a4431c0f32460952",
+          "height": 1280,
+          "uri": "v2700fgi0000d6ha1pvog65pagn6voe0",
+          "url_key": "v2700fgi0000d6ha1pvog65pagn6voe0_bytevc1_720p_525199",
+          "url_list": [
+            "https://v5-se-ex-mc-cold.douyinvod.com/ec379b0453784118030b3a3de5613e97/69ad4a4b/video/tos/cn/tos-cn-ve-15c000-ce/okyAvai04IBqz5QABcHwfCiV0iEweh5EnDFVpB/?a=1128&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=512&bt=512&cs=2&ds=3&eid=45312&ft=Bach4VVywSyRKJ80mo~ySqTeaApg~m-_vrKjM9wmto0g3cI&mime_type=video_mp4&qs=15&rc=Ozc7MzllNzc7aWU8Zjs6OUBpM3I5anM5cnNkOTMzbGkzNUAvLjMtMV42NTQxMmMtMGIyYSNic2teMmRzLmVhLS1kLTRzcw%3D%3D&btag=c0010e000a0000&cquery=103R_103S_100b_104i_103Q&dy_q=1772960778&feature_id=757dd2cf707fffcef8d1ad2a3dd536ea&l=20260308170618A9DEE5FFD4DFD03E3AF1",
+            "https://v5-gz-colda.douyinvod.com/ec379b0453784118030b3a3de5613e97/69ad4a4b/video/tos/cn/tos-cn-ve-15c000-ce/okyAvai04IBqz5QABcHwfCiV0iEweh5EnDFVpB/?a=1128&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=512&bt=512&cs=2&ds=3&eid=45312&ft=Bach4VVywSyRKJ80mo~ySqTeaApg~m-_vrKjM9wmto0g3cI&mime_type=video_mp4&qs=15&rc=Ozc7MzllNzc7aWU8Zjs6OUBpM3I5anM5cnNkOTMzbGkzNUAvLjMtMV42NTQxMmMtMGIyYSNic2teMmRzLmVhLS1kLTRzcw%3D%3D&btag=c0010e000a0000&cquery=104i_103Q_103R_103S_100b&dy_q=1772960778&feature_id=757dd2cf707fffcef8d1ad2a3dd536ea&l=20260308170618A9DEE5FFD4DFD03E3AF1",
+            "https://api-play-hl.amemv.com/aweme/v1/play/?video_id=v2700fgi0000d6ha1pvog65pagn6voe0&line=0&file_id=56e7380cf95b4f788494ab4600681428&sign=a13f9f00715877a2a4431c0f32460952&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL",
+            "https://api-hl.amemv.com/aweme/v1/play/?video_id=v2700fgi0000d6ha1pvog65pagn6voe0&line=1&file_id=56e7380cf95b4f788494ab4600681428&sign=a13f9f00715877a2a4431c0f32460952&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+          ],
+          "width": 720
+        },
+        "quality_type": 15,
+        "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 151921}, {\\\"time\\\": 2, \\\"offset\\\": 215477}, {\\\"time\\\": 3, \\\"offset\\\": 294860}, {\\\"time\\\": 4, \\\"offset\\\": 351005}, {\\\"time\\\": 5, \\\"offset\\\": 441219}, {\\\"time\\\": 10, \\\"offset\\\": 735993}]\",\"format\":\"mp4\",\"definition\":\"720p\",\"quality\":\"adapt_lowest\",\"file_id\":\"56e7380cf95b4f788494ab4600681428\",\"applog_map\":{\"feature_id\":\"757dd2cf707fffcef8d1ad2a3dd536ea\"},\"mvmaf\":\"{\\\"mvmaf_sr_v1080\\\":93.588,\\\"mvmaf_sr_v960\\\":95.913,\\\"mvmaf_sr_v864\\\":96.737,\\\"mvmaf_sr_v720\\\":98.364,\\\"mvmaf_ori_v1080\\\":83.553,\\\"mvmaf_ori_v960\\\":87.388,\\\"mvmaf_ori_v864\\\":89.632,\\\"mvmaf_ori_v720\\\":93.789}\",\"ufq\":\"{\\\"enh\\\":91.272,\\\"playback\\\":{\\\"ori\\\":79.186,\\\"srv1\\\":88.511},\\\"src\\\":91.272,\\\"trans\\\":79.186,\\\"v2.0\\\":{\\\"enh\\\":91.272,\\\"playback\\\":{\\\"ori\\\":79.186,\\\"srv1\\\":87.178},\\\"src\\\":91.272,\\\"trans\\\":79.186,\\\"version\\\":\\\"v2.0\\\"},\\\"version\\\":\\\"v1.2_v2.0\\\"}\",\"audio_metrics\":null,\"audio_score\":null}"
+      },
+      {
+        "FPS": 30,
+        "HDR_bit": "",
+        "HDR_type": "",
+        "bit_rate": 464237,
+        "format": "mp4",
+        "gear_name": "adapt_540_1",
+        "is_bytevc1": 1,
+        "is_h265": 1,
+        "play_addr": {
+          "data_size": 2887963,
+          "file_cs": "c:0-42584-af0f|d:0-1443980-a652,1443981-2887962-656b",
+          "file_hash": "f510d94c09bbdb03c97494865ca02c06",
+          "height": 1024,
+          "uri": "v2700fgi0000d6ha1pvog65pagn6voe0",
+          "url_key": "v2700fgi0000d6ha1pvog65pagn6voe0_bytevc1_540p_464237",
+          "url_list": [
+            "https://v95-bjb-mc-cold.douyinvod.com/218ec7c53ec4c56633699a878b22718c/69ad4a4b/video/tos/cn/tos-cn-ve-15c000-ce/ow0wnQiVzB4IVAie5EvECCNQC0A5wRfSDBpBic/?a=1128&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=453&bt=453&cs=2&ds=6&eid=45312&ft=Bach4VVywSyRKJ80mo~ySqTeaApg~m-_vrKjM9wmto0g3cI&mime_type=video_mp4&qs=11&rc=NTxkNWk7Njc8ZDQ3NGRoaUBpM3I5anM5cnNkOTMzbGkzNUBfNWA2YTMtNmExXjYuYmM0YSNic2teMmRzLmVhLS1kLTRzcw%3D%3D&btag=c0010e000a0000&cquery=103R_103S_100b_104i_103Q&dy_q=1772960778&feature_id=757dd2cf707fffcef8d1ad2a3dd536ea&l=20260308170618A9DEE5FFD4DFD03E3AF1",
+            "https://v5-se-qn-daily-cm-cold.douyinvod.com/cdfb40f98c8594278447f572b44c7cb5/69ad4a4b/video/tos/cn/tos-cn-ve-15c000-ce/ow0wnQiVzB4IVAie5EvECCNQC0A5wRfSDBpBic/?a=1128&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=453&bt=453&cs=2&ds=6&eid=45312&ft=Bach4VVywSyRKJ80mo~ySqTeaApg~m-_vrKjM9wmto0g3cI&mime_type=video_mp4&qs=11&rc=NTxkNWk7Njc8ZDQ3NGRoaUBpM3I5anM5cnNkOTMzbGkzNUBfNWA2YTMtNmExXjYuYmM0YSNic2teMmRzLmVhLS1kLTRzcw%3D%3D&btag=c0010e000a0000&cquery=104i_103Q_103R_103S_100b&dy_q=1772960778&feature_id=757dd2cf707fffcef8d1ad2a3dd536ea&l=20260308170618A9DEE5FFD4DFD03E3AF1",
+            "https://api-play-hl.amemv.com/aweme/v1/play/?video_id=v2700fgi0000d6ha1pvog65pagn6voe0&line=0&file_id=7ffeea1194a14ad9940368df92ca89b2&sign=f510d94c09bbdb03c97494865ca02c06&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL",
+            "https://api-hl.amemv.com/aweme/v1/play/?video_id=v2700fgi0000d6ha1pvog65pagn6voe0&line=1&file_id=7ffeea1194a14ad9940368df92ca89b2&sign=f510d94c09bbdb03c97494865ca02c06&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+          ],
+          "width": 576
+        },
+        "quality_type": 28,
+        "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 136373}, {\\\"time\\\": 2, \\\"offset\\\": 192867}, {\\\"time\\\": 3, \\\"offset\\\": 261621}, {\\\"time\\\": 4, \\\"offset\\\": 310231}, {\\\"time\\\": 5, \\\"offset\\\": 389595}, {\\\"time\\\": 10, \\\"offset\\\": 653351}]\",\"format\":\"mp4\",\"definition\":\"540p\",\"quality\":\"adapt\",\"file_id\":\"7ffeea1194a14ad9940368df92ca89b2\",\"applog_map\":{\"feature_id\":\"757dd2cf707fffcef8d1ad2a3dd536ea\"},\"mvmaf\":\"{\\\"mvmaf_sr_v1080\\\":91.088,\\\"mvmaf_sr_v960\\\":93.828,\\\"mvmaf_sr_v864\\\":95.208,\\\"mvmaf_sr_v720\\\":97.089,\\\"mvmaf_ori_v1080\\\":77.676,\\\"mvmaf_ori_v960\\\":82.556,\\\"mvmaf_ori_v864\\\":85.544,\\\"mvmaf_ori_v720\\\":89.471}\",\"ufq\":\"{\\\"enh\\\":91.272,\\\"playback\\\":{\\\"ori\\\":74.779,\\\"srv1\\\":86.011},\\\"src\\\":91.272,\\\"trans\\\":74.779,\\\"v2.0\\\":{\\\"enh\\\":91.272,\\\"playback\\\":{\\\"ori\\\":74.779,\\\"srv1\\\":83.919},\\\"src\\\":91.272,\\\"trans\\\":74.779,\\\"version\\\":\\\"v2.0\\\"},\\\"version\\\":\\\"v1.2_v2.0\\\"}\",\"audio_metrics\":null,\"audio_score\":null}"
+      }
+    ],
+    "bit_rate_audio": null,
+    "cdn_url_expired": 0,
+    "cover": {
+      "height": 719,
+      "uri": "tos-cn-i-0813c000-ce/oQkAE0gntIAVdAjYK0oEifAHtwi59CBC0E5eAi",
+      "url_list": [
+        "https://p26-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQkAE0gntIAVdAjYK0oEifAHtwi59CBC0E5eAi~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1774170000&x-signature=2F3riKtELq7pe9Thtkiq%2Bg8SA3w%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=aweme_video&l=20260308170618A9DEE5FFD4DFD03E3AF1",
+        "https://p11-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQkAE0gntIAVdAjYK0oEifAHtwi59CBC0E5eAi~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1774170000&x-signature=jqU%2FRZ6Og7oIi32jrRUsoNxBbYc%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=aweme_video&l=20260308170618A9DEE5FFD4DFD03E3AF1",
+        "https://p3-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQkAE0gntIAVdAjYK0oEifAHtwi59CBC0E5eAi~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1774170000&x-signature=fmNv1reg%2F2pdCxfDCjiiDGvWS%2BA%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=aweme_video&l=20260308170618A9DEE5FFD4DFD03E3AF1"
+      ],
+      "width": 540
+    },
+    "cover_original_scale": {
+      "height": 640,
+      "uri": "tos-cn-i-0813c000-ce/oQkAE0gntIAVdAjYK0oEifAHtwi59CBC0E5eAi",
+      "url_list": [
+        "https://p26-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQkAE0gntIAVdAjYK0oEifAHtwi59CBC0E5eAi~tplv-dy-360p.jpeg?lk3s=138a59ce&x-expires=1774170000&x-signature=sRJSIT2lSU5HhrGNHCrQBr0YSo0%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=origin_cover&biz_tag=aweme_video&l=20260308170618A9DEE5FFD4DFD03E3AF1",
+        "https://p11-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQkAE0gntIAVdAjYK0oEifAHtwi59CBC0E5eAi~tplv-dy-360p.jpeg?lk3s=138a59ce&x-expires=1774170000&x-signature=d0OBAE18w5NHnm4OvHwS42lq80E%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=origin_cover&biz_tag=aweme_video&l=20260308170618A9DEE5FFD4DFD03E3AF1",
+        "https://p3-sign.douyinpic.com/tos-cn-i-0813c000-ce/oQkAE0gntIAVdAjYK0oEifAHtwi59CBC0E5eAi~tplv-dy-360p.jpeg?lk3s=138a59ce&x-expires=1774170000&x-signature=Uidr8HKpaaiCZDtQFKsQjk3PFbc%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=origin_cover&biz_tag=aweme_video&l=20260308170618A9DEE5FFD4DFD03E3AF1"
+      ],
+      "width": 360
+    },
+    "download_addr": {
+      "data_size": 12416430,
+      "file_cs": "c:0-42310-7889",
+      "height": 720,
+      "uri": "v2700fgi0000d6ha1pvog65pagn6voe0",
+      "url_list": [
+        "https://v95-bjb-mc-cold.douyinvod.com/860e56ea3cfe0818e3e60b7e604727bf/69ad4a4b/video/tos/cn/tos-cn-ve-15c000-ce/ocoVqB0IEAnzV4QA5EoiKvBLqI2ew1i50iBCcf/?a=1128&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1837&bt=1837&cs=0&ds=3&ft=Bach4VVywSyRKJ80mo~ySqTeaApg~m-_vrKjM9wmto0g3cI&mime_type=video_mp4&qs=0&rc=Zzw0ZTszZDY7Njs5NTRkOkBpM3I5anM5cnNkOTMzbGkzNUBiXzU0NS9fNjAxLTMwMDIvYSNic2teMmRzLmVhLS1kLTRzcw%3D%3D&btag=c0010e000a0000&cquery=104i_103Q_103R_103S_100b&dy_q=1772960778&feature_id=dc6e471fd69cf67451806384e04f2b47&l=20260308170618A9DEE5FFD4DFD03E3AF1",
+        "https://v99-coldx.douyinvod.com/02c43bf139c51b2159a90ede96e08fcf/69ad4a4b/video/tos/cn/tos-cn-ve-15c000-ce/ocoVqB0IEAnzV4QA5EoiKvBLqI2ew1i50iBCcf/?a=1128&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1837&bt=1837&cs=0&ds=3&ft=Bach4VVywSyRKJ80mo~ySqTeaApg~m-_vrKjM9wmto0g3cI&mime_type=video_mp4&qs=0&rc=Zzw0ZTszZDY7Njs5NTRkOkBpM3I5anM5cnNkOTMzbGkzNUBiXzU0NS9fNjAxLTMwMDIvYSNic2teMmRzLmVhLS1kLTRzcw%3D%3D&btag=c0010e000a0000&cquery=104i_103Q_103R_103S_100b&dy_q=1772960778&feature_id=dc6e471fd69cf67451806384e04f2b47&l=20260308170618A9DEE5FFD4DFD03E3AF1",
+        "https://api-play-hl.amemv.com/aweme/v1/play/?video_id=v2700fgi0000d6ha1pvog65pagn6voe0&line=0&ratio=1080p&watermark=1&media_type=4&vr_type=0&improve_bitrate=0&biz_sign=NRPI1lC4AlkgB1YZ_o3LwvAfESQSvePEcuaVrt9lZGuwTcZpGZhWnpwB_bGE9VaaOzLa7CA0Ou-V1V2BgVgQdNAT6kjNDGbNHaUZIZuaRMUGyO7s5wbVW7et0I2xs1hA&logo_name=aweme_search_suffix&source=PackSourceEnum_AWEME_DETAIL",
+        "https://api-hl.amemv.com/aweme/v1/play/?video_id=v2700fgi0000d6ha1pvog65pagn6voe0&line=1&ratio=1080p&watermark=1&media_type=4&vr_type=0&improve_bitrate=0&biz_sign=NRPI1lC4AlkgB1YZ_o3LwvAfESQSvePEcuaVrt9lZGuwTcZpGZhWnpwB_bGE9VaaOzLa7CA0Ou-V1V2BgVgQdNAT6kjNDGbNHaUZIZuaRMUGyO7s5wbVW7et0I2xs1hA&logo_name=aweme_search_suffix&source=PackSourceEnum_AWEME_DETAIL"
+      ],
+      "width": 720
+    },
+    "download_suffix_logo_addr": {
+      "data_size": 12416430,
+      "file_cs": "c:0-42310-7889",
+      "height": 720,
+      "uri": "v2700fgi0000d6ha1pvog65pagn6voe0",
+      "url_list": [
+        "https://v95-bjb-mc-cold.douyinvod.com/860e56ea3cfe0818e3e60b7e604727bf/69ad4a4b/video/tos/cn/tos-cn-ve-15c000-ce/ocoVqB0IEAnzV4QA5EoiKvBLqI2ew1i50iBCcf/?a=1128&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1837&bt=1837&cs=0&ds=3&ft=Bach4VVywSyRKJ80mo~ySqTeaApg~m-_vrKjM9wmto0g3cI&mime_type=video_mp4&qs=0&rc=Zzw0ZTszZDY7Njs5NTRkOkBpM3I5anM5cnNkOTMzbGkzNUBiXzU0NS9fNjAxLTMwMDIvYSNic2teMmRzLmVhLS1kLTRzcw%3D%3D&btag=c0010e000a0000&cquery=104i_103Q_103R_103S_100b&dy_q=1772960778&feature_id=dc6e471fd69cf67451806384e04f2b47&l=20260308170618A9DEE5FFD4DFD03E3AF1",
+        "https://v99-coldx.douyinvod.com/02c43bf139c51b2159a90ede96e08fcf/69ad4a4b/video/tos/cn/tos-cn-ve-15c000-ce/ocoVqB0IEAnzV4QA5EoiKvBLqI2ew1i50iBCcf/?a=1128&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1837&bt=1837&cs=0&ds=3&ft=Bach4VVywSyRKJ80mo~ySqTeaApg~m-_vrKjM9wmto0g3cI&mime_type=video_mp4&qs=0&rc=Zzw0ZTszZDY7Njs5NTRkOkBpM3I5anM5cnNkOTMzbGkzNUBiXzU0NS9fNjAxLTMwMDIvYSNic2teMmRzLmVhLS1kLTRzcw%3D%3D&btag=c0010e000a0000&cquery=104i_103Q_103R_103S_100b&dy_q=1772960778&feature_id=dc6e471fd69cf67451806384e04f2b47&l=20260308170618A9DEE5FFD4DFD03E3AF1",
+        "https://api-play-hl.amemv.com/aweme/v1/play/?video_id=v2700fgi0000d6ha1pvog65pagn6voe0&line=0&ratio=1080p&watermark=1&media_type=4&vr_type=0&improve_bitrate=0&biz_sign=NRPI1lC4AlkgB1YZ_o3LwvAfESQSvePEcuaVrt9lZGuwTcZpGZhWnpwB_bGE9VaaOzLa7CA0Ou-V1V2BgVgQdNAT6kjNDGbNHaUZIZuaRMUGyO7s5wbVW7et0I2xs1hA&logo_name=aweme_search_suffix&source=PackSourceEnum_AWEME_DETAIL",
+        "https://api-hl.amemv.com/aweme/v1/play/?video_id=v2700fgi0000d6ha1pvog65pagn6voe0&line=1&ratio=1080p&watermark=1&media_type=4&vr_type=0&improve_bitrate=0&biz_sign=NRPI1lC4AlkgB1YZ_o3LwvAfESQSvePEcuaVrt9lZGuwTcZpGZhWnpwB_bGE9VaaOzLa7CA0Ou-V1V2BgVgQdNAT6kjNDGbNHaUZIZuaRMUGyO7s5wbVW7et0I2xs1hA&logo_name=aweme_search_suffix&source=PackSourceEnum_AWEME_DETAIL"
+      ],
+      "width": 720
+    },
+    "duration": 49767,
+    "dynamic_cover": {
+      "height": 720,
+      "uri": "tos-cn-i-0813c000-ce/oQkAE0gntIAVdAjYK0oEifAHtwi59CBC0E5eAi",
+      "url_list": [
+        "https://p26-sign.douyinpic.com/obj/tos-cn-i-0813c000-ce/oQkAE0gntIAVdAjYK0oEifAHtwi59CBC0E5eAi?lk3s=138a59ce&x-expires=1774170000&x-signature=EkC8Ct4gURH4aWT1XI82Xb%2BLrdE%3D&from=327834062_large&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=dynamic_cover&biz_tag=aweme_video&l=20260308170618A9DEE5FFD4DFD03E3AF1",
+        "https://p11-sign.douyinpic.com/obj/tos-cn-i-0813c000-ce/oQkAE0gntIAVdAjYK0oEifAHtwi59CBC0E5eAi?lk3s=138a59ce&x-expires=1774170000&x-signature=NhbBqIYbUcSo5l39iObwz7SBdls%3D&from=327834062_large&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=dynamic_cover&biz_tag=aweme_video&l=20260308170618A9DEE5FFD4DFD03E3AF1",
+        "https://p3-sign.douyinpic.com/obj/tos-cn-i-0813c000-ce/oQkAE0gntIAVdAjYK0oEifAHtwi59CBC0E5eAi?lk3s=138a59ce&x-expires=1774170000&x-signature=gISLxXPMHeXc9lvvIqlFxgEhJnM%3D&from=327834062_large&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=dynamic_cover&biz_tag=aweme_video&l=20260308170618A9DEE5FFD4DFD03E3AF1"
+      ],
+      "width": 720
+    },
+    "format": "mp4",
+    "has_download_suffix_logo_addr": true,
+    "has_watermark": true,
+    "height": 1920,
+    "is_h265": 0,
+    "is_source_HDR": 0,
+    "meta": "{\"bright_ratio_mean\":\"0.1057\",\"brightness\":\"122.6\",\"brightness_mean\":\"135.0886\",\"contrast\":\"95.52\",\"diff_overexposure_ratio\":\"0.011\",\"format\":\"mp4\",\"gear_vqm\":\"{\\\"1080p_720p\\\":-1,\\\"720p_540p\\\":2}\",\"hrids\":\"101005530\",\"is_spatial_video\":\"0\",\"isad\":\"0\",\"loudness\":\"-16.8\",\"overexposure_ratio_mean\":\"0.0192\",\"peak\":\"0.91201\",\"qprf\":\"1.000\",\"sdgs\":\"[\\\"adapt_lowest_720_1\\\",\\\"adapt_540_1\\\"]\",\"sr_potential\":\"{\\\"v1.0\\\":{\\\"score\\\":41.291}}\",\"sr_score\":\"0.000\",\"std_brightness\":\"2.9888\",\"strategy_tokens\":\"[\\\"online\\\"]\",\"title_info\":\"{\\\"avg_br_pc\\\":125,\\\"bottom_res_add\\\":[4.45,4.09,4.55,4.18,4.18,4.36,4,3.82,3.82,2.09,1.27,1.45,1.27,0.55,0.64],\\\"bullet_zone\\\":2.42,\\\"mean_br_l\\\":[123.39,122.4,124.75,127.25,128.31,128.06],\\\"pc60_br_l\\\":[127.22,131.11,129.7,131.09,130.28,129.05],\\\"progress_bar\\\":[109.71,129.31,162.99],\\\"ratio_br_l\\\":[117.85,121.49,124.96,125.91,127.15,126.21],\\\"ratio_br_l_thre220\\\":[0,0,0,0,0,0],\\\"ratio_edge_l\\\":[0,0.05,0.05,0.05,0.04,0.05],\\\"std_br_l\\\":[25.43,20.14,16.89,15.46,15.08,15.75],\\\"top_res_add\\\":[1.91,1.64,1.82,2,2,2,2.27],\\\"version\\\":\\\"v1.0\\\"}\",\"vqs_origin\":\"73.47\"}",
+    "origin_cover": {
+      "height": 640,
+      "uri": "tos-cn-p-0015c000-ce/oIRBIncVzBAkoCJRWVi5Ee0BWAvw4BK0I5fpii",
+      "url_list": [
+        "https://p96-sign.douyinpic.com/tos-cn-p-0015c000-ce/oIRBIncVzBAkoCJRWVi5Ee0BWAvw4BK0I5fpii~tplv-dy-360p.jpeg?lk3s=138a59ce&x-expires=1774170000&x-signature=uSQo8n5Dha%2BDfHkRpExIh8FjvoA%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=origin_cover&biz_tag=aweme_video&l=20260308170618A9DEE5FFD4DFD03E3AF1",
+        "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oIRBIncVzBAkoCJRWVi5Ee0BWAvw4BK0I5fpii~tplv-dy-360p.jpeg?lk3s=138a59ce&x-expires=1774170000&x-signature=VWx8v05BrW5nQn376b9Q1mqgoqo%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=origin_cover&biz_tag=aweme_video&l=20260308170618A9DEE5FFD4DFD03E3AF1",
+        "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/oIRBIncVzBAkoCJRWVi5Ee0BWAvw4BK0I5fpii~tplv-dy-360p.jpeg?lk3s=138a59ce&x-expires=1774170000&x-signature=3ULomfDieGPi4SX%2F4lJTCN68ohY%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=origin_cover&biz_tag=aweme_video&l=20260308170618A9DEE5FFD4DFD03E3AF1"
+      ],
+      "width": 360
+    },
+    "play_addr": {
+      "data_size": 7842871,
+      "file_cs": "c:0-55509-a69c|d:0-3921434-3f8f,3921435-7842870-9d03",
+      "file_hash": "454b9e7f844864165a5f4709ced9e77c",
+      "height": 1280,
+      "uri": "v2700fgi0000d6ha1pvog65pagn6voe0",
+      "url_key": "v2700fgi0000d6ha1pvog65pagn6voe0_h264_720p_1260734",
+      "url_list": [
+        "https://v5-se-ex-mc-cold.douyinvod.com/ed360b95cf04dde43f3da834c409606e/69ad4a4b/video/tos/cn/tos-cn-ve-15c000-ce/ooDdAowR6LuOUBUgQTIGlme4IekSgHmLJOiPf7/?a=1128&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1231&bt=1231&cs=0&ds=3&ft=Bach4VVywSyRKJ80mo~ySqTeaApg~m-_vrKjM9wmto0g3cI&mime_type=video_mp4&qs=0&rc=ZGhpMzwzZjQ2Ojw3ZzVpOEBpM3I5anM5cnNkOTMzbGkzNUAuXzNjMzEuXzIxXzRgNDRfYSNic2teMmRzLmVhLS1kLTRzcw%3D%3D&btag=c0010e000a0000&cquery=100b_104i_103Q_103R_103S&dy_q=1772960778&feature_id=fea919893f650a8c49286568590446ef&l=20260308170618A9DEE5FFD4DFD03E3AF1",
+        "https://v5-se-qn-daily-cm-cold.douyinvod.com/d0351a88b5b0e67a1e1d121b7f653edd/69ad4a4b/video/tos/cn/tos-cn-ve-15c000-ce/ooDdAowR6LuOUBUgQTIGlme4IekSgHmLJOiPf7/?a=1128&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1231&bt=1231&cs=0&ds=3&ft=Bach4VVywSyRKJ80mo~ySqTeaApg~m-_vrKjM9wmto0g3cI&mime_type=video_mp4&qs=0&rc=ZGhpMzwzZjQ2Ojw3ZzVpOEBpM3I5anM5cnNkOTMzbGkzNUAuXzNjMzEuXzIxXzRgNDRfYSNic2teMmRzLmVhLS1kLTRzcw%3D%3D&btag=c0010e000a0000&cquery=100b_104i_103Q_103R_103S&dy_q=1772960778&feature_id=fea919893f650a8c49286568590446ef&l=20260308170618A9DEE5FFD4DFD03E3AF1",
+        "https://api-play-hl.amemv.com/aweme/v1/play/?video_id=v2700fgi0000d6ha1pvog65pagn6voe0&line=0&file_id=b57f72cd74b94753b11c4069f06fbe1a&sign=454b9e7f844864165a5f4709ced9e77c&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL",
+        "https://api-hl.amemv.com/aweme/v1/play/?video_id=v2700fgi0000d6ha1pvog65pagn6voe0&line=1&file_id=b57f72cd74b94753b11c4069f06fbe1a&sign=454b9e7f844864165a5f4709ced9e77c&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+      ],
+      "width": 720
+    },
+    "play_addr_265": {
+      "data_size": 2887963,
+      "file_cs": "c:0-42584-af0f|d:0-1443980-a652,1443981-2887962-656b",
+      "file_hash": "f510d94c09bbdb03c97494865ca02c06",
+      "height": 1024,
+      "uri": "v2700fgi0000d6ha1pvog65pagn6voe0",
+      "url_key": "v2700fgi0000d6ha1pvog65pagn6voe0_bytevc1_540p_464237",
+      "url_list": [
+        "https://v95-bjb-mc-cold.douyinvod.com/218ec7c53ec4c56633699a878b22718c/69ad4a4b/video/tos/cn/tos-cn-ve-15c000-ce/ow0wnQiVzB4IVAie5EvECCNQC0A5wRfSDBpBic/?a=1128&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=453&bt=453&cs=2&ds=6&eid=45312&ft=Bach4VVywSyRKJ80mo~ySqTeaApg~m-_vrKjM9wmto0g3cI&mime_type=video_mp4&qs=11&rc=NTxkNWk7Njc8ZDQ3NGRoaUBpM3I5anM5cnNkOTMzbGkzNUBfNWA2YTMtNmExXjYuYmM0YSNic2teMmRzLmVhLS1kLTRzcw%3D%3D&btag=c0010e000a0000&cquery=103R_103S_100b_104i_103Q&dy_q=1772960778&feature_id=757dd2cf707fffcef8d1ad2a3dd536ea&l=20260308170618A9DEE5FFD4DFD03E3AF1",
+        "https://v5-se-qn-daily-cm-cold.douyinvod.com/cdfb40f98c8594278447f572b44c7cb5/69ad4a4b/video/tos/cn/tos-cn-ve-15c000-ce/ow0wnQiVzB4IVAie5EvECCNQC0A5wRfSDBpBic/?a=1128&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=453&bt=453&cs=2&ds=6&eid=45312&ft=Bach4VVywSyRKJ80mo~ySqTeaApg~m-_vrKjM9wmto0g3cI&mime_type=video_mp4&qs=11&rc=NTxkNWk7Njc8ZDQ3NGRoaUBpM3I5anM5cnNkOTMzbGkzNUBfNWA2YTMtNmExXjYuYmM0YSNic2teMmRzLmVhLS1kLTRzcw%3D%3D&btag=c0010e000a0000&cquery=104i_103Q_103R_103S_100b&dy_q=1772960778&feature_id=757dd2cf707fffcef8d1ad2a3dd536ea&l=20260308170618A9DEE5FFD4DFD03E3AF1",
+        "https://api-play-hl.amemv.com/aweme/v1/play/?video_id=v2700fgi0000d6ha1pvog65pagn6voe0&line=0&file_id=7ffeea1194a14ad9940368df92ca89b2&sign=f510d94c09bbdb03c97494865ca02c06&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL",
+        "https://api-hl.amemv.com/aweme/v1/play/?video_id=v2700fgi0000d6ha1pvog65pagn6voe0&line=1&file_id=7ffeea1194a14ad9940368df92ca89b2&sign=f510d94c09bbdb03c97494865ca02c06&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+      ],
+      "width": 576
+    },
+    "play_addr_h264": {
+      "data_size": 7842871,
+      "file_cs": "c:0-55509-a69c|d:0-3921434-3f8f,3921435-7842870-9d03",
+      "file_hash": "454b9e7f844864165a5f4709ced9e77c",
+      "height": 1280,
+      "uri": "v2700fgi0000d6ha1pvog65pagn6voe0",
+      "url_key": "v2700fgi0000d6ha1pvog65pagn6voe0_h264_720p_1260734",
+      "url_list": [
+        "https://v5-se-ex-mc-cold.douyinvod.com/ed360b95cf04dde43f3da834c409606e/69ad4a4b/video/tos/cn/tos-cn-ve-15c000-ce/ooDdAowR6LuOUBUgQTIGlme4IekSgHmLJOiPf7/?a=1128&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1231&bt=1231&cs=0&ds=3&ft=Bach4VVywSyRKJ80mo~ySqTeaApg~m-_vrKjM9wmto0g3cI&mime_type=video_mp4&qs=0&rc=ZGhpMzwzZjQ2Ojw3ZzVpOEBpM3I5anM5cnNkOTMzbGkzNUAuXzNjMzEuXzIxXzRgNDRfYSNic2teMmRzLmVhLS1kLTRzcw%3D%3D&btag=c0010e000a0000&cquery=100b_104i_103Q_103R_103S&dy_q=1772960778&feature_id=fea919893f650a8c49286568590446ef&l=20260308170618A9DEE5FFD4DFD03E3AF1",
+        "https://v5-se-qn-daily-cm-cold.douyinvod.com/d0351a88b5b0e67a1e1d121b7f653edd/69ad4a4b/video/tos/cn/tos-cn-ve-15c000-ce/ooDdAowR6LuOUBUgQTIGlme4IekSgHmLJOiPf7/?a=1128&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1231&bt=1231&cs=0&ds=3&ft=Bach4VVywSyRKJ80mo~ySqTeaApg~m-_vrKjM9wmto0g3cI&mime_type=video_mp4&qs=0&rc=ZGhpMzwzZjQ2Ojw3ZzVpOEBpM3I5anM5cnNkOTMzbGkzNUAuXzNjMzEuXzIxXzRgNDRfYSNic2teMmRzLmVhLS1kLTRzcw%3D%3D&btag=c0010e000a0000&cquery=100b_104i_103Q_103R_103S&dy_q=1772960778&feature_id=fea919893f650a8c49286568590446ef&l=20260308170618A9DEE5FFD4DFD03E3AF1",
+        "https://api-play-hl.amemv.com/aweme/v1/play/?video_id=v2700fgi0000d6ha1pvog65pagn6voe0&line=0&file_id=b57f72cd74b94753b11c4069f06fbe1a&sign=454b9e7f844864165a5f4709ced9e77c&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL",
+        "https://api-hl.amemv.com/aweme/v1/play/?video_id=v2700fgi0000d6ha1pvog65pagn6voe0&line=1&file_id=b57f72cd74b94753b11c4069f06fbe1a&sign=454b9e7f844864165a5f4709ced9e77c&is_play_url=1&source=PackSourceEnum_AWEME_DETAIL"
+      ],
+      "width": 720
+    },
+    "ratio": "720p",
+    "width": 1080
+  },
+  "video_control": {
+    "allow_douplus": true,
+    "allow_download": false,
+    "allow_duet": true,
+    "allow_dynamic_wallpaper": false,
+    "allow_music": true,
+    "allow_react": true,
+    "allow_record": true,
+    "allow_share": true,
+    "allow_stitch": true,
+    "disable_record_reason": "",
+    "download_ignore_visibility": true,
+    "download_info": {
+      "fail_info": {
+        "code": 290002,
+        "msg": "视频暂时无法保存，链接已复制",
+        "reason": "isolation_content"
+      },
+      "level": 1
+    },
+    "draft_progress_bar": 1,
+    "duet_ignore_visibility": true,
+    "duet_info": {
+      "level": 0
+    },
+    "prevent_download_type": 2,
+    "share_grayed": false,
+    "share_ignore_visibility": true,
+    "share_type": 1,
+    "show_progress_bar": 1,
+    "timer_info": {},
+    "timer_status": 1
+  },
+  "video_game_data_channel_config": {},
+  "video_labels": null,
+  "video_share_edit_status": 0,
+  "video_tag": [
+    {
+      "level": 1,
+      "tag_id": 2003,
+      "tag_name": "时尚"
+    },
+    {
+      "level": 2,
+      "tag_id": 2003007,
+      "tag_name": "穿搭"
+    },
+    {
+      "level": 3,
+      "tag_id": 2003007011,
+      "tag_name": "女装"
+    }
+  ],
+  "video_text": [],
+  "visual_search_info": {
+    "is_ecom_img": false,
+    "is_high_accuracy_ecom": true,
+    "is_high_recall_ecom": true,
+    "is_show_img_entrance": false,
+    "visual_search_longpress": 1
+  },
+  "vtag_search": {
+    "default_vtag_data": "{\"tag_uid\":\"search_same_item\",\"tag_name\":\"搜同款\",\"tag_type\":\"visual\",\"target_channel\":\"douyin_general_multi_modality_search\",\"tag_coord\":{\"x\":0.5,\"y\":0.55}}",
+    "default_vtag_enable": true,
+    "vtag_delay_ts": 59767,
+    "vtag_enable": true
+  },
+  "xigua_base_info": {
+    "item_id": 0,
+    "star_altar_order_id": 0,
+    "star_altar_type": 0,
+    "status": 0
+  }
+}

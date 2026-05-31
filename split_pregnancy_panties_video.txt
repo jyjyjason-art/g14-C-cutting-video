@@ -1,0 +1,1 @@
+早期按品类子目录读取 mp4+SRT+_segments.txt，用 CPU ffmpeg 按字幕编号切段输出。

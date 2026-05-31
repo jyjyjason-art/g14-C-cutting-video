@@ -1,0 +1,1 @@
+依据 doubao SRT 与 segments.json 生成片段元数据清单 <stem>_clips.json（写入 out/<stem>/）。

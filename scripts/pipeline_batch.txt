@@ -1,0 +1,1 @@
+批处理入口，按 config.yml 在批量模式下驱动 ASR、DeepSeek 与切片。

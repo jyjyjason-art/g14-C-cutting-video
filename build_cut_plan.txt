@@ -1,0 +1,1 @@
+把 *_doubao.json 与 *_segments.txt 组合成剪辑计划 cut_plan.json/txt，包含段落时间、文本与关联的源文件。

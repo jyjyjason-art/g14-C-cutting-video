@@ -1,0 +1,16 @@
+{
+  "1": {
+    "class_type": "SeedanceArkTextToVideo",
+    "inputs": {
+      "prompt": "A cinematic drink commercial shot. Warm light, realistic motion, clean composition.",
+      "model": "doubao-seedance-2-0-260128",
+      "ratio": "16:9",
+      "resolution": "480p",
+      "duration": 4,
+      "generate_audio": false,
+      "watermark": false,
+      "poll_seconds": 15,
+      "timeout_seconds": 900
+    }
+  }
+}

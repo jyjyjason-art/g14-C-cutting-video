@@ -1,0 +1,1 @@
+调用火山 Ark seed1.6（需 ARK_API_KEY/MODEL_ID）测试重组片段方案，默认读取 remix_index.json。

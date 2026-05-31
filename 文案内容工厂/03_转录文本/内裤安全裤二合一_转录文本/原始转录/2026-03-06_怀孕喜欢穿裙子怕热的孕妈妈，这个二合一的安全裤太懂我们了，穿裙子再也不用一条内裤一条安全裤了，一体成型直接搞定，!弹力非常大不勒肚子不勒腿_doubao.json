@@ -1,0 +1,4388 @@
+[
+  {
+    "additions": {
+      "fixed_prefix_result": "",
+      "speaker_id": "0"
+    },
+    "definite": true,
+    "end_time": 5040,
+    "start_time": 160,
+    "text": "我刚产检回来，居然还有小孕妇不知道有这种不用穿内裤的孕妇安全裤。",
+    "words": [
+      {
+        "end_time": 360,
+        "start_time": 160,
+        "text": "我"
+      },
+      {
+        "end_time": 560,
+        "start_time": 360,
+        "text": "刚"
+      },
+      {
+        "end_time": 720,
+        "start_time": 680,
+        "text": "产"
+      },
+      {
+        "end_time": 920,
+        "start_time": 840,
+        "text": "检"
+      },
+      {
+        "end_time": 1160,
+        "start_time": 1000,
+        "text": "回"
+      },
+      {
+        "end_time": 1280,
+        "start_time": 1160,
+        "text": "来"
+      },
+      {
+        "end_time": 1560,
+        "start_time": 1400,
+        "text": "居"
+      },
+      {
+        "end_time": 1640,
+        "start_time": 1560,
+        "text": "然"
+      },
+      {
+        "end_time": 1800,
+        "start_time": 1640,
+        "text": "还"
+      },
+      {
+        "end_time": 1920,
+        "start_time": 1800,
+        "text": "有"
+      },
+      {
+        "end_time": 2080,
+        "start_time": 1920,
+        "text": "小"
+      },
+      {
+        "end_time": 2200,
+        "start_time": 2080,
+        "text": "孕"
+      },
+      {
+        "end_time": 2320,
+        "start_time": 2200,
+        "text": "妇"
+      },
+      {
+        "end_time": 2480,
+        "start_time": 2320,
+        "text": "不"
+      },
+      {
+        "end_time": 2560,
+        "start_time": 2480,
+        "text": "知"
+      },
+      {
+        "end_time": 2680,
+        "start_time": 2560,
+        "text": "道"
+      },
+      {
+        "end_time": 2960,
+        "start_time": 2760,
+        "text": "有"
+      },
+      {
+        "end_time": 3120,
+        "start_time": 2960,
+        "text": "这"
+      },
+      {
+        "end_time": 3280,
+        "start_time": 3120,
+        "text": "种"
+      },
+      {
+        "end_time": 3400,
+        "start_time": 3280,
+        "text": "不"
+      },
+      {
+        "end_time": 3520,
+        "start_time": 3400,
+        "text": "用"
+      },
+      {
+        "end_time": 3720,
+        "start_time": 3520,
+        "text": "穿"
+      },
+      {
+        "end_time": 3880,
+        "start_time": 3720,
+        "text": "内"
+      },
+      {
+        "end_time": 4040,
+        "start_time": 3880,
+        "text": "裤"
+      },
+      {
+        "end_time": 4280,
+        "start_time": 4040,
+        "text": "的"
+      },
+      {
+        "end_time": 4400,
+        "start_time": 4280,
+        "text": "孕"
+      },
+      {
+        "end_time": 4520,
+        "start_time": 4400,
+        "text": "妇"
+      },
+      {
+        "end_time": 4680,
+        "start_time": 4560,
+        "text": "安"
+      },
+      {
+        "end_time": 4840,
+        "start_time": 4680,
+        "text": "全"
+      },
+      {
+        "end_time": 5040,
+        "start_time": 4840,
+        "text": "裤"
+      }
+    ]
+  },
+  {
+    "additions": {
+      "fixed_prefix_result": "",
+      "speaker_id": "0"
+    },
+    "definite": true,
+    "end_time": 9720,
+    "start_time": 5200,
+    "text": "从一胎到二胎，买了这么多的安全裤，今天就一起给你们避避坑。",
+    "words": [
+      {
+        "end_time": 5360,
+        "start_time": 5200,
+        "text": "从"
+      },
+      {
+        "end_time": 5520,
+        "start_time": 5360,
+        "text": "一"
+      },
+      {
+        "end_time": 5720,
+        "start_time": 5520,
+        "text": "胎"
+      },
+      {
+        "end_time": 5960,
+        "start_time": 5760,
+        "text": "到"
+      },
+      {
+        "end_time": 6120,
+        "start_time": 5960,
+        "text": "二"
+      },
+      {
+        "end_time": 6320,
+        "start_time": 6120,
+        "text": "胎"
+      },
+      {
+        "end_time": 6680,
+        "start_time": 6480,
+        "text": "买"
+      },
+      {
+        "end_time": 6840,
+        "start_time": 6680,
+        "text": "了"
+      },
+      {
+        "end_time": 7040,
+        "start_time": 6840,
+        "text": "这"
+      },
+      {
+        "end_time": 7120,
+        "start_time": 7040,
+        "text": "么"
+      },
+      {
+        "end_time": 7240,
+        "start_time": 7120,
+        "text": "多"
+      },
+      {
+        "end_time": 7400,
+        "start_time": 7240,
+        "text": "的"
+      },
+      {
+        "end_time": 7520,
+        "start_time": 7400,
+        "text": "安"
+      },
+      {
+        "end_time": 7640,
+        "start_time": 7520,
+        "text": "全"
+      },
+      {
+        "end_time": 7840,
+        "start_time": 7640,
+        "text": "裤"
+      },
+      {
+        "end_time": 8200,
+        "start_time": 8040,
+        "text": "今"
+      },
+      {
+        "end_time": 8320,
+        "start_time": 8200,
+        "text": "天"
+      },
+      {
+        "end_time": 8480,
+        "start_time": 8320,
+        "text": "就"
+      },
+      {
+        "end_time": 8640,
+        "start_time": 8480,
+        "text": "一"
+      },
+      {
+        "end_time": 8760,
+        "start_time": 8640,
+        "text": "起"
+      },
+      {
+        "end_time": 9000,
+        "start_time": 8840,
+        "text": "给"
+      },
+      {
+        "end_time": 9080,
+        "start_time": 9000,
+        "text": "你"
+      },
+      {
+        "end_time": 9200,
+        "start_time": 9080,
+        "text": "们"
+      },
+      {
+        "end_time": 9360,
+        "start_time": 9280,
+        "text": "避"
+      },
+      {
+        "end_time": 9520,
+        "start_time": 9440,
+        "text": "避"
+      },
+      {
+        "end_time": 9720,
+        "start_time": 9560,
+        "text": "坑"
+      }
+    ]
+  },
+  {
+    "additions": {
+      "fixed_prefix_result": "",
+      "speaker_id": "0"
+    },
+    "definite": true,
+    "end_time": 16680,
+    "start_time": 9880,
+    "text": "首先就是这种低腰的，不仅兜不住肚子，还老爱掉裆卡裆，就你走两步还得这样子去转转它，特别的尴尬。",
+    "words": [
+      {
+        "end_time": 10080,
+        "start_time": 9880,
+        "text": "首"
+      },
+      {
+        "end_time": 10200,
+        "start_time": 10080,
+        "text": "先"
+      },
+      {
+        "end_time": 10320,
+        "start_time": 10200,
+        "text": "就"
+      },
+      {
+        "end_time": 10440,
+        "start_time": 10320,
+        "text": "是"
+      },
+      {
+        "end_time": 10560,
+        "start_time": 10440,
+        "text": "这"
+      },
+      {
+        "end_time": 10640,
+        "start_time": 10560,
+        "text": "种"
+      },
+      {
+        "end_time": 10840,
+        "start_time": 10640,
+        "text": "低"
+      },
+      {
+        "end_time": 11000,
+        "start_time": 10840,
+        "text": "腰"
+      },
+      {
+        "end_time": 11240,
+        "start_time": 11040,
+        "text": "的"
+      },
+      {
+        "end_time": 11560,
+        "start_time": 11400,
+        "text": "不"
+      },
+      {
+        "end_time": 11640,
+        "start_time": 11560,
+        "text": "仅"
+      },
+      {
+        "end_time": 11800,
+        "start_time": 11720,
+        "text": "兜"
+      },
+      {
+        "end_time": 11960,
+        "start_time": 11840,
+        "text": "不"
+      },
+      {
+        "end_time": 12080,
+        "start_time": 11960,
+        "text": "住"
+      },
+      {
+        "end_time": 12240,
+        "start_time": 12080,
+        "text": "肚"
+      },
+      {
+        "end_time": 12320,
+        "start_time": 12240,
+        "text": "子"
+      },
+      {
+        "end_time": 12560,
+        "start_time": 12400,
+        "text": "还"
+      },
+      {
+        "end_time": 12720,
+        "start_time": 12560,
+        "text": "老"
+      },
+      {
+        "end_time": 12880,
+        "start_time": 12720,
+        "text": "爱"
+      },
+      {
+        "end_time": 13000,
+        "start_time": 12880,
+        "text": "掉"
+      },
+      {
+        "end_time": 13120,
+        "start_time": 13080,
+        "text": "裆"
+      },
+      {
+        "end_time": 13360,
+        "start_time": 13200,
+        "text": "卡"
+      },
+      {
+        "end_time": 13480,
+        "start_time": 13440,
+        "text": "裆"
+      },
+      {
+        "end_time": 13800,
+        "start_time": 13640,
+        "text": "就"
+      },
+      {
+        "end_time": 13920,
+        "start_time": 13800,
+        "text": "你"
+      },
+      {
+        "end_time": 14120,
+        "start_time": 13920,
+        "text": "走"
+      },
+      {
+        "end_time": 14240,
+        "start_time": 14120,
+        "text": "两"
+      },
+      {
+        "end_time": 14360,
+        "start_time": 14240,
+        "text": "步"
+      },
+      {
+        "end_time": 14560,
+        "start_time": 14440,
+        "text": "还"
+      },
+      {
+        "end_time": 14640,
+        "start_time": 14560,
+        "text": "得"
+      },
+      {
+        "end_time": 14720,
+        "start_time": 14640,
+        "text": "这"
+      },
+      {
+        "end_time": 14840,
+        "start_time": 14720,
+        "text": "样"
+      },
+      {
+        "end_time": 14920,
+        "start_time": 14840,
+        "text": "子"
+      },
+      {
+        "end_time": 15120,
+        "start_time": 14920,
+        "text": "去"
+      },
+      {
+        "end_time": 15240,
+        "start_time": 15120,
+        "text": "转"
+      },
+      {
+        "end_time": 15440,
+        "start_time": 15360,
+        "text": "转"
+      },
+      {
+        "end_time": 15600,
+        "start_time": 15520,
+        "text": "它"
+      },
+      {
+        "end_time": 16080,
+        "start_time": 15880,
+        "text": "特"
+      },
+      {
+        "end_time": 16240,
+        "start_time": 16080,
+        "text": "别"
+      },
+      {
+        "end_time": 16360,
+        "start_time": 16240,
+        "text": "的"
+      },
+      {
+        "end_time": 16560,
+        "start_time": 16440,
+        "text": "尴"
+      },
+      {
+        "end_time": 16680,
+        "start_time": 16560,
+        "text": "尬"
+      }
+    ]
+  },
+  {
+    "additions": {
+      "fixed_prefix_result": "",
+      "speaker_id": "0"
+    },
+    "definite": true,
+    "end_time": 21920,
+    "start_time": 16840,
+    "text": "腰部带调节绳的，你调松了吧，它挂不住，调紧了，你看把我这肚子给勒的呀。",
+    "words": [
+      {
+        "end_time": 17040,
+        "start_time": 16840,
+        "text": "腰"
+      },
+      {
+        "end_time": 17200,
+        "start_time": 17040,
+        "text": "部"
+      },
+      {
+        "end_time": 17400,
+        "start_time": 17240,
+        "text": "带"
+      },
+      {
+        "end_time": 17600,
+        "start_time": 17400,
+        "text": "调"
+      },
+      {
+        "end_time": 17680,
+        "start_time": 17600,
+        "text": "节"
+      },
+      {
+        "end_time": 17880,
+        "start_time": 17760,
+        "text": "绳"
+      },
+      {
+        "end_time": 18200,
+        "start_time": 17960,
+        "text": "的"
+      },
+      {
+        "end_time": 18440,
+        "start_time": 18280,
+        "text": "你"
+      },
+      {
+        "end_time": 18600,
+        "start_time": 18440,
+        "text": "调"
+      },
+      {
+        "end_time": 18800,
+        "start_time": 18640,
+        "text": "松"
+      },
+      {
+        "end_time": 18920,
+        "start_time": 18800,
+        "text": "了"
+      },
+      {
+        "end_time": 19120,
+        "start_time": 18920,
+        "text": "吧"
+      },
+      {
+        "end_time": 19240,
+        "start_time": 19200,
+        "text": "它"
+      },
+      {
+        "end_time": 19480,
+        "start_time": 19320,
+        "text": "挂"
+      },
+      {
+        "end_time": 19640,
+        "start_time": 19480,
+        "text": "不"
+      },
+      {
+        "end_time": 19760,
+        "start_time": 19640,
+        "text": "住"
+      },
+      {
+        "end_time": 20160,
+        "start_time": 19960,
+        "text": "调"
+      },
+      {
+        "end_time": 20360,
+        "start_time": 20160,
+        "text": "紧"
+      },
+      {
+        "end_time": 20520,
+        "start_time": 20360,
+        "text": "了"
+      },
+      {
+        "end_time": 20640,
+        "start_time": 20520,
+        "text": "你"
+      },
+      {
+        "end_time": 20760,
+        "start_time": 20640,
+        "text": "看"
+      },
+      {
+        "end_time": 20920,
+        "start_time": 20760,
+        "text": "把"
+      },
+      {
+        "end_time": 21000,
+        "start_time": 20920,
+        "text": "我"
+      },
+      {
+        "end_time": 21120,
+        "start_time": 21000,
+        "text": "这"
+      },
+      {
+        "end_time": 21240,
+        "start_time": 21120,
+        "text": "肚"
+      },
+      {
+        "end_time": 21320,
+        "start_time": 21240,
+        "text": "子"
+      },
+      {
+        "end_time": 21440,
+        "start_time": 21320,
+        "text": "给"
+      },
+      {
+        "end_time": 21640,
+        "start_time": 21480,
+        "text": "勒"
+      },
+      {
+        "end_time": 21720,
+        "start_time": 21680,
+        "text": "的"
+      },
+      {
+        "end_time": 21920,
+        "start_time": 21760,
+        "text": "呀"
+      }
+    ]
+  },
+  {
+    "additions": {
+      "fixed_prefix_result": "",
+      "speaker_id": "0"
+    },
+    "definite": true,
+    "end_time": 24760,
+    "start_time": 21960,
+    "text": "而且它侧边这里你看还有个大扣子，就硌的这一块。",
+    "words": [
+      {
+        "end_time": 22120,
+        "start_time": 21960,
+        "text": "而"
+      },
+      {
+        "end_time": 22200,
+        "start_time": 22120,
+        "text": "且"
+      },
+      {
+        "end_time": 22280,
+        "start_time": 22240,
+        "text": "它"
+      },
+      {
+        "end_time": 22480,
+        "start_time": 22320,
+        "text": "侧"
+      },
+      {
+        "end_time": 22600,
+        "start_time": 22480,
+        "text": "边"
+      },
+      {
+        "end_time": 22680,
+        "start_time": 22600,
+        "text": "这"
+      },
+      {
+        "end_time": 22760,
+        "start_time": 22680,
+        "text": "里"
+      },
+      {
+        "end_time": 22840,
+        "start_time": 22760,
+        "text": "你"
+      },
+      {
+        "end_time": 22960,
+        "start_time": 22840,
+        "text": "看"
+      },
+      {
+        "end_time": 23080,
+        "start_time": 22960,
+        "text": "还"
+      },
+      {
+        "end_time": 23120,
+        "start_time": 23080,
+        "text": "有"
+      },
+      {
+        "end_time": 23240,
+        "start_time": 23120,
+        "text": "个"
+      },
+      {
+        "end_time": 23400,
+        "start_time": 23240,
+        "text": "大"
+      },
+      {
+        "end_time": 23560,
+        "start_time": 23400,
+        "text": "扣"
+      },
+      {
+        "end_time": 23720,
+        "start_time": 23560,
+        "text": "子"
+      },
+      {
+        "end_time": 24040,
+        "start_time": 23880,
+        "text": "就"
+      },
+      {
+        "end_time": 24200,
+        "start_time": 24160,
+        "text": "硌"
+      },
+      {
+        "end_time": 24360,
+        "start_time": 24280,
+        "text": "的"
+      },
+      {
+        "end_time": 24520,
+        "start_time": 24400,
+        "text": "这"
+      },
+      {
+        "end_time": 24600,
+        "start_time": 24520,
+        "text": "一"
+      },
+      {
+        "end_time": 24760,
+        "start_time": 24600,
+        "text": "块"
+      }
+    ]
+  },
+  {
+    "additions": {
+      "fixed_prefix_result": "",
+      "speaker_id": "0"
+    },
+    "definite": true,
+    "end_time": 25480,
+    "start_time": 25120,
+    "text": "生疼。",
+    "words": [
+      {
+        "end_time": 25240,
+        "start_time": 25120,
+        "text": "生"
+      },
+      {
+        "end_time": 25480,
+        "start_time": 25280,
+        "text": "疼"
+      }
+    ]
+  },
+  {
+    "additions": {
+      "fixed_prefix_result": "",
+      "speaker_id": "0"
+    },
+    "definite": true,
+    "end_time": 28400,
+    "start_time": 25640,
+    "text": "还有这种鲨鱼布料的，特别的闷热不透气。",
+    "words": [
+      {
+        "end_time": 25760,
+        "start_time": 25640,
+        "text": "还"
+      },
+      {
+        "end_time": 25920,
+        "start_time": 25760,
+        "text": "有"
+      },
+      {
+        "end_time": 26000,
+        "start_time": 25920,
+        "text": "这"
+      },
+      {
+        "end_time": 26120,
+        "start_time": 26000,
+        "text": "种"
+      },
+      {
+        "end_time": 26320,
+        "start_time": 26160,
+        "text": "鲨"
+      },
+      {
+        "end_time": 26480,
+        "start_time": 26320,
+        "text": "鱼"
+      },
+      {
+        "end_time": 26640,
+        "start_time": 26520,
+        "text": "布"
+      },
+      {
+        "end_time": 26720,
+        "start_time": 26640,
+        "text": "料"
+      },
+      {
+        "end_time": 26960,
+        "start_time": 26760,
+        "text": "的"
+      },
+      {
+        "end_time": 27280,
+        "start_time": 27120,
+        "text": "特"
+      },
+      {
+        "end_time": 27400,
+        "start_time": 27280,
+        "text": "别"
+      },
+      {
+        "end_time": 27560,
+        "start_time": 27400,
+        "text": "的"
+      },
+      {
+        "end_time": 27760,
+        "start_time": 27600,
+        "text": "闷"
+      },
+      {
+        "end_time": 27920,
+        "start_time": 27760,
+        "text": "热"
+      },
+      {
+        "end_time": 28120,
+        "start_time": 27920,
+        "text": "不"
+      },
+      {
+        "end_time": 28280,
+        "start_time": 28120,
+        "text": "透"
+      },
+      {
+        "end_time": 28400,
+        "start_time": 28280,
+        "text": "气"
+      }
+    ]
+  },
+  {
+    "additions": {
+      "fixed_prefix_result": "",
+      "speaker_id": "0"
+    },
+    "definite": true,
+    "end_time": 32760,
+    "start_time": 28800,
+    "text": "最主要哈，你像这种普通的安全裤啊，咱们里边都还得再套一个内裤。",
+    "words": [
+      {
+        "end_time": 29000,
+        "start_time": 28800,
+        "text": "最"
+      },
+      {
+        "end_time": 29120,
+        "start_time": 29000,
+        "text": "主"
+      },
+      {
+        "end_time": 29200,
+        "start_time": 29120,
+        "text": "要"
+      },
+      {
+        "end_time": 29360,
+        "start_time": 29240,
+        "text": "哈"
+      },
+      {
+        "end_time": 29560,
+        "start_time": 29400,
+        "text": "你"
+      },
+      {
+        "end_time": 29680,
+        "start_time": 29560,
+        "text": "像"
+      },
+      {
+        "end_time": 29760,
+        "start_time": 29680,
+        "text": "这"
+      },
+      {
+        "end_time": 29880,
+        "start_time": 29760,
+        "text": "种"
+      },
+      {
+        "end_time": 30040,
+        "start_time": 29880,
+        "text": "普"
+      },
+      {
+        "end_time": 30120,
+        "start_time": 30040,
+        "text": "通"
+      },
+      {
+        "end_time": 30200,
+        "start_time": 30160,
+        "text": "的"
+      },
+      {
+        "end_time": 30360,
+        "start_time": 30240,
+        "text": "安"
+      },
+      {
+        "end_time": 30480,
+        "start_time": 30360,
+        "text": "全"
+      },
+      {
+        "end_time": 30640,
+        "start_time": 30480,
+        "text": "裤"
+      },
+      {
+        "end_time": 30800,
+        "start_time": 30640,
+        "text": "啊"
+      },
+      {
+        "end_time": 30960,
+        "start_time": 30840,
+        "text": "咱"
+      },
+      {
+        "end_time": 31080,
+        "start_time": 30960,
+        "text": "们"
+      },
+      {
+        "end_time": 31200,
+        "start_time": 31080,
+        "text": "里"
+      },
+      {
+        "end_time": 31360,
+        "start_time": 31200,
+        "text": "边"
+      },
+      {
+        "end_time": 31600,
+        "start_time": 31440,
+        "text": "都"
+      },
+      {
+        "end_time": 31760,
+        "start_time": 31600,
+        "text": "还"
+      },
+      {
+        "end_time": 31920,
+        "start_time": 31760,
+        "text": "得"
+      },
+      {
+        "end_time": 32120,
+        "start_time": 31960,
+        "text": "再"
+      },
+      {
+        "end_time": 32280,
+        "start_time": 32120,
+        "text": "套"
+      },
+      {
+        "end_time": 32360,
+        "start_time": 32280,
+        "text": "一"
+      },
+      {
+        "end_time": 32480,
+        "start_time": 32360,
+        "text": "个"
+      },
+      {
+        "end_time": 32640,
+        "start_time": 32480,
+        "text": "内"
+      },
+      {
+        "end_time": 32760,
+        "start_time": 32640,
+        "text": "裤"
+      }
+    ]
+  },
+  {
+    "additions": {
+      "fixed_prefix_result": "",
+      "speaker_id": "0"
+    },
+    "definite": true,
+    "end_time": 38280,
+    "start_time": 33040,
+    "text": "怀孕以后分泌物本来就多，你这样子几层叠加，不仅很麻烦，还特别的闷热不舒服。",
+    "words": [
+      {
+        "end_time": 33240,
+        "start_time": 33040,
+        "text": "怀"
+      },
+      {
+        "end_time": 33360,
+        "start_time": 33240,
+        "text": "孕"
+      },
+      {
+        "end_time": 33480,
+        "start_time": 33360,
+        "text": "以"
+      },
+      {
+        "end_time": 33600,
+        "start_time": 33480,
+        "text": "后"
+      },
+      {
+        "end_time": 33840,
+        "start_time": 33800,
+        "text": "分"
+      },
+      {
+        "end_time": 34000,
+        "start_time": 33920,
+        "text": "泌"
+      },
+      {
+        "end_time": 34160,
+        "start_time": 34040,
+        "text": "物"
+      },
+      {
+        "end_time": 34280,
+        "start_time": 34160,
+        "text": "本"
+      },
+      {
+        "end_time": 34360,
+        "start_time": 34280,
+        "text": "来"
+      },
+      {
+        "end_time": 34520,
+        "start_time": 34360,
+        "text": "就"
+      },
+      {
+        "end_time": 34680,
+        "start_time": 34520,
+        "text": "多"
+      },
+      {
+        "end_time": 34880,
+        "start_time": 34720,
+        "text": "你"
+      },
+      {
+        "end_time": 35000,
+        "start_time": 34880,
+        "text": "这"
+      },
+      {
+        "end_time": 35080,
+        "start_time": 35000,
+        "text": "样"
+      },
+      {
+        "end_time": 35200,
+        "start_time": 35080,
+        "text": "子"
+      },
+      {
+        "end_time": 35360,
+        "start_time": 35200,
+        "text": "几"
+      },
+      {
+        "end_time": 35520,
+        "start_time": 35360,
+        "text": "层"
+      },
+      {
+        "end_time": 35680,
+        "start_time": 35560,
+        "text": "叠"
+      },
+      {
+        "end_time": 35800,
+        "start_time": 35680,
+        "text": "加"
+      },
+      {
+        "end_time": 36080,
+        "start_time": 35960,
+        "text": "不"
+      },
+      {
+        "end_time": 36200,
+        "start_time": 36080,
+        "text": "仅"
+      },
+      {
+        "end_time": 36400,
+        "start_time": 36240,
+        "text": "很"
+      },
+      {
+        "end_time": 36560,
+        "start_time": 36400,
+        "text": "麻"
+      },
+      {
+        "end_time": 36680,
+        "start_time": 36560,
+        "text": "烦"
+      },
+      {
+        "end_time": 37000,
+        "start_time": 36800,
+        "text": "还"
+      },
+      {
+        "end_time": 37160,
+        "start_time": 37000,
+        "text": "特"
+      },
+      {
+        "end_time": 37280,
+        "start_time": 37160,
+        "text": "别"
+      },
+      {
+        "end_time": 37400,
+        "start_time": 37280,
+        "text": "的"
+      },
+      {
+        "end_time": 37640,
+        "start_time": 37480,
+        "text": "闷"
+      },
+      {
+        "end_time": 37760,
+        "start_time": 37640,
+        "text": "热"
+      },
+      {
+        "end_time": 38000,
+        "start_time": 37840,
+        "text": "不"
+      },
+      {
+        "end_time": 38160,
+        "start_time": 38000,
+        "text": "舒"
+      },
+      {
+        "end_time": 38280,
+        "start_time": 38160,
+        "text": "服"
+      }
+    ]
+  },
+  {
+    "additions": {
+      "fixed_prefix_result": "",
+      "speaker_id": "0"
+    },
+    "definite": true,
+    "end_time": 43600,
+    "start_time": 38560,
+    "text": "最后发现还是我身上穿的这一款啊，不用穿内裤的孕妇安全裤，便宜又好穿。",
+    "words": [
+      {
+        "end_time": 38680,
+        "start_time": 38560,
+        "text": "最"
+      },
+      {
+        "end_time": 38840,
+        "start_time": 38680,
+        "text": "后"
+      },
+      {
+        "end_time": 39000,
+        "start_time": 38840,
+        "text": "发"
+      },
+      {
+        "end_time": 39160,
+        "start_time": 39000,
+        "text": "现"
+      },
+      {
+        "end_time": 39480,
+        "start_time": 39280,
+        "text": "还"
+      },
+      {
+        "end_time": 39600,
+        "start_time": 39480,
+        "text": "是"
+      },
+      {
+        "end_time": 39720,
+        "start_time": 39600,
+        "text": "我"
+      },
+      {
+        "end_time": 39840,
+        "start_time": 39720,
+        "text": "身"
+      },
+      {
+        "end_time": 39960,
+        "start_time": 39840,
+        "text": "上"
+      },
+      {
+        "end_time": 40120,
+        "start_time": 39960,
+        "text": "穿"
+      },
+      {
+        "end_time": 40240,
+        "start_time": 40120,
+        "text": "的"
+      },
+      {
+        "end_time": 40360,
+        "start_time": 40240,
+        "text": "这"
+      },
+      {
+        "end_time": 40480,
+        "start_time": 40360,
+        "text": "一"
+      },
+      {
+        "end_time": 40640,
+        "start_time": 40480,
+        "text": "款"
+      },
+      {
+        "end_time": 40760,
+        "start_time": 40680,
+        "text": "啊"
+      },
+      {
+        "end_time": 40960,
+        "start_time": 40840,
+        "text": "不"
+      },
+      {
+        "end_time": 41120,
+        "start_time": 40960,
+        "text": "用"
+      },
+      {
+        "end_time": 41280,
+        "start_time": 41120,
+        "text": "穿"
+      },
+      {
+        "end_time": 41440,
+        "start_time": 41280,
+        "text": "内"
+      },
+      {
+        "end_time": 41560,
+        "start_time": 41440,
+        "text": "裤"
+      },
+      {
+        "end_time": 41800,
+        "start_time": 41600,
+        "text": "的"
+      },
+      {
+        "end_time": 41880,
+        "start_time": 41800,
+        "text": "孕"
+      },
+      {
+        "end_time": 41960,
+        "start_time": 41920,
+        "text": "妇"
+      },
+      {
+        "end_time": 42120,
+        "start_time": 42040,
+        "text": "安"
+      },
+      {
+        "end_time": 42280,
+        "start_time": 42120,
+        "text": "全"
+      },
+      {
+        "end_time": 42440,
+        "start_time": 42280,
+        "text": "裤"
+      },
+      {
+        "end_time": 42920,
+        "start_time": 42720,
+        "text": "便"
+      },
+      {
+        "end_time": 43040,
+        "start_time": 42920,
+        "text": "宜"
+      },
+      {
+        "end_time": 43280,
+        "start_time": 43080,
+        "text": "又"
+      },
+      {
+        "end_time": 43440,
+        "start_time": 43280,
+        "text": "好"
+      },
+      {
+        "end_time": 43600,
+        "start_time": 43440,
+        "text": "穿"
+      }
+    ]
+  },
+  {
+    "additions": {
+      "fixed_prefix_result": "",
+      "speaker_id": "0"
+    },
+    "definite": true,
+    "end_time": 47760,
+    "start_time": 43720,
+    "text": "就它这一条，就相当于内裤、安全裤、打底裤全给咱搞定了。",
+    "words": [
+      {
+        "end_time": 43880,
+        "start_time": 43720,
+        "text": "就"
+      },
+      {
+        "end_time": 44040,
+        "start_time": 43880,
+        "text": "它"
+      },
+      {
+        "end_time": 44160,
+        "start_time": 44040,
+        "text": "这"
+      },
+      {
+        "end_time": 44320,
+        "start_time": 44160,
+        "text": "一"
+      },
+      {
+        "end_time": 44440,
+        "start_time": 44320,
+        "text": "条"
+      },
+      {
+        "end_time": 44680,
+        "start_time": 44480,
+        "text": "就"
+      },
+      {
+        "end_time": 44800,
+        "start_time": 44680,
+        "text": "相"
+      },
+      {
+        "end_time": 44920,
+        "start_time": 44800,
+        "text": "当"
+      },
+      {
+        "end_time": 45000,
+        "start_time": 44920,
+        "text": "于"
+      },
+      {
+        "end_time": 45400,
+        "start_time": 45200,
+        "text": "内"
+      },
+      {
+        "end_time": 45560,
+        "start_time": 45400,
+        "text": "裤"
+      },
+      {
+        "end_time": 45800,
+        "start_time": 45680,
+        "text": "安"
+      },
+      {
+        "end_time": 45960,
+        "start_time": 45800,
+        "text": "全"
+      },
+      {
+        "end_time": 46120,
+        "start_time": 45960,
+        "text": "裤"
+      },
+      {
+        "end_time": 46320,
+        "start_time": 46160,
+        "text": "打"
+      },
+      {
+        "end_time": 46440,
+        "start_time": 46320,
+        "text": "底"
+      },
+      {
+        "end_time": 46640,
+        "start_time": 46480,
+        "text": "裤"
+      },
+      {
+        "end_time": 46960,
+        "start_time": 46800,
+        "text": "全"
+      },
+      {
+        "end_time": 47120,
+        "start_time": 46960,
+        "text": "给"
+      },
+      {
+        "end_time": 47280,
+        "start_time": 47120,
+        "text": "咱"
+      },
+      {
+        "end_time": 47480,
+        "start_time": 47320,
+        "text": "搞"
+      },
+      {
+        "end_time": 47600,
+        "start_time": 47480,
+        "text": "定"
+      },
+      {
+        "end_time": 47760,
+        "start_time": 47600,
+        "text": "了"
+      }
+    ]
+  },
+  {
+    "additions": {
+      "fixed_prefix_result": "",
+      "speaker_id": "0"
+    },
+    "definite": true,
+    "end_time": 52040,
+    "start_time": 47880,
+    "text": "就咱们产检做个项目啥的哈，往上一撩就可以了，多省事呀！",
+    "words": [
+      {
+        "end_time": 48040,
+        "start_time": 47880,
+        "text": "就"
+      },
+      {
+        "end_time": 48160,
+        "start_time": 48040,
+        "text": "咱"
+      },
+      {
+        "end_time": 48240,
+        "start_time": 48160,
+        "text": "们"
+      },
+      {
+        "end_time": 48400,
+        "start_time": 48360,
+        "text": "产"
+      },
+      {
+        "end_time": 48600,
+        "start_time": 48520,
+        "text": "检"
+      },
+      {
+        "end_time": 48800,
+        "start_time": 48680,
+        "text": "做"
+      },
+      {
+        "end_time": 48920,
+        "start_time": 48800,
+        "text": "个"
+      },
+      {
+        "end_time": 49040,
+        "start_time": 48920,
+        "text": "项"
+      },
+      {
+        "end_time": 49120,
+        "start_time": 49040,
+        "text": "目"
+      },
+      {
+        "end_time": 49240,
+        "start_time": 49120,
+        "text": "啥"
+      },
+      {
+        "end_time": 49360,
+        "start_time": 49240,
+        "text": "的"
+      },
+      {
+        "end_time": 49520,
+        "start_time": 49360,
+        "text": "哈"
+      },
+      {
+        "end_time": 49840,
+        "start_time": 49680,
+        "text": "往"
+      },
+      {
+        "end_time": 50200,
+        "start_time": 50040,
+        "text": "上"
+      },
+      {
+        "end_time": 50320,
+        "start_time": 50200,
+        "text": "一"
+      },
+      {
+        "end_time": 50480,
+        "start_time": 50400,
+        "text": "撩"
+      },
+      {
+        "end_time": 50680,
+        "start_time": 50560,
+        "text": "就"
+      },
+      {
+        "end_time": 50760,
+        "start_time": 50680,
+        "text": "可"
+      },
+      {
+        "end_time": 50840,
+        "start_time": 50760,
+        "text": "以"
+      },
+      {
+        "end_time": 51000,
+        "start_time": 50840,
+        "text": "了"
+      },
+      {
+        "end_time": 51440,
+        "start_time": 51200,
+        "text": "多"
+      },
+      {
+        "end_time": 51600,
+        "start_time": 51440,
+        "text": "省"
+      },
+      {
+        "end_time": 51840,
+        "start_time": 51640,
+        "text": "事"
+      },
+      {
+        "end_time": 52040,
+        "start_time": 51880,
+        "text": "呀"
+      }
+    ]
+  },
+  {
+    "additions": {
+      "fixed_prefix_result": "",
+      "speaker_id": "0"
+    },
+    "definite": true,
+    "end_time": 55400,
+    "start_time": 52240,
+    "text": "即便你露出来都不怕尴尬，你看，跟个小打底裤一样。",
+    "words": [
+      {
+        "end_time": 52400,
+        "start_time": 52240,
+        "text": "即"
+      },
+      {
+        "end_time": 52480,
+        "start_time": 52400,
+        "text": "便"
+      },
+      {
+        "end_time": 52640,
+        "start_time": 52520,
+        "text": "你"
+      },
+      {
+        "end_time": 52800,
+        "start_time": 52640,
+        "text": "露"
+      },
+      {
+        "end_time": 52920,
+        "start_time": 52800,
+        "text": "出"
+      },
+      {
+        "end_time": 53040,
+        "start_time": 52920,
+        "text": "来"
+      },
+      {
+        "end_time": 53280,
+        "start_time": 53120,
+        "text": "都"
+      },
+      {
+        "end_time": 53400,
+        "start_time": 53280,
+        "text": "不"
+      },
+      {
+        "end_time": 53560,
+        "start_time": 53400,
+        "text": "怕"
+      },
+      {
+        "end_time": 53720,
+        "start_time": 53560,
+        "text": "尴"
+      },
+      {
+        "end_time": 53840,
+        "start_time": 53720,
+        "text": "尬"
+      },
+      {
+        "end_time": 54000,
+        "start_time": 53880,
+        "text": "你"
+      },
+      {
+        "end_time": 54160,
+        "start_time": 54000,
+        "text": "看"
+      },
+      {
+        "end_time": 54400,
+        "start_time": 54240,
+        "text": "跟"
+      },
+      {
+        "end_time": 54520,
+        "start_time": 54400,
+        "text": "个"
+      },
+      {
+        "end_time": 54680,
+        "start_time": 54520,
+        "text": "小"
+      },
+      {
+        "end_time": 54840,
+        "start_time": 54680,
+        "text": "打"
+      },
+      {
+        "end_time": 54920,
+        "start_time": 54840,
+        "text": "底"
+      },
+      {
+        "end_time": 55120,
+        "start_time": 54920,
+        "text": "裤"
+      },
+      {
+        "end_time": 55240,
+        "start_time": 55120,
+        "text": "一"
+      },
+      {
+        "end_time": 55400,
+        "start_time": 55240,
+        "text": "样"
+      }
+    ]
+  },
+  {
+    "additions": {
+      "fixed_prefix_result": "",
+      "speaker_id": "0"
+    },
+    "definite": true,
+    "end_time": 71760,
+    "start_time": 55560,
+    "text": "然后它整体呢，都是给咱们做的这种一体无痕的剪裁，弹力是非常大的，而且腰腹下边都是给咱们做的这种3D 立体带有托腹的设计，它就刚好能够承托并包裹住咱们整个大肚子，不会像有的打底裤正好卡在我们这个肚子最大的位置就很勒。",
+    "words": [
+      {
+        "end_time": 55720,
+        "start_time": 55560,
+        "text": "然"
+      },
+      {
+        "end_time": 55800,
+        "start_time": 55720,
+        "text": "后"
+      },
+      {
+        "end_time": 55920,
+        "start_time": 55800,
+        "text": "它"
+      },
+      {
+        "end_time": 56200,
+        "start_time": 56000,
+        "text": "整"
+      },
+      {
+        "end_time": 56280,
+        "start_time": 56200,
+        "text": "体"
+      },
+      {
+        "end_time": 56440,
+        "start_time": 56280,
+        "text": "呢"
+      },
+      {
+        "end_time": 56560,
+        "start_time": 56440,
+        "text": "都"
+      },
+      {
+        "end_time": 56640,
+        "start_time": 56560,
+        "text": "是"
+      },
+      {
+        "end_time": 56760,
+        "start_time": 56640,
+        "text": "给"
+      },
+      {
+        "end_time": 56880,
+        "start_time": 56760,
+        "text": "咱"
+      },
+      {
+        "end_time": 56920,
+        "start_time": 56880,
+        "text": "们"
+      },
+      {
+        "end_time": 57040,
+        "start_time": 56920,
+        "text": "做"
+      },
+      {
+        "end_time": 57080,
+        "start_time": 57040,
+        "text": "的"
+      },
+      {
+        "end_time": 57240,
+        "start_time": 57120,
+        "text": "这"
+      },
+      {
+        "end_time": 57360,
+        "start_time": 57240,
+        "text": "种"
+      },
+      {
+        "end_time": 57640,
+        "start_time": 57400,
+        "text": "一"
+      },
+      {
+        "end_time": 57800,
+        "start_time": 57640,
+        "text": "体"
+      },
+      {
+        "end_time": 57960,
+        "start_time": 57800,
+        "text": "无"
+      },
+      {
+        "end_time": 58120,
+        "start_time": 58000,
+        "text": "痕"
+      },
+      {
+        "end_time": 58240,
+        "start_time": 58120,
+        "text": "的"
+      },
+      {
+        "end_time": 58440,
+        "start_time": 58280,
+        "text": "剪"
+      },
+      {
+        "end_time": 58560,
+        "start_time": 58440,
+        "text": "裁"
+      },
+      {
+        "end_time": 58960,
+        "start_time": 58760,
+        "text": "弹"
+      },
+      {
+        "end_time": 59080,
+        "start_time": 58960,
+        "text": "力"
+      },
+      {
+        "end_time": 59360,
+        "start_time": 59080,
+        "text": "是"
+      },
+      {
+        "end_time": 59640,
+        "start_time": 59360,
+        "text": "非"
+      },
+      {
+        "end_time": 59760,
+        "start_time": 59640,
+        "text": "常"
+      },
+      {
+        "end_time": 59960,
+        "start_time": 59760,
+        "text": "大"
+      },
+      {
+        "end_time": 60200,
+        "start_time": 59960,
+        "text": "的"
+      },
+      {
+        "end_time": 60520,
+        "start_time": 60400,
+        "text": "而"
+      },
+      {
+        "end_time": 60640,
+        "start_time": 60520,
+        "text": "且"
+      },
+      {
+        "end_time": 60840,
+        "start_time": 60640,
+        "text": "腰"
+      },
+      {
+        "end_time": 60960,
+        "start_time": 60840,
+        "text": "腹"
+      },
+      {
+        "end_time": 61160,
+        "start_time": 61000,
+        "text": "下"
+      },
+      {
+        "end_time": 61320,
+        "start_time": 61160,
+        "text": "边"
+      },
+      {
+        "end_time": 61400,
+        "start_time": 61320,
+        "text": "都"
+      },
+      {
+        "end_time": 61480,
+        "start_time": 61400,
+        "text": "是"
+      },
+      {
+        "end_time": 61640,
+        "start_time": 61480,
+        "text": "给"
+      },
+      {
+        "end_time": 61720,
+        "start_time": 61640,
+        "text": "咱"
+      },
+      {
+        "end_time": 61800,
+        "start_time": 61720,
+        "text": "们"
+      },
+      {
+        "end_time": 61920,
+        "start_time": 61800,
+        "text": "做"
+      },
+      {
+        "end_time": 61960,
+        "start_time": 61920,
+        "text": "的"
+      },
+      {
+        "end_time": 62080,
+        "start_time": 62000,
+        "text": "这"
+      },
+      {
+        "end_time": 62200,
+        "start_time": 62080,
+        "text": "种"
+      },
+      {
+        "end_time": 62480,
+        "start_time": 62200,
+        "text": "3D"
+      },
+      {
+        "end_time": -1,
+        "start_time": -1,
+        "text": " "
+      },
+      {
+        "end_time": 62680,
+        "start_time": 62520,
+        "text": "立"
+      },
+      {
+        "end_time": 62800,
+        "start_time": 62680,
+        "text": "体"
+      },
+      {
+        "end_time": 62960,
+        "start_time": 62800,
+        "text": "带"
+      },
+      {
+        "end_time": 63080,
+        "start_time": 62960,
+        "text": "有"
+      },
+      {
+        "end_time": 63240,
+        "start_time": 63200,
+        "text": "托"
+      },
+      {
+        "end_time": 63440,
+        "start_time": 63400,
+        "text": "腹"
+      },
+      {
+        "end_time": 63680,
+        "start_time": 63520,
+        "text": "的"
+      },
+      {
+        "end_time": 63800,
+        "start_time": 63680,
+        "text": "设"
+      },
+      {
+        "end_time": 63920,
+        "start_time": 63800,
+        "text": "计"
+      },
+      {
+        "end_time": 64200,
+        "start_time": 64120,
+        "text": "它"
+      },
+      {
+        "end_time": 64360,
+        "start_time": 64200,
+        "text": "就"
+      },
+      {
+        "end_time": 64520,
+        "start_time": 64360,
+        "text": "刚"
+      },
+      {
+        "end_time": 64640,
+        "start_time": 64520,
+        "text": "好"
+      },
+      {
+        "end_time": 64800,
+        "start_time": 64640,
+        "text": "能"
+      },
+      {
+        "end_time": 64920,
+        "start_time": 64800,
+        "text": "够"
+      },
+      {
+        "end_time": 65440,
+        "start_time": 65240,
+        "text": "承"
+      },
+      {
+        "end_time": 65720,
+        "start_time": 65520,
+        "text": "托"
+      },
+      {
+        "end_time": 66200,
+        "start_time": 65960,
+        "text": "并"
+      },
+      {
+        "end_time": 66400,
+        "start_time": 66200,
+        "text": "包"
+      },
+      {
+        "end_time": 66520,
+        "start_time": 66400,
+        "text": "裹"
+      },
+      {
+        "end_time": 66720,
+        "start_time": 66520,
+        "text": "住"
+      },
+      {
+        "end_time": 66880,
+        "start_time": 66720,
+        "text": "咱"
+      },
+      {
+        "end_time": 67000,
+        "start_time": 66880,
+        "text": "们"
+      },
+      {
+        "end_time": 67240,
+        "start_time": 67040,
+        "text": "整"
+      },
+      {
+        "end_time": 67400,
+        "start_time": 67240,
+        "text": "个"
+      },
+      {
+        "end_time": 67600,
+        "start_time": 67400,
+        "text": "大"
+      },
+      {
+        "end_time": 67760,
+        "start_time": 67600,
+        "text": "肚"
+      },
+      {
+        "end_time": 67880,
+        "start_time": 67760,
+        "text": "子"
+      },
+      {
+        "end_time": 68360,
+        "start_time": 68200,
+        "text": "不"
+      },
+      {
+        "end_time": 68480,
+        "start_time": 68360,
+        "text": "会"
+      },
+      {
+        "end_time": 68600,
+        "start_time": 68480,
+        "text": "像"
+      },
+      {
+        "end_time": 68760,
+        "start_time": 68640,
+        "text": "有"
+      },
+      {
+        "end_time": 68880,
+        "start_time": 68760,
+        "text": "的"
+      },
+      {
+        "end_time": 69000,
+        "start_time": 68880,
+        "text": "打"
+      },
+      {
+        "end_time": 69120,
+        "start_time": 69000,
+        "text": "底"
+      },
+      {
+        "end_time": 69280,
+        "start_time": 69120,
+        "text": "裤"
+      },
+      {
+        "end_time": 69520,
+        "start_time": 69400,
+        "text": "正"
+      },
+      {
+        "end_time": 69680,
+        "start_time": 69520,
+        "text": "好"
+      },
+      {
+        "end_time": 69840,
+        "start_time": 69680,
+        "text": "卡"
+      },
+      {
+        "end_time": 70000,
+        "start_time": 69840,
+        "text": "在"
+      },
+      {
+        "end_time": 70080,
+        "start_time": 70000,
+        "text": "我"
+      },
+      {
+        "end_time": 70120,
+        "start_time": 70080,
+        "text": "们"
+      },
+      {
+        "end_time": 70200,
+        "start_time": 70120,
+        "text": "这"
+      },
+      {
+        "end_time": 70320,
+        "start_time": 70200,
+        "text": "个"
+      },
+      {
+        "end_time": 70400,
+        "start_time": 70320,
+        "text": "肚"
+      },
+      {
+        "end_time": 70520,
+        "start_time": 70400,
+        "text": "子"
+      },
+      {
+        "end_time": 70720,
+        "start_time": 70560,
+        "text": "最"
+      },
+      {
+        "end_time": 70840,
+        "start_time": 70720,
+        "text": "大"
+      },
+      {
+        "end_time": 71000,
+        "start_time": 70840,
+        "text": "的"
+      },
+      {
+        "end_time": 71080,
+        "start_time": 71000,
+        "text": "位"
+      },
+      {
+        "end_time": 71200,
+        "start_time": 71080,
+        "text": "置"
+      },
+      {
+        "end_time": 71400,
+        "start_time": 71240,
+        "text": "就"
+      },
+      {
+        "end_time": 71600,
+        "start_time": 71400,
+        "text": "很"
+      },
+      {
+        "end_time": 71760,
+        "start_time": 71640,
+        "text": "勒"
+      }
+    ]
+  },
+  {
+    "additions": {
+      "fixed_prefix_result": "",
+      "speaker_id": "0"
+    },
+    "definite": true,
+    "end_time": 74880,
+    "start_time": 72040,
+    "text": "但是你看它这块啊，就像袋鼠妈妈的育儿兜一样。",
+    "words": [
+      {
+        "end_time": 72200,
+        "start_time": 72040,
+        "text": "但"
+      },
+      {
+        "end_time": 72280,
+        "start_time": 72200,
+        "text": "是"
+      },
+      {
+        "end_time": 72360,
+        "start_time": 72280,
+        "text": "你"
+      },
+      {
+        "end_time": 72520,
+        "start_time": 72360,
+        "text": "看"
+      },
+      {
+        "end_time": 72640,
+        "start_time": 72560,
+        "text": "它"
+      },
+      {
+        "end_time": 72800,
+        "start_time": 72640,
+        "text": "这"
+      },
+      {
+        "end_time": 72960,
+        "start_time": 72800,
+        "text": "块"
+      },
+      {
+        "end_time": 73120,
+        "start_time": 72960,
+        "text": "啊"
+      },
+      {
+        "end_time": 73280,
+        "start_time": 73120,
+        "text": "就"
+      },
+      {
+        "end_time": 73400,
+        "start_time": 73280,
+        "text": "像"
+      },
+      {
+        "end_time": 73560,
+        "start_time": 73480,
+        "text": "袋"
+      },
+      {
+        "end_time": 73720,
+        "start_time": 73640,
+        "text": "鼠"
+      },
+      {
+        "end_time": 73840,
+        "start_time": 73760,
+        "text": "妈"
+      },
+      {
+        "end_time": 73960,
+        "start_time": 73880,
+        "text": "妈"
+      },
+      {
+        "end_time": 74160,
+        "start_time": 73960,
+        "text": "的"
+      },
+      {
+        "end_time": 74320,
+        "start_time": 74240,
+        "text": "育"
+      },
+      {
+        "end_time": 74480,
+        "start_time": 74400,
+        "text": "儿"
+      },
+      {
+        "end_time": 74600,
+        "start_time": 74560,
+        "text": "兜"
+      },
+      {
+        "end_time": 74760,
+        "start_time": 74680,
+        "text": "一"
+      },
+      {
+        "end_time": 74880,
+        "start_time": 74760,
+        "text": "样"
+      }
+    ]
+  },
+  {
+    "additions": {
+      "fixed_prefix_result": "",
+      "speaker_id": "0"
+    },
+    "definite": true,
+    "end_time": 83160,
+    "start_time": 75120,
+    "text": "不仅是宝宝在里边更有安全感，还可以很好的缓解咱们到了孕中晚期之后，你走路肚子发紧发硬啊，产生那种下坠的感觉。",
+    "words": [
+      {
+        "end_time": 75240,
+        "start_time": 75120,
+        "text": "不"
+      },
+      {
+        "end_time": 75360,
+        "start_time": 75240,
+        "text": "仅"
+      },
+      {
+        "end_time": 75560,
+        "start_time": 75360,
+        "text": "是"
+      },
+      {
+        "end_time": 75720,
+        "start_time": 75560,
+        "text": "宝"
+      },
+      {
+        "end_time": 75840,
+        "start_time": 75760,
+        "text": "宝"
+      },
+      {
+        "end_time": 76000,
+        "start_time": 75840,
+        "text": "在"
+      },
+      {
+        "end_time": 76160,
+        "start_time": 76000,
+        "text": "里"
+      },
+      {
+        "end_time": 76280,
+        "start_time": 76160,
+        "text": "边"
+      },
+      {
+        "end_time": 76480,
+        "start_time": 76320,
+        "text": "更"
+      },
+      {
+        "end_time": 76640,
+        "start_time": 76480,
+        "text": "有"
+      },
+      {
+        "end_time": 76720,
+        "start_time": 76640,
+        "text": "安"
+      },
+      {
+        "end_time": 76840,
+        "start_time": 76720,
+        "text": "全"
+      },
+      {
+        "end_time": 77040,
+        "start_time": 76840,
+        "text": "感"
+      },
+      {
+        "end_time": 77400,
+        "start_time": 77240,
+        "text": "还"
+      },
+      {
+        "end_time": 77520,
+        "start_time": 77400,
+        "text": "可"
+      },
+      {
+        "end_time": 77600,
+        "start_time": 77520,
+        "text": "以"
+      },
+      {
+        "end_time": 77720,
+        "start_time": 77600,
+        "text": "很"
+      },
+      {
+        "end_time": 77880,
+        "start_time": 77720,
+        "text": "好"
+      },
+      {
+        "end_time": 77960,
+        "start_time": 77880,
+        "text": "的"
+      },
+      {
+        "end_time": 78160,
+        "start_time": 78000,
+        "text": "缓"
+      },
+      {
+        "end_time": 78320,
+        "start_time": 78160,
+        "text": "解"
+      },
+      {
+        "end_time": 78480,
+        "start_time": 78320,
+        "text": "咱"
+      },
+      {
+        "end_time": 78560,
+        "start_time": 78480,
+        "text": "们"
+      },
+      {
+        "end_time": 78680,
+        "start_time": 78560,
+        "text": "到"
+      },
+      {
+        "end_time": 78800,
+        "start_time": 78680,
+        "text": "了"
+      },
+      {
+        "end_time": 78920,
+        "start_time": 78800,
+        "text": "孕"
+      },
+      {
+        "end_time": 79080,
+        "start_time": 78960,
+        "text": "中"
+      },
+      {
+        "end_time": 79240,
+        "start_time": 79120,
+        "text": "晚"
+      },
+      {
+        "end_time": 79360,
+        "start_time": 79240,
+        "text": "期"
+      },
+      {
+        "end_time": 79480,
+        "start_time": 79360,
+        "text": "之"
+      },
+      {
+        "end_time": 79640,
+        "start_time": 79480,
+        "text": "后"
+      },
+      {
+        "end_time": 79960,
+        "start_time": 79760,
+        "text": "你"
+      },
+      {
+        "end_time": 80120,
+        "start_time": 79960,
+        "text": "走"
+      },
+      {
+        "end_time": 80280,
+        "start_time": 80120,
+        "text": "路"
+      },
+      {
+        "end_time": 80400,
+        "start_time": 80280,
+        "text": "肚"
+      },
+      {
+        "end_time": 80520,
+        "start_time": 80400,
+        "text": "子"
+      },
+      {
+        "end_time": 80720,
+        "start_time": 80520,
+        "text": "发"
+      },
+      {
+        "end_time": 80960,
+        "start_time": 80760,
+        "text": "紧"
+      },
+      {
+        "end_time": 81120,
+        "start_time": 80960,
+        "text": "发"
+      },
+      {
+        "end_time": 81280,
+        "start_time": 81160,
+        "text": "硬"
+      },
+      {
+        "end_time": 81440,
+        "start_time": 81320,
+        "text": "啊"
+      },
+      {
+        "end_time": 81720,
+        "start_time": 81520,
+        "text": "产"
+      },
+      {
+        "end_time": 81840,
+        "start_time": 81720,
+        "text": "生"
+      },
+      {
+        "end_time": 81960,
+        "start_time": 81840,
+        "text": "那"
+      },
+      {
+        "end_time": 82120,
+        "start_time": 81960,
+        "text": "种"
+      },
+      {
+        "end_time": 82520,
+        "start_time": 82240,
+        "text": "下"
+      },
+      {
+        "end_time": 82680,
+        "start_time": 82560,
+        "text": "坠"
+      },
+      {
+        "end_time": 82880,
+        "start_time": 82720,
+        "text": "的"
+      },
+      {
+        "end_time": 83000,
+        "start_time": 82880,
+        "text": "感"
+      },
+      {
+        "end_time": 83160,
+        "start_time": 83000,
+        "text": "觉"
+      }
+    ]
+  },
+  {
+    "additions": {
+      "fixed_prefix_result": "",
+      "speaker_id": "0"
+    },
+    "definite": true,
+    "end_time": 86800,
+    "start_time": 83280,
+    "text": "就现在穿了它之后，我出门你连托腹带都不用背了。",
+    "words": [
+      {
+        "end_time": 83440,
+        "start_time": 83280,
+        "text": "就"
+      },
+      {
+        "end_time": 83600,
+        "start_time": 83480,
+        "text": "现"
+      },
+      {
+        "end_time": 83720,
+        "start_time": 83600,
+        "text": "在"
+      },
+      {
+        "end_time": 83840,
+        "start_time": 83720,
+        "text": "穿"
+      },
+      {
+        "end_time": 83960,
+        "start_time": 83840,
+        "text": "了"
+      },
+      {
+        "end_time": 84120,
+        "start_time": 84000,
+        "text": "它"
+      },
+      {
+        "end_time": 84240,
+        "start_time": 84120,
+        "text": "之"
+      },
+      {
+        "end_time": 84360,
+        "start_time": 84240,
+        "text": "后"
+      },
+      {
+        "end_time": 84720,
+        "start_time": 84480,
+        "text": "我"
+      },
+      {
+        "end_time": 84880,
+        "start_time": 84720,
+        "text": "出"
+      },
+      {
+        "end_time": 85040,
+        "start_time": 84880,
+        "text": "门"
+      },
+      {
+        "end_time": 85160,
+        "start_time": 85120,
+        "text": "你"
+      },
+      {
+        "end_time": 85360,
+        "start_time": 85200,
+        "text": "连"
+      },
+      {
+        "end_time": 85520,
+        "start_time": 85440,
+        "text": "托"
+      },
+      {
+        "end_time": 85640,
+        "start_time": 85560,
+        "text": "腹"
+      },
+      {
+        "end_time": 85840,
+        "start_time": 85720,
+        "text": "带"
+      },
+      {
+        "end_time": 86160,
+        "start_time": 86000,
+        "text": "都"
+      },
+      {
+        "end_time": 86280,
+        "start_time": 86160,
+        "text": "不"
+      },
+      {
+        "end_time": 86400,
+        "start_time": 86280,
+        "text": "用"
+      },
+      {
+        "end_time": 86640,
+        "start_time": 86440,
+        "text": "背"
+      },
+      {
+        "end_time": 86800,
+        "start_time": 86640,
+        "text": "了"
+      }
+    ]
+  },
+  {
+    "additions": {
+      "fixed_prefix_result": "",
+      "speaker_id": "0"
+    },
+    "definite": true,
+    "end_time": 105040,
+    "start_time": 86840,
+    "text": "我很喜欢的就是它这个底裆不仅是比我们之前买的打底裤做的更长更宽一些，它这里边还给咱添加了桑蚕丝，上面满满的都是透气微口，吸湿透气性啊就做的特别的好，穿着就感觉下面开了个小风扇一样，一天下来啊，都是干干爽爽的，就很适合咱们孕期分泌物多的姐妹。",
+    "words": [
+      {
+        "end_time": 87000,
+        "start_time": 86840,
+        "text": "我"
+      },
+      {
+        "end_time": 87160,
+        "start_time": 87000,
+        "text": "很"
+      },
+      {
+        "end_time": 87280,
+        "start_time": 87160,
+        "text": "喜"
+      },
+      {
+        "end_time": 87360,
+        "start_time": 87280,
+        "text": "欢"
+      },
+      {
+        "end_time": 87480,
+        "start_time": 87360,
+        "text": "的"
+      },
+      {
+        "end_time": 87600,
+        "start_time": 87480,
+        "text": "就"
+      },
+      {
+        "end_time": 87760,
+        "start_time": 87600,
+        "text": "是"
+      },
+      {
+        "end_time": 88120,
+        "start_time": 88000,
+        "text": "它"
+      },
+      {
+        "end_time": 88240,
+        "start_time": 88120,
+        "text": "这"
+      },
+      {
+        "end_time": 88360,
+        "start_time": 88240,
+        "text": "个"
+      },
+      {
+        "end_time": 88560,
+        "start_time": 88360,
+        "text": "底"
+      },
+      {
+        "end_time": 88720,
+        "start_time": 88640,
+        "text": "裆"
+      },
+      {
+        "end_time": 88960,
+        "start_time": 88840,
+        "text": "不"
+      },
+      {
+        "end_time": 89080,
+        "start_time": 88960,
+        "text": "仅"
+      },
+      {
+        "end_time": 89240,
+        "start_time": 89080,
+        "text": "是"
+      },
+      {
+        "end_time": 89360,
+        "start_time": 89240,
+        "text": "比"
+      },
+      {
+        "end_time": 89480,
+        "start_time": 89360,
+        "text": "我"
+      },
+      {
+        "end_time": 89600,
+        "start_time": 89480,
+        "text": "们"
+      },
+      {
+        "end_time": 89720,
+        "start_time": 89600,
+        "text": "之"
+      },
+      {
+        "end_time": 89840,
+        "start_time": 89720,
+        "text": "前"
+      },
+      {
+        "end_time": 90000,
+        "start_time": 89840,
+        "text": "买"
+      },
+      {
+        "end_time": 90120,
+        "start_time": 90000,
+        "text": "的"
+      },
+      {
+        "end_time": 90280,
+        "start_time": 90120,
+        "text": "打"
+      },
+      {
+        "end_time": 90400,
+        "start_time": 90280,
+        "text": "底"
+      },
+      {
+        "end_time": 90600,
+        "start_time": 90400,
+        "text": "裤"
+      },
+      {
+        "end_time": 90840,
+        "start_time": 90640,
+        "text": "做"
+      },
+      {
+        "end_time": 90920,
+        "start_time": 90840,
+        "text": "的"
+      },
+      {
+        "end_time": 91160,
+        "start_time": 91000,
+        "text": "更"
+      },
+      {
+        "end_time": 91400,
+        "start_time": 91160,
+        "text": "长"
+      },
+      {
+        "end_time": 91640,
+        "start_time": 91440,
+        "text": "更"
+      },
+      {
+        "end_time": 91840,
+        "start_time": 91640,
+        "text": "宽"
+      },
+      {
+        "end_time": 92040,
+        "start_time": 91840,
+        "text": "一"
+      },
+      {
+        "end_time": 92200,
+        "start_time": 92040,
+        "text": "些"
+      },
+      {
+        "end_time": 92600,
+        "start_time": 92520,
+        "text": "它"
+      },
+      {
+        "end_time": 92800,
+        "start_time": 92640,
+        "text": "这"
+      },
+      {
+        "end_time": 92920,
+        "start_time": 92800,
+        "text": "里"
+      },
+      {
+        "end_time": 93040,
+        "start_time": 92920,
+        "text": "边"
+      },
+      {
+        "end_time": 93200,
+        "start_time": 93040,
+        "text": "还"
+      },
+      {
+        "end_time": 93320,
+        "start_time": 93200,
+        "text": "给"
+      },
+      {
+        "end_time": 93480,
+        "start_time": 93320,
+        "text": "咱"
+      },
+      {
+        "end_time": 93640,
+        "start_time": 93520,
+        "text": "添"
+      },
+      {
+        "end_time": 93760,
+        "start_time": 93640,
+        "text": "加"
+      },
+      {
+        "end_time": 93880,
+        "start_time": 93760,
+        "text": "了"
+      },
+      {
+        "end_time": 94000,
+        "start_time": 93960,
+        "text": "桑"
+      },
+      {
+        "end_time": 94240,
+        "start_time": 94120,
+        "text": "蚕"
+      },
+      {
+        "end_time": 94400,
+        "start_time": 94280,
+        "text": "丝"
+      },
+      {
+        "end_time": 94840,
+        "start_time": 94680,
+        "text": "上"
+      },
+      {
+        "end_time": 95000,
+        "start_time": 94840,
+        "text": "面"
+      },
+      {
+        "end_time": 95320,
+        "start_time": 95080,
+        "text": "满"
+      },
+      {
+        "end_time": 95600,
+        "start_time": 95440,
+        "text": "满"
+      },
+      {
+        "end_time": 95760,
+        "start_time": 95600,
+        "text": "的"
+      },
+      {
+        "end_time": 95880,
+        "start_time": 95760,
+        "text": "都"
+      },
+      {
+        "end_time": 96040,
+        "start_time": 95880,
+        "text": "是"
+      },
+      {
+        "end_time": 96200,
+        "start_time": 96040,
+        "text": "透"
+      },
+      {
+        "end_time": 96280,
+        "start_time": 96200,
+        "text": "气"
+      },
+      {
+        "end_time": 96440,
+        "start_time": 96360,
+        "text": "微"
+      },
+      {
+        "end_time": 96680,
+        "start_time": 96520,
+        "text": "口"
+      },
+      {
+        "end_time": 97000,
+        "start_time": 96840,
+        "text": "吸"
+      },
+      {
+        "end_time": 97120,
+        "start_time": 97080,
+        "text": "湿"
+      },
+      {
+        "end_time": 97320,
+        "start_time": 97160,
+        "text": "透"
+      },
+      {
+        "end_time": 97400,
+        "start_time": 97320,
+        "text": "气"
+      },
+      {
+        "end_time": 97520,
+        "start_time": 97400,
+        "text": "性"
+      },
+      {
+        "end_time": 97680,
+        "start_time": 97560,
+        "text": "啊"
+      },
+      {
+        "end_time": 97880,
+        "start_time": 97720,
+        "text": "就"
+      },
+      {
+        "end_time": 98000,
+        "start_time": 97880,
+        "text": "做"
+      },
+      {
+        "end_time": 98040,
+        "start_time": 98000,
+        "text": "的"
+      },
+      {
+        "end_time": 98280,
+        "start_time": 98120,
+        "text": "特"
+      },
+      {
+        "end_time": 98400,
+        "start_time": 98280,
+        "text": "别"
+      },
+      {
+        "end_time": 98520,
+        "start_time": 98400,
+        "text": "的"
+      },
+      {
+        "end_time": 98760,
+        "start_time": 98520,
+        "text": "好"
+      },
+      {
+        "end_time": 99040,
+        "start_time": 98880,
+        "text": "穿"
+      },
+      {
+        "end_time": 99160,
+        "start_time": 99040,
+        "text": "着"
+      },
+      {
+        "end_time": 99280,
+        "start_time": 99160,
+        "text": "就"
+      },
+      {
+        "end_time": 99360,
+        "start_time": 99280,
+        "text": "感"
+      },
+      {
+        "end_time": 99440,
+        "start_time": 99360,
+        "text": "觉"
+      },
+      {
+        "end_time": 99560,
+        "start_time": 99440,
+        "text": "下"
+      },
+      {
+        "end_time": 99640,
+        "start_time": 99560,
+        "text": "面"
+      },
+      {
+        "end_time": 99760,
+        "start_time": 99640,
+        "text": "开"
+      },
+      {
+        "end_time": 99800,
+        "start_time": 99760,
+        "text": "了"
+      },
+      {
+        "end_time": 99960,
+        "start_time": 99800,
+        "text": "个"
+      },
+      {
+        "end_time": 100160,
+        "start_time": 100040,
+        "text": "小"
+      },
+      {
+        "end_time": 100280,
+        "start_time": 100160,
+        "text": "风"
+      },
+      {
+        "end_time": 100360,
+        "start_time": 100280,
+        "text": "扇"
+      },
+      {
+        "end_time": 100600,
+        "start_time": 100480,
+        "text": "一"
+      },
+      {
+        "end_time": 100680,
+        "start_time": 100600,
+        "text": "样"
+      },
+      {
+        "end_time": 100960,
+        "start_time": 100800,
+        "text": "一"
+      },
+      {
+        "end_time": 101080,
+        "start_time": 100960,
+        "text": "天"
+      },
+      {
+        "end_time": 101240,
+        "start_time": 101120,
+        "text": "下"
+      },
+      {
+        "end_time": 101360,
+        "start_time": 101240,
+        "text": "来"
+      },
+      {
+        "end_time": 101520,
+        "start_time": 101360,
+        "text": "啊"
+      },
+      {
+        "end_time": 101640,
+        "start_time": 101520,
+        "text": "都"
+      },
+      {
+        "end_time": 101800,
+        "start_time": 101640,
+        "text": "是"
+      },
+      {
+        "end_time": 101880,
+        "start_time": 101800,
+        "text": "干"
+      },
+      {
+        "end_time": 102080,
+        "start_time": 101960,
+        "text": "干"
+      },
+      {
+        "end_time": 102240,
+        "start_time": 102080,
+        "text": "爽"
+      },
+      {
+        "end_time": 102400,
+        "start_time": 102320,
+        "text": "爽"
+      },
+      {
+        "end_time": 102640,
+        "start_time": 102400,
+        "text": "的"
+      },
+      {
+        "end_time": 103000,
+        "start_time": 102800,
+        "text": "就"
+      },
+      {
+        "end_time": 103200,
+        "start_time": 103000,
+        "text": "很"
+      },
+      {
+        "end_time": 103320,
+        "start_time": 103200,
+        "text": "适"
+      },
+      {
+        "end_time": 103400,
+        "start_time": 103320,
+        "text": "合"
+      },
+      {
+        "end_time": 103520,
+        "start_time": 103400,
+        "text": "咱"
+      },
+      {
+        "end_time": 103640,
+        "start_time": 103520,
+        "text": "们"
+      },
+      {
+        "end_time": 103800,
+        "start_time": 103640,
+        "text": "孕"
+      },
+      {
+        "end_time": 104000,
+        "start_time": 103800,
+        "text": "期"
+      },
+      {
+        "end_time": 104200,
+        "start_time": 104120,
+        "text": "分"
+      },
+      {
+        "end_time": 104320,
+        "start_time": 104200,
+        "text": "泌"
+      },
+      {
+        "end_time": 104440,
+        "start_time": 104400,
+        "text": "物"
+      },
+      {
+        "end_time": 104640,
+        "start_time": 104520,
+        "text": "多"
+      },
+      {
+        "end_time": 104800,
+        "start_time": 104640,
+        "text": "的"
+      },
+      {
+        "end_time": 104920,
+        "start_time": 104800,
+        "text": "姐"
+      },
+      {
+        "end_time": 105040,
+        "start_time": 104920,
+        "text": "妹"
+      }
+    ]
+  },
+  {
+    "additions": {
+      "fixed_prefix_result": "",
+      "speaker_id": "0"
+    },
+    "definite": true,
+    "end_time": 110520,
+    "start_time": 105240,
+    "text": "包括它这个腰边，还有腿边，都是给咱们做的这种宽边无痕的，弹力非常的大。",
+    "words": [
+      {
+        "end_time": 105400,
+        "start_time": 105240,
+        "text": "包"
+      },
+      {
+        "end_time": 105520,
+        "start_time": 105400,
+        "text": "括"
+      },
+      {
+        "end_time": 105640,
+        "start_time": 105560,
+        "text": "它"
+      },
+      {
+        "end_time": 105760,
+        "start_time": 105640,
+        "text": "这"
+      },
+      {
+        "end_time": 105920,
+        "start_time": 105760,
+        "text": "个"
+      },
+      {
+        "end_time": 106120,
+        "start_time": 105920,
+        "text": "腰"
+      },
+      {
+        "end_time": 106320,
+        "start_time": 106120,
+        "text": "边"
+      },
+      {
+        "end_time": 106560,
+        "start_time": 106440,
+        "text": "还"
+      },
+      {
+        "end_time": 106680,
+        "start_time": 106560,
+        "text": "有"
+      },
+      {
+        "end_time": 106880,
+        "start_time": 106680,
+        "text": "腿"
+      },
+      {
+        "end_time": 107080,
+        "start_time": 106880,
+        "text": "边"
+      },
+      {
+        "end_time": 107320,
+        "start_time": 107160,
+        "text": "都"
+      },
+      {
+        "end_time": 107440,
+        "start_time": 107320,
+        "text": "是"
+      },
+      {
+        "end_time": 107560,
+        "start_time": 107440,
+        "text": "给"
+      },
+      {
+        "end_time": 107680,
+        "start_time": 107560,
+        "text": "咱"
+      },
+      {
+        "end_time": 107760,
+        "start_time": 107680,
+        "text": "们"
+      },
+      {
+        "end_time": 107880,
+        "start_time": 107760,
+        "text": "做"
+      },
+      {
+        "end_time": 107960,
+        "start_time": 107880,
+        "text": "的"
+      },
+      {
+        "end_time": 108040,
+        "start_time": 107960,
+        "text": "这"
+      },
+      {
+        "end_time": 108200,
+        "start_time": 108040,
+        "text": "种"
+      },
+      {
+        "end_time": 108440,
+        "start_time": 108200,
+        "text": "宽"
+      },
+      {
+        "end_time": 108600,
+        "start_time": 108440,
+        "text": "边"
+      },
+      {
+        "end_time": 108840,
+        "start_time": 108640,
+        "text": "无"
+      },
+      {
+        "end_time": 108960,
+        "start_time": 108880,
+        "text": "痕"
+      },
+      {
+        "end_time": 109200,
+        "start_time": 108960,
+        "text": "的"
+      },
+      {
+        "end_time": 109560,
+        "start_time": 109360,
+        "text": "弹"
+      },
+      {
+        "end_time": 109800,
+        "start_time": 109560,
+        "text": "力"
+      },
+      {
+        "end_time": 110120,
+        "start_time": 109880,
+        "text": "非"
+      },
+      {
+        "end_time": 110240,
+        "start_time": 110120,
+        "text": "常"
+      },
+      {
+        "end_time": 110320,
+        "start_time": 110240,
+        "text": "的"
+      },
+      {
+        "end_time": 110520,
+        "start_time": 110320,
+        "text": "大"
+      }
+    ]
+  },
+  {
+    "additions": {
+      "fixed_prefix_result": "",
+      "speaker_id": "0"
+    },
+    "definite": true,
+    "end_time": 116000,
+    "start_time": 110560,
+    "text": "你像我现在孕晚期，这大腿就有点浮肿，而且肉肉也很多，穿着也不勒不卷边。",
+    "words": [
+      {
+        "end_time": 110720,
+        "start_time": 110560,
+        "text": "你"
+      },
+      {
+        "end_time": 110800,
+        "start_time": 110720,
+        "text": "像"
+      },
+      {
+        "end_time": 110920,
+        "start_time": 110800,
+        "text": "我"
+      },
+      {
+        "end_time": 111000,
+        "start_time": 110920,
+        "text": "现"
+      },
+      {
+        "end_time": 111120,
+        "start_time": 111000,
+        "text": "在"
+      },
+      {
+        "end_time": 111280,
+        "start_time": 111160,
+        "text": "孕"
+      },
+      {
+        "end_time": 111480,
+        "start_time": 111280,
+        "text": "晚"
+      },
+      {
+        "end_time": 111720,
+        "start_time": 111480,
+        "text": "期"
+      },
+      {
+        "end_time": 112000,
+        "start_time": 111800,
+        "text": "这"
+      },
+      {
+        "end_time": 112160,
+        "start_time": 112000,
+        "text": "大"
+      },
+      {
+        "end_time": 112280,
+        "start_time": 112160,
+        "text": "腿"
+      },
+      {
+        "end_time": 112440,
+        "start_time": 112280,
+        "text": "就"
+      },
+      {
+        "end_time": 112520,
+        "start_time": 112440,
+        "text": "有"
+      },
+      {
+        "end_time": 112600,
+        "start_time": 112520,
+        "text": "点"
+      },
+      {
+        "end_time": 112720,
+        "start_time": 112680,
+        "text": "浮"
+      },
+      {
+        "end_time": 112840,
+        "start_time": 112800,
+        "text": "肿"
+      },
+      {
+        "end_time": 113000,
+        "start_time": 112920,
+        "text": "而"
+      },
+      {
+        "end_time": 113120,
+        "start_time": 113000,
+        "text": "且"
+      },
+      {
+        "end_time": 113280,
+        "start_time": 113160,
+        "text": "肉"
+      },
+      {
+        "end_time": 113400,
+        "start_time": 113320,
+        "text": "肉"
+      },
+      {
+        "end_time": 113560,
+        "start_time": 113400,
+        "text": "也"
+      },
+      {
+        "end_time": 113680,
+        "start_time": 113560,
+        "text": "很"
+      },
+      {
+        "end_time": 113840,
+        "start_time": 113680,
+        "text": "多"
+      },
+      {
+        "end_time": 114280,
+        "start_time": 114080,
+        "text": "穿"
+      },
+      {
+        "end_time": 114480,
+        "start_time": 114280,
+        "text": "着"
+      },
+      {
+        "end_time": 114800,
+        "start_time": 114640,
+        "text": "也"
+      },
+      {
+        "end_time": 115000,
+        "start_time": 114800,
+        "text": "不"
+      },
+      {
+        "end_time": 115200,
+        "start_time": 115000,
+        "text": "勒"
+      },
+      {
+        "end_time": 115560,
+        "start_time": 115320,
+        "text": "不"
+      },
+      {
+        "end_time": 115800,
+        "start_time": 115600,
+        "text": "卷"
+      },
+      {
+        "end_time": 116000,
+        "start_time": 115840,
+        "text": "边"
+      }
+    ]
+  },
+  {
+    "additions": {
+      "fixed_prefix_result": "",
+      "speaker_id": "0"
+    },
+    "definite": true,
+    "end_time": 123720,
+    "start_time": 116240,
+    "text": "而且它屁屁后面都是根据咱们孕妈的身形，是做的加大加宽的立体全包臀，它就能够很好的包裹并提拉我们的臀部。",
+    "words": [
+      {
+        "end_time": 116400,
+        "start_time": 116240,
+        "text": "而"
+      },
+      {
+        "end_time": 116480,
+        "start_time": 116400,
+        "text": "且"
+      },
+      {
+        "end_time": 116600,
+        "start_time": 116560,
+        "text": "它"
+      },
+      {
+        "end_time": 116800,
+        "start_time": 116680,
+        "text": "屁"
+      },
+      {
+        "end_time": 116920,
+        "start_time": 116840,
+        "text": "屁"
+      },
+      {
+        "end_time": 117080,
+        "start_time": 116960,
+        "text": "后"
+      },
+      {
+        "end_time": 117240,
+        "start_time": 117080,
+        "text": "面"
+      },
+      {
+        "end_time": 117400,
+        "start_time": 117240,
+        "text": "都"
+      },
+      {
+        "end_time": 117480,
+        "start_time": 117400,
+        "text": "是"
+      },
+      {
+        "end_time": 117600,
+        "start_time": 117520,
+        "text": "根"
+      },
+      {
+        "end_time": 117720,
+        "start_time": 117600,
+        "text": "据"
+      },
+      {
+        "end_time": 117840,
+        "start_time": 117720,
+        "text": "咱"
+      },
+      {
+        "end_time": 117920,
+        "start_time": 117840,
+        "text": "们"
+      },
+      {
+        "end_time": 118040,
+        "start_time": 117920,
+        "text": "孕"
+      },
+      {
+        "end_time": 118160,
+        "start_time": 118040,
+        "text": "妈"
+      },
+      {
+        "end_time": 118280,
+        "start_time": 118160,
+        "text": "的"
+      },
+      {
+        "end_time": 118440,
+        "start_time": 118280,
+        "text": "身"
+      },
+      {
+        "end_time": 118560,
+        "start_time": 118440,
+        "text": "形"
+      },
+      {
+        "end_time": 118800,
+        "start_time": 118600,
+        "text": "是"
+      },
+      {
+        "end_time": 118920,
+        "start_time": 118800,
+        "text": "做"
+      },
+      {
+        "end_time": 119000,
+        "start_time": 118920,
+        "text": "的"
+      },
+      {
+        "end_time": 119200,
+        "start_time": 119040,
+        "text": "加"
+      },
+      {
+        "end_time": 119360,
+        "start_time": 119200,
+        "text": "大"
+      },
+      {
+        "end_time": 119520,
+        "start_time": 119360,
+        "text": "加"
+      },
+      {
+        "end_time": 119640,
+        "start_time": 119520,
+        "text": "宽"
+      },
+      {
+        "end_time": 119840,
+        "start_time": 119640,
+        "text": "的"
+      },
+      {
+        "end_time": 120000,
+        "start_time": 119840,
+        "text": "立"
+      },
+      {
+        "end_time": 120160,
+        "start_time": 120000,
+        "text": "体"
+      },
+      {
+        "end_time": 120440,
+        "start_time": 120280,
+        "text": "全"
+      },
+      {
+        "end_time": 120600,
+        "start_time": 120440,
+        "text": "包"
+      },
+      {
+        "end_time": 120800,
+        "start_time": 120640,
+        "text": "臀"
+      },
+      {
+        "end_time": 121160,
+        "start_time": 121080,
+        "text": "它"
+      },
+      {
+        "end_time": 121360,
+        "start_time": 121200,
+        "text": "就"
+      },
+      {
+        "end_time": 121480,
+        "start_time": 121360,
+        "text": "能"
+      },
+      {
+        "end_time": 121600,
+        "start_time": 121480,
+        "text": "够"
+      },
+      {
+        "end_time": 121680,
+        "start_time": 121600,
+        "text": "很"
+      },
+      {
+        "end_time": 121840,
+        "start_time": 121680,
+        "text": "好"
+      },
+      {
+        "end_time": 121920,
+        "start_time": 121840,
+        "text": "的"
+      },
+      {
+        "end_time": 122200,
+        "start_time": 122000,
+        "text": "包"
+      },
+      {
+        "end_time": 122360,
+        "start_time": 122200,
+        "text": "裹"
+      },
+      {
+        "end_time": 122720,
+        "start_time": 122480,
+        "text": "并"
+      },
+      {
+        "end_time": 122960,
+        "start_time": 122760,
+        "text": "提"
+      },
+      {
+        "end_time": 123120,
+        "start_time": 122960,
+        "text": "拉"
+      },
+      {
+        "end_time": 123240,
+        "start_time": 123200,
+        "text": "我"
+      },
+      {
+        "end_time": 123280,
+        "start_time": 123240,
+        "text": "们"
+      },
+      {
+        "end_time": 123440,
+        "start_time": 123280,
+        "text": "的"
+      },
+      {
+        "end_time": 123560,
+        "start_time": 123440,
+        "text": "臀"
+      },
+      {
+        "end_time": 123720,
+        "start_time": 123560,
+        "text": "部"
+      }
+    ]
+  },
+  {
+    "additions": {
+      "fixed_prefix_result": "",
+      "speaker_id": "0"
+    },
+    "definite": true,
+    "end_time": 127000,
+    "start_time": 124080,
+    "text": "像咱们穿个紧身裙裙啥的哈，它也完全没有尴尬印子。",
+    "words": [
+      {
+        "end_time": 124120,
+        "start_time": 124080,
+        "text": "像"
+      },
+      {
+        "end_time": 124320,
+        "start_time": 124200,
+        "text": "咱"
+      },
+      {
+        "end_time": 124400,
+        "start_time": 124320,
+        "text": "们"
+      },
+      {
+        "end_time": 124480,
+        "start_time": 124400,
+        "text": "穿"
+      },
+      {
+        "end_time": 124640,
+        "start_time": 124480,
+        "text": "个"
+      },
+      {
+        "end_time": 124760,
+        "start_time": 124640,
+        "text": "紧"
+      },
+      {
+        "end_time": 124800,
+        "start_time": 124760,
+        "text": "身"
+      },
+      {
+        "end_time": 124960,
+        "start_time": 124800,
+        "text": "裙"
+      },
+      {
+        "end_time": 125080,
+        "start_time": 125040,
+        "text": "裙"
+      },
+      {
+        "end_time": 125360,
+        "start_time": 125240,
+        "text": "啥"
+      },
+      {
+        "end_time": 125480,
+        "start_time": 125360,
+        "text": "的"
+      },
+      {
+        "end_time": 125600,
+        "start_time": 125480,
+        "text": "哈"
+      },
+      {
+        "end_time": 125800,
+        "start_time": 125720,
+        "text": "它"
+      },
+      {
+        "end_time": 126000,
+        "start_time": 125840,
+        "text": "也"
+      },
+      {
+        "end_time": 126120,
+        "start_time": 126000,
+        "text": "完"
+      },
+      {
+        "end_time": 126200,
+        "start_time": 126120,
+        "text": "全"
+      },
+      {
+        "end_time": 126320,
+        "start_time": 126200,
+        "text": "没"
+      },
+      {
+        "end_time": 126400,
+        "start_time": 126320,
+        "text": "有"
+      },
+      {
+        "end_time": 126560,
+        "start_time": 126400,
+        "text": "尴"
+      },
+      {
+        "end_time": 126680,
+        "start_time": 126560,
+        "text": "尬"
+      },
+      {
+        "end_time": 126840,
+        "start_time": 126720,
+        "text": "印"
+      },
+      {
+        "end_time": 127000,
+        "start_time": 126840,
+        "text": "子"
+      }
+    ]
+  },
+  {
+    "additions": {
+      "fixed_prefix_result": "",
+      "speaker_id": "0"
+    },
+    "definite": true,
+    "end_time": 136640,
+    "start_time": 127160,
+    "text": "这天气可越来越热了哈，跟我一样孕期爱穿裙子的姐妹，你像这种不用穿内裤的孕妇安全裤啊，真的一定要给自己多安排两条，到时候换洗着穿。",
+    "words": [
+      {
+        "end_time": 127360,
+        "start_time": 127160,
+        "text": "这"
+      },
+      {
+        "end_time": 127520,
+        "start_time": 127360,
+        "text": "天"
+      },
+      {
+        "end_time": 127640,
+        "start_time": 127520,
+        "text": "气"
+      },
+      {
+        "end_time": 127920,
+        "start_time": 127680,
+        "text": "可"
+      },
+      {
+        "end_time": 128000,
+        "start_time": 127920,
+        "text": "越"
+      },
+      {
+        "end_time": 128120,
+        "start_time": 128000,
+        "text": "来"
+      },
+      {
+        "end_time": 128240,
+        "start_time": 128120,
+        "text": "越"
+      },
+      {
+        "end_time": 128400,
+        "start_time": 128240,
+        "text": "热"
+      },
+      {
+        "end_time": 128560,
+        "start_time": 128400,
+        "text": "了"
+      },
+      {
+        "end_time": 128680,
+        "start_time": 128560,
+        "text": "哈"
+      },
+      {
+        "end_time": 129000,
+        "start_time": 128840,
+        "text": "跟"
+      },
+      {
+        "end_time": 129120,
+        "start_time": 129000,
+        "text": "我"
+      },
+      {
+        "end_time": 129240,
+        "start_time": 129120,
+        "text": "一"
+      },
+      {
+        "end_time": 129360,
+        "start_time": 129240,
+        "text": "样"
+      },
+      {
+        "end_time": 129680,
+        "start_time": 129480,
+        "text": "孕"
+      },
+      {
+        "end_time": 129920,
+        "start_time": 129680,
+        "text": "期"
+      },
+      {
+        "end_time": 130120,
+        "start_time": 129920,
+        "text": "爱"
+      },
+      {
+        "end_time": 130320,
+        "start_time": 130120,
+        "text": "穿"
+      },
+      {
+        "end_time": 130480,
+        "start_time": 130320,
+        "text": "裙"
+      },
+      {
+        "end_time": 130600,
+        "start_time": 130480,
+        "text": "子"
+      },
+      {
+        "end_time": 130680,
+        "start_time": 130600,
+        "text": "的"
+      },
+      {
+        "end_time": 130840,
+        "start_time": 130680,
+        "text": "姐"
+      },
+      {
+        "end_time": 130960,
+        "start_time": 130840,
+        "text": "妹"
+      },
+      {
+        "end_time": 131320,
+        "start_time": 131160,
+        "text": "你"
+      },
+      {
+        "end_time": 131480,
+        "start_time": 131320,
+        "text": "像"
+      },
+      {
+        "end_time": 131640,
+        "start_time": 131480,
+        "text": "这"
+      },
+      {
+        "end_time": 131880,
+        "start_time": 131680,
+        "text": "种"
+      },
+      {
+        "end_time": 132040,
+        "start_time": 131880,
+        "text": "不"
+      },
+      {
+        "end_time": 132160,
+        "start_time": 132040,
+        "text": "用"
+      },
+      {
+        "end_time": 132320,
+        "start_time": 132160,
+        "text": "穿"
+      },
+      {
+        "end_time": 132480,
+        "start_time": 132360,
+        "text": "内"
+      },
+      {
+        "end_time": 132600,
+        "start_time": 132480,
+        "text": "裤"
+      },
+      {
+        "end_time": 132760,
+        "start_time": 132600,
+        "text": "的"
+      },
+      {
+        "end_time": 132840,
+        "start_time": 132800,
+        "text": "孕"
+      },
+      {
+        "end_time": 132920,
+        "start_time": 132840,
+        "text": "妇"
+      },
+      {
+        "end_time": 133080,
+        "start_time": 133040,
+        "text": "安"
+      },
+      {
+        "end_time": 133200,
+        "start_time": 133080,
+        "text": "全"
+      },
+      {
+        "end_time": 133320,
+        "start_time": 133200,
+        "text": "裤"
+      },
+      {
+        "end_time": 133480,
+        "start_time": 133360,
+        "text": "啊"
+      },
+      {
+        "end_time": 133640,
+        "start_time": 133520,
+        "text": "真"
+      },
+      {
+        "end_time": 133800,
+        "start_time": 133640,
+        "text": "的"
+      },
+      {
+        "end_time": 133960,
+        "start_time": 133840,
+        "text": "一"
+      },
+      {
+        "end_time": 134040,
+        "start_time": 133960,
+        "text": "定"
+      },
+      {
+        "end_time": 134160,
+        "start_time": 134040,
+        "text": "要"
+      },
+      {
+        "end_time": 134320,
+        "start_time": 134160,
+        "text": "给"
+      },
+      {
+        "end_time": 134440,
+        "start_time": 134320,
+        "text": "自"
+      },
+      {
+        "end_time": 134560,
+        "start_time": 134440,
+        "text": "己"
+      },
+      {
+        "end_time": 134800,
+        "start_time": 134640,
+        "text": "多"
+      },
+      {
+        "end_time": 134960,
+        "start_time": 134800,
+        "text": "安"
+      },
+      {
+        "end_time": 135080,
+        "start_time": 134960,
+        "text": "排"
+      },
+      {
+        "end_time": 135240,
+        "start_time": 135080,
+        "text": "两"
+      },
+      {
+        "end_time": 135440,
+        "start_time": 135240,
+        "text": "条"
+      },
+      {
+        "end_time": 135720,
+        "start_time": 135520,
+        "text": "到"
+      },
+      {
+        "end_time": 135800,
+        "start_time": 135720,
+        "text": "时"
+      },
+      {
+        "end_time": 135920,
+        "start_time": 135800,
+        "text": "候"
+      },
+      {
+        "end_time": 136120,
+        "start_time": 135920,
+        "text": "换"
+      },
+      {
+        "end_time": 136280,
+        "start_time": 136120,
+        "text": "洗"
+      },
+      {
+        "end_time": 136440,
+        "start_time": 136280,
+        "text": "着"
+      },
+      {
+        "end_time": 136640,
+        "start_time": 136440,
+        "text": "穿"
+      }
+    ]
+  }
+]

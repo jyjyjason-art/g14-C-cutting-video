@@ -1,0 +1,1 @@
+打印 pyJianYingDraft 包路径、entry points 与模块列表，便于排查依赖安装情况。

@@ -1,0 +1,1 @@
+调用 DeepSeek(reasoner) 按豆包 ASR JSON 自动划分结构段，生成 <stem>_segments.json 与 <stem>_segments.txt。

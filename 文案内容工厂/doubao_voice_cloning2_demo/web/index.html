@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>豆包声音复刻工作台</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Doubao Voice Cloning 2.0</p>
+          <h1>声音复刻工作台</h1>
+          <p class="hero-text">
+            直接输入文案生成音频，或者从 <code>in/</code> 目录挑选现成文案生成。
+          </p>
+        </div>
+        <div class="hero-badge">本地工具</div>
+      </section>
+
+      <section class="grid">
+        <section class="card input-card">
+          <h2>直接生成</h2>
+          <label class="field">
+            <span>输出文件名</span>
+            <input id="filename" placeholder="例如：今日口播_01.wav" />
+          </label>
+          <label class="field">
+            <span>文案内容</span>
+            <textarea id="text" placeholder="在这里粘贴文案"></textarea>
+          </label>
+          <button id="generateBtn" class="primary">生成音频</button>
+          <p id="status" class="status"></p>
+        </section>
+
+        <section class="card">
+          <h2>从 in 目录生成</h2>
+          <div id="inputFiles" class="file-list empty">正在读取 in 目录...</div>
+        </section>
+      </section>
+
+      <section class="card">
+        <div class="section-head">
+          <h2>输出音频</h2>
+          <button id="refreshBtn" class="ghost">刷新列表</button>
+        </div>
+        <div id="outputFiles" class="audio-list empty">还没有输出文件</div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+  </html>

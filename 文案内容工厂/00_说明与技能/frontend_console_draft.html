@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>文案内容工厂 · 分步控制台 V1</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --panel: #151b23;
+      --panel-soft: #1b2430;
+      --panel-strong: #202a36;
+      --line: #2d3847;
+      --line-soft: #24303d;
+      --text: #eff3f8;
+      --muted: #8d9aac;
+      --accent: #ff9152;
+      --accent-soft: rgba(255, 145, 82, 0.14);
+      --blue: #68a4ff;
+      --green: #46c37b;
+      --yellow: #ffbe55;
+      --red: #ff6d6d;
+      --shadow: 0 22px 50px rgba(0, 0, 0, 0.28);
+      --radius: 18px;
+      --radius-sm: 14px;
+      --grid: rgba(126, 150, 180, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      min-height: 100%;
+      font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(255, 145, 82, 0.08), transparent 24%),
+        radial-gradient(circle at top right, rgba(104, 164, 255, 0.08), transparent 20%),
+        linear-gradient(180deg, #0b0f14 0%, var(--bg) 100%);
+      color: var(--text);
+    }
+
+    body {
+      overflow: hidden;
+    }
+
+    .app {
+      display: grid;
+      grid-template-columns: 280px 1fr 360px;
+      height: 100vh;
+    }
+
+    .sidebar,
+    .inspector {
+      background: rgba(15, 20, 28, 0.94);
+      border-right: 1px solid var(--line-soft);
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .inspector {
+      border-right: 0;
+      border-left: 1px solid var(--line-soft);
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 18px 22px;
+      border-bottom: 1px solid var(--line-soft);
+      background: rgba(15, 20, 28, 0.88);
+      backdrop-filter: blur(10px);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, #ff9152 0%, #ffb05a 100%);
+      color: #1c120b;
+      font-weight: 800;
+      box-shadow: var(--shadow);
+    }
+
+    .brand h1,
+    .panel-title,
+    .group-title,
+    .node-title,
+    .drawer-title,
+    .toolbar-title,
+    .metric strong,
+    .detail-card h4,
+    .mini-card h4,
+    .log-item strong {
+      margin: 0;
+    }
+
+    .brand h1 {
+      font-size: 17px;
+      line-height: 1.3;
+    }
+
+    .brand p,
+    .toolbar-sub,
+    .group-sub,
+    .metric span,
+    .detail-card p,
+    .mini-card p,
+    .log-item p,
+    .node-meta,
+    .chip,
+    .field p,
+    .field small,
+    .panel-note,
+    .queue-item p,
+    .queue-foot span {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .toolbar-actions,
+    .row,
+    .node-actions,
+    .chip-row,
+    .queue-foot,
+    .audio-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn,
+    .pill,
+    .node-badge {
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .btn {
+      border: 1px solid var(--line);
+      background: #1b2330;
+      color: var(--text);
+      padding: 10px 14px;
+      cursor: pointer;
+    }
+
+    .btn.primary {
+      background: linear-gradient(135deg, #ff9152 0%, #ff7a45 100%);
+      border-color: transparent;
+      color: #1a0f08;
+    }
+
+    .btn.ghost {
+      background: transparent;
+    }
+
+    .sidebar-scroll,
+    .inspector-scroll {
+      padding: 18px;
+      overflow: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .drawer,
+    .detail-card,
+    .mini-card,
+    .queue-item {
+      background: linear-gradient(180deg, rgba(24, 31, 42, 0.98) 0%, rgba(18, 23, 31, 0.98) 100%);
+      border: 1px solid var(--line-soft);
+      border-radius: var(--radius);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.02);
+    }
+
+    .drawer {
+      padding: 16px;
+    }
+
+    .drawer-title {
+      font-size: 14px;
+      margin-bottom: 4px;
+    }
+
+    .group {
+      margin-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .group-title {
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #b8c2d0;
+    }
+
+    .group-sub {
+      font-size: 12px;
+      line-height: 1.5;
+    }
+
+    .node-lib {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .node-lib-item {
+      padding: 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--line);
+      background: linear-gradient(180deg, #18212d 0%, #141b24 100%);
+    }
+
+    .node-lib-item strong {
+      display: block;
+      font-size: 13px;
+      margin-bottom: 6px;
+    }
+
+    .node-lib-item span {
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.55;
+      display: block;
+    }
+
+    .node-lib-item.active {
+      border-color: rgba(255, 145, 82, 0.5);
+      box-shadow: inset 0 0 0 1px rgba(255, 145, 82, 0.18);
+      background: linear-gradient(180deg, rgba(255, 145, 82, 0.12) 0%, rgba(24, 31, 42, 1) 100%);
+    }
+
+    .workspace {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      background:
+        linear-gradient(var(--grid) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid) 1px, transparent 1px),
+        linear-gradient(180deg, rgba(16, 21, 28, 0.95) 0%, rgba(11, 15, 20, 0.96) 100%);
+      background-size: 28px 28px, 28px 28px, 100% 100%;
+    }
+
+    .canvas {
+      padding: 22px;
+      overflow: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .metric {
+      padding: 16px;
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      background: rgba(21, 27, 35, 0.88);
+      backdrop-filter: blur(8px);
+      box-shadow: var(--shadow);
+    }
+
+    .metric strong {
+      display: block;
+      margin-top: 10px;
+      font-size: 24px;
+    }
+
+    .metric span {
+      font-size: 12px;
+      line-height: 1.45;
+    }
+
+    .flow-shell {
+      position: relative;
+      min-height: 720px;
+      border-radius: 26px;
+      border: 1px solid rgba(65, 80, 99, 0.8);
+      background: linear-gradient(180deg, rgba(12, 17, 24, 0.95) 0%, rgba(12, 17, 24, 0.84) 100%);
+      box-shadow: var(--shadow);
+      padding: 26px;
+    }
+
+    .flow-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+
+    .flow-title h2 {
+      margin: 0;
+      font-size: 20px;
+    }
+
+    .flow-note {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.6;
+      max-width: 720px;
+    }
+
+    .flow-area {
+      position: relative;
+      min-height: 620px;
+    }
+
+    .lane {
+      position: absolute;
+      left: 24px;
+      right: 24px;
+      height: 1px;
+      background: linear-gradient(90deg, rgba(104, 164, 255, 0.14) 0%, rgba(104, 164, 255, 0.36) 40%, rgba(255, 145, 82, 0.22) 100%);
+    }
+
+    .lane.top {
+      top: 180px;
+    }
+
+    .lane.bottom {
+      top: 420px;
+    }
+
+    .node {
+      position: absolute;
+      width: 220px;
+      padding: 16px;
+      border-radius: 20px;
+      border: 1px solid var(--line);
+      background: linear-gradient(180deg, rgba(30, 39, 51, 0.96) 0%, rgba(20, 26, 34, 0.98) 100%);
+      box-shadow: var(--shadow);
+    }
+
+    .node.active {
+      border-color: rgba(255, 145, 82, 0.55);
+      box-shadow:
+        0 18px 44px rgba(0, 0, 0, 0.34),
+        0 0 0 1px rgba(255, 145, 82, 0.18);
+    }
+
+    .node.done {
+      border-color: rgba(70, 195, 123, 0.38);
+      background: linear-gradient(180deg, rgba(19, 49, 35, 0.72) 0%, rgba(18, 28, 28, 0.95) 100%);
+    }
+
+    .node.warn {
+      border-color: rgba(255, 190, 85, 0.38);
+    }
+
+    .node-badge {
+      display: inline-flex;
+      padding: 6px 10px;
+      margin-bottom: 12px;
+    }
+
+    .node-badge.good {
+      background: rgba(70, 195, 123, 0.16);
+      color: #7be39f;
+    }
+
+    .node-badge.warn {
+      background: rgba(255, 190, 85, 0.16);
+      color: #ffd58b;
+    }
+
+    .node-badge.hot {
+      background: rgba(255, 145, 82, 0.16);
+      color: #ffb688;
+    }
+
+    .node-title {
+      font-size: 15px;
+      margin-bottom: 8px;
+    }
+
+    .node-meta {
+      font-size: 12px;
+      line-height: 1.65;
+      margin-bottom: 12px;
+    }
+
+    .node-actions {
+      justify-content: space-between;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(104, 164, 255, 0.1);
+      border: 1px solid rgba(104, 164, 255, 0.18);
+      font-size: 12px;
+      color: #aecaef;
+    }
+
+    .chip.orange {
+      background: rgba(255, 145, 82, 0.1);
+      border-color: rgba(255, 145, 82, 0.2);
+      color: #ffc099;
+    }
+
+    .chip.green {
+      background: rgba(70, 195, 123, 0.1);
+      border-color: rgba(70, 195, 123, 0.18);
+      color: #93ecb3;
+    }
+
+    .chip.red {
+      background: rgba(255, 109, 109, 0.1);
+      border-color: rgba(255, 109, 109, 0.18);
+      color: #ffaaaa;
+    }
+
+    .connector {
+      position: absolute;
+      border-top: 2px solid rgba(104, 164, 255, 0.4);
+      height: 0;
+    }
+
+    .connector::after {
+      content: "";
+      position: absolute;
+      right: -8px;
+      top: -5px;
+      border-left: 8px solid rgba(104, 164, 255, 0.5);
+      border-top: 5px solid transparent;
+      border-bottom: 5px solid transparent;
+    }
+
+    .connector.orange {
+      border-top-color: rgba(255, 145, 82, 0.42);
+    }
+
+    .connector.orange::after {
+      border-left-color: rgba(255, 145, 82, 0.52);
+    }
+
+    .connector.v {
+      width: 0;
+      border-top: 0;
+      border-left: 2px solid rgba(104, 164, 255, 0.38);
+    }
+
+    .connector.v::after {
+      display: none;
+    }
+
+    .bottom-panels {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 16px;
+    }
+
+    .mini-card,
+    .detail-card {
+      padding: 16px;
+    }
+
+    .mini-card h4,
+    .detail-card h4 {
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .mini-card p,
+    .detail-card p {
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    .panel-title {
+      font-size: 15px;
+    }
+
+    .panel-note {
+      font-size: 12px;
+      line-height: 1.55;
+      margin-top: 4px;
+    }
+
+    .fields {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .field {
+      padding: 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--line);
+      background: rgba(22, 29, 39, 0.95);
+    }
+
+    .field strong {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 13px;
+    }
+
+    .field p,
+    .field small {
+      font-size: 12px;
+      line-height: 1.65;
+      display: block;
+    }
+
+    .textarea {
+      min-height: 132px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--line);
+      background: #111720;
+      padding: 14px;
+      font-size: 13px;
+      line-height: 1.8;
+      color: var(--text);
+      white-space: pre-wrap;
+    }
+
+    .queue {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .queue-item {
+      padding: 14px;
+    }
+
+    .queue-item.active {
+      border-color: rgba(255, 145, 82, 0.42);
+      background: linear-gradient(180deg, rgba(255, 145, 82, 0.12) 0%, rgba(18, 23, 31, 0.98) 100%);
+    }
+
+    .queue-item h4 {
+      margin: 0 0 6px;
+      font-size: 14px;
+    }
+
+    .queue-item p {
+      font-size: 12px;
+      line-height: 1.6;
+      margin-bottom: 10px;
+    }
+
+    .progress {
+      width: 100%;
+      height: 8px;
+      border-radius: 999px;
+      background: #0f151c;
+      overflow: hidden;
+      border: 1px solid var(--line);
+    }
+
+    .progress span {
+      display: block;
+      height: 100%;
+      border-radius: inherit;
+      background: linear-gradient(90deg, #ff9152 0%, #68a4ff 100%);
+    }
+
+    .log-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .log-item {
+      padding: 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--line);
+      background: #111720;
+    }
+
+    .log-item strong {
+      display: block;
+      font-size: 13px;
+      margin-bottom: 6px;
+    }
+
+    .log-item p {
+      font-size: 12px;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 1480px) {
+      .app {
+        grid-template-columns: 250px 1fr 320px;
+      }
+
+      .metrics,
+      .bottom-panels {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 1220px) {
+      body {
+        overflow: auto;
+      }
+
+      .app {
+        grid-template-columns: 1fr;
+        height: auto;
+      }
+
+      .sidebar,
+      .inspector {
+        border: 0;
+      }
+
+      .flow-shell {
+        min-height: 980px;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .topbar,
+      .sidebar-scroll,
+      .inspector-scroll,
+      .canvas {
+        padding: 14px;
+      }
+
+      .metrics,
+      .bottom-panels {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="topbar">
+        <div class="brand">
+          <div class="logo">工</div>
+          <div>
+            <h1>文案内容工厂</h1>
+            <p class="toolbar-sub">节点式分步控制台草稿</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="sidebar-scroll">
+        <section class="drawer">
+          <h3 class="drawer-title">节点库</h3>
+          <p class="panel-note">更像 n8n 的用法：左边选节点 中间串流程 右边看配置。</p>
+
+          <div class="group">
+            <div>
+              <div class="group-title">文案节点</div>
+              <div class="group-sub">严格控制先钩子 后正文 后TTS</div>
+            </div>
+            <div class="node-lib">
+              <div class="node-lib-item active">
+                <strong>Hook 节点</strong>
+                <span>绑定原钩子编号 改写但不自由发挥</span>
+              </div>
+              <div class="node-lib-item">
+                <strong>Structure 节点</strong>
+                <span>按 A/B 模板强制拆分结构槽位</span>
+              </div>
+              <div class="node-lib-item">
+                <strong>Draft 节点</strong>
+                <span>合并成约两百字符原文版</span>
+              </div>
+              <div class="node-lib-item">
+                <strong>TTS Rewrite 节点</strong>
+                <span>安安音色提速词 开头必带 中段适量</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="group">
+            <div>
+              <div class="group-title">执行节点</div>
+              <div class="group-sub">只在前一步确认后才能向后流转</div>
+            </div>
+            <div class="node-lib">
+              <div class="node-lib-item">
+                <strong>Doubao TTS 节点</strong>
+                <span>生成原始 wav 并保留 usage</span>
+              </div>
+              <div class="node-lib-item">
+                <strong>Pause Cleanup 节点</strong>
+                <span>入库到 11 后产出 shrinked 成品</span>
+              </div>
+              <div class="node-lib-item">
+                <strong>Archive 节点</strong>
+                <span>只认 11/out/商品名/*_shrinked.wav</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="drawer">
+          <h3 class="drawer-title">商品队列</h3>
+          <div class="queue">
+            <div class="queue-item active">
+              <h4>雅特茂带胸垫孕妇哺乳背心</h4>
+              <p>当前链路：文案确认完成 正在看 TTS 与气口归档状态</p>
+              <div class="progress"><span style="width: 92%;"></span></div>
+              <div class="queue-foot" style="margin-top:10px;">
+                <span>6 条</span>
+                <span>状态：已出 shrinked</span>
+              </div>
+            </div>
+            <div class="queue-item">
+              <h4>孕妇奶芙裤</h4>
+              <p>当前链路：因钩子来源不对 已回退到 Hook 节点重做</p>
+              <div class="progress"><span style="width: 34%;"></span></div>
+              <div class="queue-foot" style="margin-top:10px;">
+                <span>10 条</span>
+                <span>状态：待重写</span>
+              </div>
+            </div>
+            <div class="queue-item">
+              <h4>孕妇冰丝安全裤</h4>
+              <p>当前链路：文案 音频 归档都已结束</p>
+              <div class="progress"><span style="width: 100%;"></span></div>
+              <div class="queue-foot" style="margin-top:10px;">
+                <span>已完成</span>
+                <span>状态：可复用结构</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </aside>
+
+    <section class="workspace">
+      <div class="topbar">
+        <div>
+          <div class="toolbar-title">Flow Canvas</div>
+          <p class="toolbar-sub">像 n8n 一样把整条业务链拆成可点的节点 但节点语义完全是你现在这套文案流程。</p>
+        </div>
+        <div class="toolbar-actions">
+          <button class="btn ghost">保存布局</button>
+          <button class="btn">回退到上一步</button>
+          <button class="btn primary">执行选中节点</button>
+        </div>
+      </div>
+
+      <div class="canvas">
+        <div class="metrics">
+          <div class="metric">
+            <span>当前商品</span>
+            <strong>雅特茂带胸垫孕妇哺乳背心</strong>
+          </div>
+          <div class="metric">
+            <span>当前批次</span>
+            <strong>6 条文案</strong>
+          </div>
+          <div class="metric">
+            <span>当前节点</span>
+            <strong>TTS + 气口</strong>
+          </div>
+          <div class="metric">
+            <span>最终状态</span>
+            <strong>已出 shrinked</strong>
+          </div>
+        </div>
+
+        <div class="flow-shell">
+          <div class="flow-title">
+            <div>
+              <h2>文案流程画布</h2>
+              <p class="flow-note">上半部分是文案链路 下半部分是音频链路。节点之间只能顺流执行，关键节点可以设置“用户确认后才可继续”。</p>
+            </div>
+            <div class="chip-row">
+              <span class="chip green">已确认</span>
+              <span class="chip orange">执行中</span>
+              <span class="chip red">需回退</span>
+            </div>
+          </div>
+
+          <div class="flow-area">
+            <div class="lane top"></div>
+            <div class="lane bottom"></div>
+
+            <div class="connector" style="left: 220px; top: 179px; width: 120px;"></div>
+            <div class="connector" style="left: 560px; top: 179px; width: 120px;"></div>
+            <div class="connector orange" style="left: 900px; top: 179px; width: 120px;"></div>
+            <div class="connector v" style="left: 1028px; top: 196px; height: 132px;"></div>
+            <div class="connector orange" style="left: 1028px; top: 329px; width: 0;"></div>
+            <div class="connector orange" style="left: 220px; top: 419px; width: 120px;"></div>
+            <div class="connector orange" style="left: 560px; top: 419px; width: 120px;"></div>
+            <div class="connector orange" style="left: 900px; top: 419px; width: 120px;"></div>
+
+            <article class="node done" style="left: 40px; top: 110px;">
+              <div class="node-badge good">已确认</div>
+              <h3 class="node-title">Hook 节点</h3>
+              <p class="node-meta">来源：安全裤钩子.txt<br>动作：保留原句式骨架 只改商品词与场景</p>
+              <div class="node-actions">
+                <span class="chip green">编号锁定</span>
+                <span class="chip">禁自由发挥</span>
+              </div>
+            </article>
+
+            <article class="node done" style="left: 380px; top: 110px;">
+              <div class="node-badge good">已确认</div>
+              <h3 class="node-title">Structure 节点</h3>
+              <p class="node-meta">动作：A/B 模板分槽位填写<br>校验：优点一二三 个人感受 督促购买</p>
+              <div class="node-actions">
+                <span class="chip green">模板校验</span>
+                <span class="chip">逐项对表</span>
+              </div>
+            </article>
+
+            <article class="node done" style="left: 720px; top: 110px;">
+              <div class="node-badge good">已确认</div>
+              <h3 class="node-title">Draft 节点</h3>
+              <p class="node-meta">动作：合并正文 控制约两百字符<br>输出：原文版 待用户确认</p>
+              <div class="node-actions">
+                <span class="chip">原文版</span>
+                <span class="chip green">已过审</span>
+              </div>
+            </article>
+
+            <article class="node active warn" style="left: 1060px; top: 110px;">
+              <div class="node-badge hot">执行中</div>
+              <h3 class="node-title">TTS Rewrite 节点</h3>
+              <p class="node-meta">动作：安安音色改写<br>规则：开头必须有提速词 中间适度加口语词</p>
+              <div class="node-actions">
+                <span class="chip orange">开头提速</span>
+                <span class="chip">待试听</span>
+              </div>
+            </article>
+
+            <article class="node active warn" style="left: 40px; top: 350px;">
+              <div class="node-badge hot">执行中</div>
+              <h3 class="node-title">Doubao TTS 节点</h3>
+              <p class="node-meta">动作：生成原始 wav<br>输出：doubao_voice_cloning2_demo/out</p>
+              <div class="node-actions">
+                <span class="chip orange">原始音频</span>
+                <span class="chip">usage 可追踪</span>
+              </div>
+            </article>
+
+            <article class="node active warn" style="left: 380px; top: 350px;">
+              <div class="node-badge hot">执行中</div>
+              <h3 class="node-title">Pause Cleanup 节点</h3>
+              <p class="node-meta">动作：原始 wav 入 11 目录后做气口处理<br>输出：*_shrinked.wav</p>
+              <div class="node-actions">
+                <span class="chip orange">build_voice_pause_cleanup</span>
+                <span class="chip">单条可重跑</span>
+              </div>
+            </article>
+
+            <article class="node done" style="left: 720px; top: 350px;">
+              <div class="node-badge good">已完成</div>
+              <h3 class="node-title">Archive 节点</h3>
+              <p class="node-meta">动作：只认 11/out/商品名/*_shrinked.wav<br>结果：成品可试听 可归档</p>
+              <div class="node-actions">
+                <span class="chip green">最终交付</span>
+                <span class="chip">可回看</span>
+              </div>
+            </article>
+
+            <article class="node" style="left: 1060px; top: 350px;">
+              <div class="node-badge">Guard 节点</div>
+              <h3 class="node-title">风控节点</h3>
+              <p class="node-meta">动作：未确认不允许自动往后执行<br>发现钩子来源不对时 自动回退到 Hook</p>
+              <div class="node-actions">
+                <span class="chip red">强制拦截</span>
+                <span class="chip">防误跑</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="bottom-panels">
+          <section class="mini-card">
+            <h4>当前选中节点摘要</h4>
+            <p>当前看的是 `TTS Rewrite 节点`。这一层不是直接执行音频，而是把已确认的原文改成安安音色文本流，重点控制句子开头提速词和中段口语节奏。</p>
+            <div class="textarea" style="margin-top:12px;">文案一
+哇大码孕妈真的跟你们讲呀 我怀孕以后最烦的就是天气一热还得再穿内衣 出门一会儿就闷得胸口难受呀！ 后来我发现这种雅特茂带胸垫孕妇哺乳背心真的太省事了呀！ 自带胸垫少穿一层 上身柔软透气 不勒胸不压胸 到后面哺乳也方便呀！</div>
+          </section>
+
+          <section class="mini-card">
+            <h4>节点规则速查</h4>
+            <p>如果是高约束任务，就把“确认门”装在节点之间，而不是靠口头提醒。</p>
+            <div class="fields">
+              <div class="field">
+                <strong>规则一</strong>
+                <small>Hook 节点未过审时，Draft 与 TTS 节点不可执行。</small>
+              </div>
+              <div class="field">
+                <strong>规则二</strong>
+                <small>Archive 节点只展示 shrinked 结果，不把原始 wav 误当成最终交付。</small>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <aside class="inspector">
+      <div class="topbar">
+        <div>
+          <div class="toolbar-title">节点详情</div>
+          <p class="toolbar-sub">右侧像 n8n 的节点配置面板，但内容是你的业务字段。</p>
+        </div>
+      </div>
+
+      <div class="inspector-scroll">
+        <section class="detail-card">
+          <h4 class="panel-title">TTS Rewrite 节点</h4>
+          <p class="panel-note">当前状态：执行中。用于把确认后的原文转换成适合豆包音色的文本流。</p>
+          <div class="fields">
+            <div class="field">
+              <strong>输入来源</strong>
+              <p>Draft 节点输出的原文版</p>
+              <small>必须是已确认文本</small>
+            </div>
+            <div class="field">
+              <strong>核心规则</strong>
+              <p>句首必须带提速口语词</p>
+              <small>如 哇 妈呀 姐妹们 跟你们讲 真的 对吧 绝了</small>
+            </div>
+            <div class="field">
+              <strong>长度说明</strong>
+              <p>原文约二百字符</p>
+              <small>TTS 改写后允许更长 不算错误</small>
+            </div>
+          </div>
+        </section>
+
+        <section class="detail-card">
+          <h4 class="panel-title">字段映射</h4>
+          <div class="fields">
+            <div class="field">
+              <strong>原钩子编号</strong>
+              <p>安全裤钩子 4</p>
+            </div>
+            <div class="field">
+              <strong>结构模板</strong>
+              <p>A 结构</p>
+              <small>钩子 + 优点1 + 优点2 + 优点3 + 个人感受 + 督促购买</small>
+            </div>
+            <div class="field">
+              <strong>允许资料</strong>
+              <p>雅特茂带胸垫孕妇哺乳背心_带货资料汇总</p>
+              <small>超出资料范围的卖点禁止写入</small>
+            </div>
+          </div>
+        </section>
+
+        <section class="detail-card">
+          <h4 class="panel-title">音频产物</h4>
+          <div class="fields">
+            <div class="field">
+              <strong>原始 TTS</strong>
+              <p>C:\cutting video\文案内容工厂\doubao_voice_cloning2_demo\out\雅特茂带胸垫孕妇哺乳背心_文案1_试音.wav</p>
+            </div>
+            <div class="field">
+              <strong>最终气口成品</strong>
+              <p>C:\cutting video\文案内容工厂\11_doubao语音生成&气口调节\out\雅特茂带胸垫孕妇哺乳背心\06_shrinked.wav</p>
+            </div>
+          </div>
+          <div class="audio-actions" style="margin-top:14px;">
+            <button class="btn">试听原始音频</button>
+            <button class="btn primary">试听 shrinked 成品</button>
+          </div>
+        </section>
+
+        <section class="detail-card">
+          <h4 class="panel-title">执行日志</h4>
+          <div class="log-list">
+            <div class="log-item">
+              <strong>15:02 文案结构已确认</strong>
+              <p>A/B 模板校验通过 未出现缺项。</p>
+            </div>
+            <div class="log-item">
+              <strong>15:06 TTS 已执行</strong>
+              <p>原始 wav 已生成 usage 已记录。</p>
+            </div>
+            <div class="log-item">
+              <strong>15:10 气口已完成</strong>
+              <p>最终结果进入 `11/out/商品名/`。</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </aside>
+  </div>
+</body>
+</html>

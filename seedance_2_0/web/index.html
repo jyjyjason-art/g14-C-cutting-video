@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Seedance Console</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <div class="hero-badge">Seedance Batch Console</div>
+          <h1>视频生成控制台</h1>
+          <p>
+            直接批量提交 Doubao-Seedance-2.0 任务，集中查看任务状态、返回链接、下载结果，方便你后续持续跑量。
+          </p>
+        </div>
+        <div class="hero-grid">
+          <div class="hero-card">
+            <span>默认模型</span>
+            <strong id="default-model">-</strong>
+          </div>
+          <div class="hero-card">
+            <span>API Key</span>
+            <strong id="api-key-status">检查中</strong>
+          </div>
+          <div class="hero-card">
+            <span>下载目录</span>
+            <strong id="download-dir">-</strong>
+          </div>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <section class="panel">
+          <div class="panel-head">
+            <div>
+              <div class="eyebrow">Cost Settings</div>
+              <h2>成本估算设置</h2>
+            </div>
+            <div class="toolbar">
+              <button id="save-settings-btn" class="btn btn-primary">保存估算单价</button>
+            </div>
+          </div>
+          <div class="settings-grid">
+            <label>
+              <span>每百万 token 单价</span>
+              <input id="price-per-million" type="number" min="0" step="0.000001" placeholder="例如 12.5" />
+            </label>
+            <label>
+              <span>币种</span>
+              <input id="price-currency" type="text" value="CNY" />
+            </label>
+            <label class="settings-note">
+              <span>说明</span>
+              <textarea id="price-note" placeholder="填写你的采购价、资源包折算口径或结算说明"></textarea>
+            </label>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <div>
+              <div class="eyebrow">Batch Drafts</div>
+              <h2>批量任务草稿</h2>
+            </div>
+            <div class="toolbar">
+              <button id="add-draft-btn" class="btn btn-muted">新增一条</button>
+              <button id="import-prompts-btn" class="btn btn-muted">按行导入</button>
+              <button id="submit-drafts-btn" class="btn btn-primary">批量生成</button>
+            </div>
+          </div>
+
+          <div class="batch-tools">
+            <textarea
+              id="bulk-prompts"
+              placeholder="每行一个提示词，用于快速批量导入。支持先导入，再逐条微调参数。"
+            ></textarea>
+          </div>
+
+          <div id="draft-list" class="draft-list"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <div>
+              <div class="eyebrow">Live Jobs</div>
+              <h2>生成任务列表</h2>
+            </div>
+            <div class="toolbar">
+              <button id="refresh-all-btn" class="btn btn-muted">刷新全部</button>
+              <button id="delete-selected-btn" class="btn btn-muted danger">删除选中</button>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <colgroup id="task-table-colgroup">
+                <col data-col-key="select" />
+                <col data-col-key="task" />
+                <col data-col-key="status" />
+                <col data-col-key="prompt" />
+                <col data-col-key="params" />
+                <col data-col-key="usage" />
+                <col data-col-key="return" />
+                <col data-col-key="actions" />
+              </colgroup>
+              <thead>
+                <tr>
+                  <th class="small task-col-select" data-col-key="select"><input id="select-all-tasks" type="checkbox" /></th>
+                  <th class="task-col-task" data-col-key="task">任务<div class="col-resizer" data-resize-key="task"></div></th>
+                  <th class="task-col-status" data-col-key="status">状态<div class="col-resizer" data-resize-key="status"></div></th>
+                  <th class="task-col-prompt" data-col-key="prompt">提示词<div class="col-resizer" data-resize-key="prompt"></div></th>
+                  <th class="task-col-params" data-col-key="params">参数<div class="col-resizer" data-resize-key="params"></div></th>
+                  <th class="task-col-usage" data-col-key="usage">用量 / 成本<div class="col-resizer" data-resize-key="usage"></div></th>
+                  <th class="task-col-return" data-col-key="return">返回<div class="col-resizer" data-resize-key="return"></div></th>
+                  <th class="task-col-actions" data-col-key="actions">操作</th>
+                </tr>
+              </thead>
+              <tbody id="task-table-body"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div id="preview-modal" class="preview-modal hidden" aria-hidden="true">
+      <div class="preview-backdrop" data-close-preview="true"></div>
+      <div class="preview-dialog">
+        <button id="preview-close-btn" class="btn btn-tiny preview-close-btn" type="button">关闭</button>
+        <div id="preview-content" class="preview-content"></div>
+      </div>
+    </div>
+
+    <template id="draft-template">
+      <article class="draft-card">
+        <div class="draft-head">
+          <input class="draft-name" placeholder="任务名称（可选）" />
+          <div class="draft-actions">
+            <button class="btn btn-tiny duplicate-draft-btn">复制</button>
+            <button class="btn btn-tiny remove-draft-btn">删除</button>
+          </div>
+        </div>
+        <textarea class="draft-prompt" placeholder="输入视频提示词"></textarea>
+        <div class="draft-grid">
+          <label class="draft-field-wide draft-model-wrap">
+            <span>模型</span>
+            <select class="draft-model"></select>
+          </label>
+          <label>
+            <span>输入模式</span>
+            <select class="draft-input-mode">
+              <option value="reference">多模态参考</option>
+              <option value="text">文生视频</option>
+              <option value="first_frame">首帧图生</option>
+              <option value="first_last_frame">首尾帧图生</option>
+            </select>
+          </label>
+          <label>
+            <span>比例</span>
+            <select class="draft-ratio">
+              <option>16:9</option>
+              <option>9:16</option>
+              <option>1:1</option>
+              <option>4:3</option>
+              <option>3:4</option>
+              <option>21:9</option>
+              <option>adaptive</option>
+            </select>
+          </label>
+          <label>
+            <span>分辨率</span>
+            <select class="draft-resolution">
+              <option>480p</option>
+              <option>720p</option>
+              <option>1080p</option>
+            </select>
+          </label>
+          <label>
+            <span>时长</span>
+            <input class="draft-duration" type="number" min="4" max="15" value="4" />
+          </label>
+          <label class="check">
+            <input class="draft-audio" type="checkbox" />
+            <span>生成音频</span>
+          </label>
+          <label class="check">
+            <input class="draft-watermark" type="checkbox" />
+            <span>带水印</span>
+          </label>
+          <label class="check">
+            <input class="draft-last-frame" type="checkbox" />
+            <span>返回尾帧</span>
+          </label>
+        </div>
+        <div class="draft-upload-grid">
+          <label class="upload-field mode-first-frame mode-first-last-frame mode-reference">
+            <span>本地图片上传</span>
+            <span class="upload-limit">最多 9 张</span>
+            <input class="draft-image-upload" type="file" accept="image/*" multiple />
+          </label>
+          <label class="upload-field mode-reference">
+            <span>本地视频上传</span>
+            <span class="upload-limit">最多 3 段</span>
+            <input class="draft-video-upload" type="file" accept="video/*" multiple />
+          </label>
+          <label class="upload-field mode-reference">
+            <span>本地音频上传</span>
+            <span class="upload-limit">最多 3 段</span>
+            <input class="draft-audio-upload" type="file" accept="audio/*" multiple />
+          </label>
+        </div>
+        <div class="upload-rules">
+          多模态参考单次生成上限：参考图片最多 9 张，参考视频最多 3 段，参考音频最多 3 段。参考音频不能单独使用，至少还要有 1 张图片或 1 段视频。
+        </div>
+        <div class="upload-summary">
+          <div class="upload-status draft-image-status">图片：未上传</div>
+          <div class="upload-status draft-video-status">视频：未上传</div>
+          <div class="upload-status draft-audio-status">音频：未上传</div>
+        </div>
+        <div class="uploaded-items">
+          <div class="uploaded-group">
+            <div class="uploaded-group-title">已上传图片</div>
+            <div class="uploaded-list draft-image-list"></div>
+          </div>
+          <div class="uploaded-group">
+            <div class="uploaded-group-title">已上传视频</div>
+            <div class="uploaded-list draft-video-list"></div>
+          </div>
+          <div class="uploaded-group">
+            <div class="uploaded-group-title">已上传音频</div>
+            <div class="uploaded-list draft-audio-list"></div>
+          </div>
+        </div>
+      </article>
+    </template>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

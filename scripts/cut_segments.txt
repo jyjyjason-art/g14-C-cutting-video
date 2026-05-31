@@ -1,0 +1,1 @@
+按字幕与 segments 计算时间轴并用 ffmpeg 切片，支持 NVENC 优先回退 CPU。

@@ -1,0 +1,1 @@
+遍历 in/*.mp4 用 ffmpeg 抽取 16k 单声道 WAV（_16k_mono.wav），供后续 ASR 使用。

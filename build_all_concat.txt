@@ -1,0 +1,1 @@
+批量读取 out 目录下的 ffmpeg concat 列表，为每个 txt 生成对应的剪映草稿主轨（pyJianYingDraft）。

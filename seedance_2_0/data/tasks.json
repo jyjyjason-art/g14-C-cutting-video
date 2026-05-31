@@ -1,0 +1,160 @@
+{
+  "tasks": [
+    {
+      "id": "6a69b596-8109-4d7d-ad27-bc72fb4e4862",
+      "name": "人物自然站立轻微晃动，服装轻轻摇曳",
+      "prompt": "人物自然站立轻微晃动，服装轻轻摇曳",
+      "payload": {
+        "model": "doubao-seedance-2-0-260128",
+        "content": [
+          {
+            "type": "text",
+            "text": "人物自然站立轻微晃动，服装轻轻摇曳"
+          },
+          {
+            "type": "image_url",
+            "role": "first_frame",
+            "image_url": {
+              "url": "https://example.com/redacted/seedance-first-frame.png"
+            }
+          }
+        ],
+        "resolution": "480p",
+        "ratio": "16:9",
+        "duration": 4,
+        "generate_audio": false,
+        "watermark": false,
+        "return_last_frame": false
+      },
+      "status": "succeeded",
+      "created_at": 1778573321,
+      "updated_at": 1778573560,
+      "remote_task_id": "cgt-20260512160845-7qqlh",
+      "result": {
+        "id": "cgt-20260512160845-7qqlh",
+        "model": "doubao-seedance-2-0-260128",
+        "status": "succeeded",
+        "content": {
+          "video_url": "https://example.com/redacted/seedance-output-1.mp4"
+        },
+        "usage": {
+          "completion_tokens": 40594,
+          "total_tokens": 40594
+        },
+        "created_at": 1778573330,
+        "updated_at": 1778573527,
+        "seed": 51738,
+        "resolution": "480p",
+        "ratio": "16:9",
+        "duration": 4,
+        "framespersecond": 24,
+        "service_tier": "default",
+        "execution_expires_after": 172800,
+        "generate_audio": false,
+        "draft": false
+      },
+      "error": null,
+      "downloaded_video_path": "C:\\cutting video\\seedance_2_0\\outputs\\seedance_downloads\\02177857333077000000000000000000000ffffac190daea63ae6.mp4",
+      "downloaded_last_frame_path": null
+    },
+    {
+      "id": "a56f16a5-685c-4f78-bc62-76968067a35e",
+      "name": "123456",
+      "prompt": "<thinking>我要写4秒的Seedance 2.0生成提示词，正梳理核心要素。撰写4秒提示词的三项核心要求已明确，需复刻原视频前4秒动作、让人物穿指定黑色孕妇微喇托腹裤、替换为指定简约居家场景，将先明确基础参数。我已梳理出符合要求的场景与人物着装细节，将指定的居家空间元素、孕晚期孕妇的着装要求（含指定款孕妇裤的核心设计细节）都纳入了生成规则。\n\n我已明确需1:1复刻参考视频前4秒的连贯动作，同时需遵循指定的内容生成要求，确保最终输出符合各项质量标准。我将调整内容为适配文生视频工具的输入结构，明确要求严格复刻指定4秒动作、不添加额外元素，同时对应指定的黑色孕妇微喇裤特征。\n\n我已整合出适配Seedance 2.0生成逻辑的精准提示词，将核心要求前置，严格匹配所有需求：视频时长严格4秒，为4K超清的写实手机实拍风格，采用指定的明亮简约居家场景，出镜孕晚期孕妇仅露出部分身形，穿着指定款黑色高腰托腹微喇孕妇裤，1:1复刻原视频前4秒的居家试穿动作，全程无多余特效，确保动作流畅自然、不崩不穿模。\n</thinking>\n\n你直接把下面这段专门适配Seedance 2.0的提示词输入，就能精准满足你的需求，它既锁定了时长、还原所有指定元素，也提前规避了动作畸变、穿模这类生成常见问题：\n---\n【视频时长严格4秒，写实手机实拍质感，4K超清，白日窗边柔和漫反射自然光，生活化居家穿搭种草实拍风格，物理逻辑完全合理，无畸形肢体、无衣物穿模】\n场景严格指定：拍摄空间为明亮简约居家房间：浅米哑光墙面，左侧墙面镶嵌深棕色木质百叶窗，地面通铺浅原木色木纹地板，画面右侧边缘露出深棕色细边框落地全身镜的边角，环境整洁干净没有多余杂物。\n人物设定：出镜的孕晚期年轻孕妇不露出全脸，上身穿着黑色蕾丝短款吊带上衣，脚穿黑色宽带软底居家凉拖，身上精准穿着指定款纯黑色高腰托腹微喇孕妇裤：裤子为哑光裸感特制面料，不是瑜伽裤的亮面质感，整片式高腰设计完整承托隆起的孕肚，腰头带V型托腹缝线，裤型修身八分长，裤脚自然垂在脚踝上方，微喇剪裁流畅修饰腿型。\n连贯动作1:1复刻参考穿搭视频前4秒的演示动作，状态松弛自然像日常居家好物分享：\n1.  0-2秒：人物正对镜头站在画面中心，右手轻轻捏起裤腰边缘向镜头展示面料质感，随后松开手虚放在孕肚侧边，展示无痕高腰裤腰完全服帖、不勒孕肚的状态\n2.  2-4秒：人物平稳转身将身体侧面朝向镜头，右手顺着臀部的裤面向下轻抚过臀腿位置，展示裤子贴合修饰臀胯曲线、裤身垂顺平整无多余褶皱的效果\n全程画面无悬浮字幕、无多余特效，动作流畅无卡顿，衣物褶皱自然真实，完全还原普通人居家试穿展示裤子的真实状态。",
+      "payload": {
+        "model": "doubao-seedance-2-0-260128",
+        "content": [
+          {
+            "type": "text",
+            "text": "<thinking>我要写4秒的Seedance 2.0生成提示词，正梳理核心要素。撰写4秒提示词的三项核心要求已明确，需复刻原视频前4秒动作、让人物穿指定黑色孕妇微喇托腹裤、替换为指定简约居家场景，将先明确基础参数。我已梳理出符合要求的场景与人物着装细节，将指定的居家空间元素、孕晚期孕妇的着装要求（含指定款孕妇裤的核心设计细节）都纳入了生成规则。\n\n我已明确需1:1复刻参考视频前4秒的连贯动作，同时需遵循指定的内容生成要求，确保最终输出符合各项质量标准。我将调整内容为适配文生视频工具的输入结构，明确要求严格复刻指定4秒动作、不添加额外元素，同时对应指定的黑色孕妇微喇裤特征。\n\n我已整合出适配Seedance 2.0生成逻辑的精准提示词，将核心要求前置，严格匹配所有需求：视频时长严格4秒，为4K超清的写实手机实拍风格，采用指定的明亮简约居家场景，出镜孕晚期孕妇仅露出部分身形，穿着指定款黑色高腰托腹微喇孕妇裤，1:1复刻原视频前4秒的居家试穿动作，全程无多余特效，确保动作流畅自然、不崩不穿模。\n</thinking>\n\n你直接把下面这段专门适配Seedance 2.0的提示词输入，就能精准满足你的需求，它既锁定了时长、还原所有指定元素，也提前规避了动作畸变、穿模这类生成常见问题：\n---\n【视频时长严格4秒，写实手机实拍质感，4K超清，白日窗边柔和漫反射自然光，生活化居家穿搭种草实拍风格，物理逻辑完全合理，无畸形肢体、无衣物穿模】\n场景严格指定：拍摄空间为明亮简约居家房间：浅米哑光墙面，左侧墙面镶嵌深棕色木质百叶窗，地面通铺浅原木色木纹地板，画面右侧边缘露出深棕色细边框落地全身镜的边角，环境整洁干净没有多余杂物。\n人物设定：出镜的孕晚期年轻孕妇不露出全脸，上身穿着黑色蕾丝短款吊带上衣，脚穿黑色宽带软底居家凉拖，身上精准穿着指定款纯黑色高腰托腹微喇孕妇裤：裤子为哑光裸感特制面料，不是瑜伽裤的亮面质感，整片式高腰设计完整承托隆起的孕肚，腰头带V型托腹缝线，裤型修身八分长，裤脚自然垂在脚踝上方，微喇剪裁流畅修饰腿型。\n连贯动作1:1复刻参考穿搭视频前4秒的演示动作，状态松弛自然像日常居家好物分享：\n1.  0-2秒：人物正对镜头站在画面中心，右手轻轻捏起裤腰边缘向镜头展示面料质感，随后松开手虚放在孕肚侧边，展示无痕高腰裤腰完全服帖、不勒孕肚的状态\n2.  2-4秒：人物平稳转身将身体侧面朝向镜头，右手顺着臀部的裤面向下轻抚过臀腿位置，展示裤子贴合修饰臀胯曲线、裤身垂顺平整无多余褶皱的效果\n全程画面无悬浮字幕、无多余特效，动作流畅无卡顿，衣物褶皱自然真实，完全还原普通人居家试穿展示裤子的真实状态。"
+          },
+          {
+            "type": "image_url",
+            "role": "reference_image",
+            "image_url": {
+              "url": "http://127.0.0.1:8765/uploads/ChatGPT_Image_2026年5月7日_15_51_22.png"
+            }
+          },
+          {
+            "type": "image_url",
+            "role": "reference_image",
+            "image_url": {
+              "url": "http://127.0.0.1:8765/uploads/1872780b-07dd-495a-ac15-dc9232c3fa1e.png"
+            }
+          },
+          {
+            "type": "video_url",
+            "role": "reference_video",
+            "video_url": {
+              "url": "http://127.0.0.1:8765/uploads/04_优点3.mp4"
+            }
+          }
+        ],
+        "resolution": "480p",
+        "ratio": "16:9",
+        "duration": 4,
+        "generate_audio": false,
+        "watermark": false,
+        "return_last_frame": false
+      },
+      "status": "failed",
+      "created_at": 1778141112,
+      "updated_at": 1778141112,
+      "remote_task_id": null,
+      "result": null,
+      "error": "{\"error\":{\"code\":\"InvalidParameter\",\"message\":\"The parameter `content[1].image_url` specified in the request is not valid: resource download failed. Request id: 021778141115229e4e44392cd21003d060977f3626343f164e451\",\"param\":\"content[1].image_url\",\"type\":\"BadRequest\"}}",
+      "downloaded_video_path": null,
+      "downloaded_last_frame_path": null
+    },
+    {
+      "id": "83c932e2-8c93-4eb0-9d2d-8d5a0116edac",
+      "name": "控制台测试任务",
+      "prompt": "一杯冰镇柠檬茶放在木桌上，夏日广告感，镜头缓慢推进",
+      "payload": {
+        "model": "doubao-seedance-2-0-260128",
+        "content": [
+          {
+            "type": "text",
+            "text": "一杯冰镇柠檬茶放在木桌上，夏日广告感，镜头缓慢推进"
+          }
+        ],
+        "resolution": "720p",
+        "ratio": "16:9",
+        "duration": 5,
+        "generate_audio": false,
+        "watermark": false,
+        "return_last_frame": false
+      },
+      "status": "succeeded",
+      "created_at": 1778072321,
+      "updated_at": 1778072520,
+      "remote_task_id": "cgt-20260506205842-64rdq",
+      "result": {
+        "id": "cgt-20260506205842-64rdq",
+        "model": "doubao-seedance-2-0-260128",
+        "status": "succeeded",
+        "content": {
+          "video_url": "https://example.com/redacted/seedance-output-2.mp4"
+        },
+        "usage": {
+          "completion_tokens": 108900,
+          "total_tokens": 108900
+        },
+        "created_at": 1778072322,
+        "updated_at": 1778072503,
+        "seed": 34685,
+        "resolution": "720p",
+        "ratio": "16:9",
+        "duration": 5,
+        "framespersecond": 24,
+        "service_tier": "default",
+        "execution_expires_after": 172800,
+        "generate_audio": false,
+        "draft": false
+      },
+      "error": null,
+      "downloaded_video_path": null,
+      "downloaded_last_frame_path": null
+    }
+  ]
+}

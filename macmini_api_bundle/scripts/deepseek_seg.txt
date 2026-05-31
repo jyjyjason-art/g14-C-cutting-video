@@ -1,0 +1,1 @@
+请求 DeepSeek 生成分段 JSON/TXT，处理 ```json 包裹，带模型回退与重试。

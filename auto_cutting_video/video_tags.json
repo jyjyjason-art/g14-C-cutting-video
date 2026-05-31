@@ -1,0 +1,82 @@
+[
+    {
+        "filename": "85433a473fd0461489a89db2edf003a6.mp4",
+        "tags": [
+            {
+                "start": 2.5,
+                "end": 8.0,
+                "type": "full_body",
+                "desc": "Walking towards camera, solid pose"
+            },
+            {
+                "start": 12.0,
+                "end": 15.0,
+                "type": "detail",
+                "desc": "Hands in pockets, interacting with fabric"
+            },
+            {
+                "start": 44.0,
+                "end": 48.0,
+                "type": "full_body",
+                "desc": "Turning around, showcasing back"
+            }
+        ]
+    },
+    {
+        "filename": "979f65ac4af141c58cd83c65360203ae.mp4",
+        "tags": [
+            {
+                "start": 3.0,
+                "end": 8.0,
+                "type": "feature",
+                "desc": "Showing pregnant belly shape clearly"
+            },
+            {
+                "start": 22.0,
+                "end": 26.0,
+                "type": "detail",
+                "desc": "Touching fabric on sleeve"
+            },
+            {
+                "start": 38.0,
+                "end": 43.0,
+                "type": "full_body",
+                "desc": "Full spin/turn"
+            },
+            {
+                "start": 60.0,
+                "end": 64.0,
+                "type": "detail",
+                "desc": "Close up fabric texture"
+            }
+        ]
+    },
+    {
+        "filename": "IMG_1983.mp4",
+        "tags": [
+            {
+                "start": 1.5,
+                "end": 4.5,
+                "type": "detail",
+                "desc": "Checking mirror side view, focused"
+            },
+            {
+                "start": 6.0,
+                "end": 9.0,
+                "type": "feature",
+                "desc": "Stretching fabric elasticity"
+            }
+        ]
+    },
+    {
+        "filename": "c71f9c8a4d784fc38489a2f2ecc35b3f.mp4",
+        "tags": [
+            {
+                "start": 2.0,
+                "end": 8.0,
+                "type": "full_body",
+                "desc": "Selfie mirror mode, good pose"
+            }
+        ]
+    }
+]

@@ -1,0 +1,72 @@
+# Codex / AI tool transient files
+.codex
+.codex/
+.playwright-mcp/
+.vscode/
+
+# Secrets and local machine state
+.env
+*.log
+__pycache__/
+*.pyc
+
+# Dependencies and runtime caches
+node_modules/
+.cache/
+venv/
+.venv/
+**/venv/
+**/.venv/
+**/site-packages/
+
+# Large media/input/output work directories
+audio/
+in/
+in_batch_processing/
+out/
+outputs/
+tmp_runs/
+_temp_audio/
+
+# Project output/source bundles and generated archives
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.mp4
+*.mov
+*.wav
+*.mp3
+
+# Local generated/transient scripts and reports
+tmp_*
+debug.log
+users_dir.txt
+
+# Windows / editor noise
+Thumbs.db
+desktop.ini
+~$*
+
+
+# Local browser/cache data not meant for GitHub
+chrome_user_data_daily_junction/
+buyin-video-collector/buyin link obtain/chrome_data_link/
+douyin_auto_publish/chrome_dayamei_profile/
+tools/comfyui_seedance/venv/
+douyin_auto_publish/browser_profile/
+douyin_auto_publish/browser_profile_cdp/
+douyin_auto_publish/artifacts/
+buyin-video-collector/output/
+buyin-video-collector/*.xlsx
+buyin-video-collector/**/*.xlsx
+buyin-video-collector/debug_error_page_*.html
+auto_cutting_video/frames/
+
+# More local runtime/data trees
+buyin-video-collector/buyin/
+buyin-video-collector/chrome_data/
+buyin-video-collector/chrome_data_task1/
+c_drive_cleanup_audit_*/
+seedance_2_0_backup_*/

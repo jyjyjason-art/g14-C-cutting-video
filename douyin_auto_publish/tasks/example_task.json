@@ -1,0 +1,10 @@
+{
+  "video_path": "videos/demo.mp4",
+  "cover_path": "covers/demo-cover.jpg",
+  "video_description": "这是一条挂车视频测试文案，请替换成正式发布内容。",
+  "product_link": "https://haohuo.jinritemai.com/views/product/item2?id=1234567890",
+  "product_description": "同款商品已挂车，点击商品卡查看详情。",
+  "publish_time": "2099-12-31 18:30",
+  "dry_run": true,
+  "hold_seconds": 30
+}

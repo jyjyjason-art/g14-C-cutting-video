@@ -1,0 +1,1 @@
+遍历 out 下的 *_clips.json 汇总成 remix_index.json，便于后续重组/拼接。

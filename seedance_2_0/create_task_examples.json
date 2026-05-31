@@ -1,0 +1,101 @@
+{
+  "text_to_video": {
+    "model": "doubao-seedance-2-0-260128",
+    "content": [
+      {
+        "type": "text",
+        "text": "一只橘猫坐在窗边看雨，电影感，真实光影，镜头缓慢推进"
+      }
+    ],
+    "resolution": "720p",
+    "ratio": "16:9",
+    "duration": 5,
+    "generate_audio": false,
+    "watermark": false
+  },
+  "image_to_video_first_frame": {
+    "model": "doubao-seedance-2-0-260128",
+    "content": [
+      {
+        "type": "image_url",
+        "role": "first_frame",
+        "image_url": {
+          "url": "https://example.com/first-frame.png"
+        }
+      },
+      {
+        "type": "text",
+        "text": "女孩在阳台上转身看向镜头，微风吹动头发，电影感"
+      }
+    ],
+    "resolution": "720p",
+    "ratio": "adaptive",
+    "duration": 5,
+    "generate_audio": false,
+    "watermark": false
+  },
+  "image_to_video_first_last_frame": {
+    "model": "doubao-seedance-2-0-260128",
+    "content": [
+      {
+        "type": "image_url",
+        "role": "first_frame",
+        "image_url": {
+          "url": "https://example.com/first-frame.png"
+        }
+      },
+      {
+        "type": "image_url",
+        "role": "last_frame",
+        "image_url": {
+          "url": "https://example.com/last-frame.png"
+        }
+      },
+      {
+        "type": "text",
+        "text": "从起始姿态平滑过渡到结束姿态，镜头自然推进"
+      }
+    ],
+    "resolution": "720p",
+    "ratio": "adaptive",
+    "duration": 5,
+    "generate_audio": false,
+    "watermark": false
+  },
+  "multimodal_reference_video": {
+    "model": "doubao-seedance-2-0-260128",
+    "content": [
+      {
+        "type": "image_url",
+        "role": "reference_image",
+        "image_url": {
+          "url": "https://example.com/reference-1.png"
+        }
+      },
+      {
+        "type": "video_url",
+        "role": "reference_video",
+        "video_url": {
+          "url": "https://example.com/reference-1.mp4"
+        }
+      },
+      {
+        "type": "audio_url",
+        "role": "reference_audio",
+        "audio_url": {
+          "url": "https://example.com/reference-1.wav"
+        }
+      },
+      {
+        "type": "text",
+        "text": "保持角色风格和动作节奏，生成一段新的短视频"
+      }
+    ],
+    "resolution": "720p",
+    "ratio": "adaptive",
+    "duration": 5,
+    "generate_audio": true,
+    "watermark": false,
+    "return_last_frame": true
+  }
+}

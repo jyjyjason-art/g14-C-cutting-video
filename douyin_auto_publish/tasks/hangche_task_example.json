@@ -1,0 +1,11 @@
+{
+  "video_path": "videos/demo.mp4",
+  "vertical_cover_path": "covers/demo-cover.jpg",
+  "horizontal_cover_path": "covers/demo-cover-4x3.png",
+  "video_description": "这是一条挂车视频测试文案，请替换成正式发布内容。",
+  "product_link": "https://haohuo.jinritemai.com/views/product/item2?id=1234567890",
+  "product_short_title": "孕妇蕾丝安全裤",
+  "publish_time": "2099-12-31 18:30",
+  "dry_run": true,
+  "hold_seconds": 30
+}

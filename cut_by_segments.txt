@@ -1,0 +1,1 @@
+根据豆包 SRT 与 segments(json/txt) 切分 mp4，优先 NVENC 回落 CPU，输出到 out/各视频子目录。

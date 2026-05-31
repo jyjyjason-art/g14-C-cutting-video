@@ -1,0 +1,1 @@
+主流水线入口：扫描 mp4 -> 抽 wav -> 并发豆包 ASR -> 并发 DeepSeek -> ffmpeg 切片输出。

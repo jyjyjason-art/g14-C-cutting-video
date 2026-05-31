@@ -1,0 +1,37 @@
+# 基础目录配置
+input_dir: "in"      # 源视频目录
+output_dir: "out"    # 输出目录
+glob: "*.mp4"        # 扫描模式
+
+# 并发配置
+asr_workers: 3        # 豆包 ASR 并发数
+
+# 流程开关
+force_asr: false       # 若已有 _doubao.json + .srt，是否强制重跑 ASR
+force_segments: false  # 若已有 _segments.json，是否强制重跑 DeepSeek
+
+# 豆包 ASR 设置
+asr:
+  sample_rate: 16000
+  channels: 1
+  sample_width: 2        # 16-bit PCM
+  # 固定使用官方 v3 bigmodel_nostream 入口（如需临时切换可改为环境变量 DOUBAO_WS_URL 覆盖）
+  ws_url: "wss://openspeech.bytedance.com/api/v3/sauc/bigmodel_nostream"
+  connect_timeout: 10
+  recv_timeout: 60
+
+# DeepSeek 设置
+deepseek:
+  model: "doubao-seed-1-6-251015"      # 使用豆包 seed 1.6 拆段
+  max_completion_tokens: 12000
+  temperature: 0
+
+# 切片设置
+ffmpeg:
+  prefer_nvenc: true     # 优先 GPU 编码；失败再回退 CPU
+  crf: 16                # NVENC cq 质量等级，数值越小质量越高
+  preset: medium         # NVENC 预设，质量/速度平衡，可调 slow/fast
+  extra_args: ["-af", "aresample=async=1:first_pts=0"]  # 音频重采样防漂移
+
+# 输出命名模板，字段：seq(两位序号)、label、stem、ext
+clip_name_template: "{seq:02d}_{label}{ext}"

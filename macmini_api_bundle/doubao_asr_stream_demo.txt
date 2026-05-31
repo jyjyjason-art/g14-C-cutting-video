@@ -1,0 +1,1 @@
+硬编码豆包密钥的演示脚本，批量识别 in/*.wav（bigmodel_nostream）并输出 *_doubao.json/SRT。
